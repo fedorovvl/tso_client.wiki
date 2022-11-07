@@ -1,4 +1,4 @@
-# TSO client wiki test!
+# Welcome to TSO client wiki!
 
 ## Initial start - elements on the start screen
 
