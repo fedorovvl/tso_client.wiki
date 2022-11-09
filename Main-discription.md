@@ -43,9 +43,17 @@ You can use some parameters below for client shortcut.
 `client.exe --window [fullscreen|maximized]` - start game fullscreen or in maximized window
 
 `client.exe --config file.dat` - allow to start client with login/password from custom file.dat. You can use different config files for different accounts in one folder. 
+
 ## Client's browser with a game
+
+### Client's header
 
 ![client_description](https://user-images.githubusercontent.com/117689715/200959050-e516e386-028b-42d8-984c-b9ac0e6f0685.jpg)
 
 In client's header you can see the name of TSO server and a player's nickname (example shows EU server Sandycove and EU_player name of the player as an example).
 Also you can see menu elements (tabs), in brackets hot keys are shown. Relates to TSO client's version 1.5.3.0
+
+## Client's Menu
+
+### General
+
