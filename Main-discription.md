@@ -7,7 +7,7 @@
 1. This button deletes all the contents of the client's work folder (%localappdata%\temp\tso_portable). **Warning!** This action is irreversible, make backups if necessary. For example, your personal user scripts or/and settings.json with working directories for templates.
 2. This button opens the client's work folder (%localappdata%\temp\tso_portable).
 3. Version info
-4. Login e-mail 
+4. Login e-mail (normally your email, which is registered your with Ubisoft account)
 5. Password
 6. You need to check this box if you have maintenance earlier than in all other worlds (now, this is France realms).
 7. 'Select' listbox - the list of available game worlds.
