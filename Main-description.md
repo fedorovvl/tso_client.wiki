@@ -59,10 +59,10 @@ Also you can see menu elements (tabs), in brackets hot keys are shown. Relates t
 
 Zone filter allows you to apply any of suggested visual effects. This effect applies to home island, adventure island and when visiting your friend's island. Selected filter lasts until you restart a client. After next start the default filter will be applied - NONE or that, which you had temporary applied for fixed period of time.
 
-Refresh (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronising visual data on your PC display with data on BB game server.
+Update (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronising visual data on your PC display with data on BB game server.
 This action lets you fix such bugs like switching places amongst generals upon landing on adventure island, not shown quests or elements of collectibles on adventure island, continuous fighting (already destroyed enemies' camps by you or your co-operative players are shown with eternal fighting).
 
-**Important notice!** Very often refresh (F2) can cause a memory leak and as a result your client to freeze with white fog shown on your display - especially on old or very basic PC.
+**Important notice!** Very often update (F2) can cause a memory leak and as a result your client to freeze with white fog shown on your display - especially on old or very basic PC.
 
 ### Specialists
 
