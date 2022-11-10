@@ -14,7 +14,7 @@
 8. The button for start connection.
 9. The info line with current status of client.
 10. Exit from client
-11. Press to '?' to see all Startup parameters.
+11. Press '?' to see all Startup parameters.
 
 ## Startup parameters. 
 
@@ -92,7 +92,15 @@ Designated tasks for specialists can be saved as templates, which can be used ne
 
 ![Client_template](https://user-images.githubusercontent.com/117689715/200986008-87272e52-ac00-431c-8b4c-9eb310e08024.jpg)
 
-By default
+By default all those templates are saved in MY DOCUMENTS folder in a form of *.txt files. You can change the saving location for your templates, for this you just need to record any new template and save it in your desired folder. Next time client will offer you to save your template in that new folder.
+
+**Important notice!** New folder for templates will be only changed when you will write a new template into it. Simply opening an old template will not change your default folder for saving. Path to this default folder is saved in settings.json file, do not forget to make a regular backup of this file and keep it separate from working client's folder.
+
+## Buildings
+
+### Buffs (F5)
+
+
 
 
 
