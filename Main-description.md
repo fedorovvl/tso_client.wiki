@@ -62,7 +62,38 @@ Zone filter allows you to apply any of suggested visual effects. This effect app
 Update (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronising visual data on your PC display with data on BB game server.
 This action lets you fix such bugs like switching places amongst generals upon landing on adventure island, not shown quests or elements of collectibles on adventure island, continuous fighting (already destroyed enemies' camps by you or your co-operative players are shown with eternal fighting).
 
-**Important notice!** Very often update (F2) can cause a memory leak and as a result your client to freeze with white fog shown on your display - especially on old or very basic PC.
+**Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC.
 
 ### Specialists
+
+Explorer (F3 and Geologist (F4)) - mass/group/individual sending of specialists for searches.
+
+Both items have a similar interface
+
+It is possible to assign task for ALL specialists, for this you have to select a task from drop-down menu and left click with your mouse:
+
+![Client_explorers](https://user-images.githubusercontent.com/117689715/200981082-ff5d46fb-330b-4443-92f8-9e30d1c03acd.jpg)
+
+**Important notice!** If you will select a task for which your specialist is not skilled (for example - to search artefacts or rarities), then this specialist will not be sent anywhere (CANCEL task will be selected by client).
+
+Switch estimated/arrival time lets you observe a time for certain task - total time to search (hrs/min) or arrival time (date/time)
+
+![Client_explorers_est-arrival_time](https://user-images.githubusercontent.com/117689715/200982717-bef90eb1-da0e-4989-94d2-9d4dd96dced9.jpg)
+
+It is possible to assign a task for one specialist or group of specialists. Selection of several specialists can be done with standard Windows tools - press and hold SHIFT and/or CTRL. Also you can simply left mouse click (LMC) on any specialist, hold that LMC and drag mouse down to select required group - then assign a task for them by selecting it from drop-down menu for any of THOSE SELECTED specialists.
+
+![Client_explorers_group-task](https://user-images.githubusercontent.com/117689715/200983541-db97a294-12e0-4701-9aeb-6a382f1267c3.jpg)
+
+To send selected specialists for designated searches simple press SUBMIT
+
+**Important notice!** Mass sending of specialists can be executed only on home island. More time is required to send a large number of specialists (appx 1 specialist can be sent per second - if your PC or internet connection has no lags), therefore do not leave home island prematurely (wait until the last selected specialist will be sent).
+
+Designated tasks for specialists can be saved as templates, which can be used next time. For that there are 2 buttons at the bottom of windows for mass sending of specialists SAVE TEMPLATE and LOAD TEMPLATE
+
+![Client_template](https://user-images.githubusercontent.com/117689715/200986008-87272e52-ac00-431c-8b4c-9eb310e08024.jpg)
+
+By default
+
+
+
 
