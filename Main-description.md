@@ -100,8 +100,24 @@ By default all those templates are saved in MY DOCUMENTS folder in a form of *.t
 
 ### Buffs (F5)
 
+![client_buffs_start-recording](https://user-images.githubusercontent.com/117689715/201224552-6ee34b88-a966-4ad8-9beb-c80bfbabe18c.jpg)
 
+Buffs' manager has a possibility to save templates for the buildings, which you need to buff later.
+Those buildings will be buffed, which are available to buff with READY messages:
 
+![Client_buffs_ready_not-ready](https://user-images.githubusercontent.com/117689715/201222841-3bf970c9-995f-49a5-b6c1-a83390713eba.jpg)
+
+**Important notice!** Your template will work only in that zone where it has been recorded, i.e. if you recorded template on your fiend's island - you have to open it on it, otherwise you will get WRONG ZONE error.
+
+![Client_buffs_wrong-zone](https://user-images.githubusercontent.com/117689715/201222876-bf34824b-6254-4101-bd43-b2a404bfe43e.jpg)
+
+At the bottom of this buffs' information window a total quantity of buffs needed for task (template) will be displayed. To apply buffs simply press SUBMIT. This list of buffs can be edited, removing (click on cross next to message) or add more buffs by pressing RECORD MORE button.
+
+![Client_buffs_record_more](https://user-images.githubusercontent.com/117689715/201224628-089faff0-a844-4356-9c79-ebee07304ec6.jpg)
+
+By default all those templates are saved in MY DOCUMENTS folder in a form of *.txt files. You can change the saving location for your templates, for this you just need to record any new template and save it in your desired folder. Next time client will offer you to save your template in that new folder.
+
+### Production (F7)
 
 
 
