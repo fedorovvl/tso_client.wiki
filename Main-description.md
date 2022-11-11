@@ -171,3 +171,15 @@ At the bottom of this menu all your user scripts will be displayed and any hot k
 
 ## Shady dealings (F6)
 
+New game feature. Shady dealings (auction with classic bidding process) conducted every week from Friday to Sunday. A lot itself will be predetermined automatically by BB server as well as a resource, for which it will be sold. Players cannot interfere in selecting those lots, they can just place a bid with a purpose to buy it as per classic auction process. The goods posted for sale are the same for all players zones. At the same time the goods sell separately for every particular zone. All UNUSED/OVERRIDEN bids will be returned to their buyers, but at the moment there is a bug in this game, which BB has promised to fix in the nearest future. Until the end of auction your bid can be be overridden by any player. The winner will become that player who will make the last greatest bid at the time the auction ends. Auction ends 21:00 GMT for EU Sandycove players. Please note, the time for auction is not synchronised between different players and their time zones, therefore somebody will have the end of auction later/earlier than others and vice versa.
+
+Before starting to place bids you have to pay membership one-off payment which is currently stands at 10,000 gold coins
+
+![Client_shady-dealing_membersgip](https://user-images.githubusercontent.com/117689715/201240293-a67a7cf0-4ff4-4a1f-907c-9112a4589381.jpg)
+
+After that, the window for active auction will have the following view:
+
+![client_shady-dealing_no_items](https://user-images.githubusercontent.com/117689715/201240369-dc046bf2-7471-4fef-814f-c1828b5e68cb.jpg)
+
+Information will be added later, when the nearest auction will become active on Friday
+
