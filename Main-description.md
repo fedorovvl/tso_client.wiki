@@ -185,8 +185,8 @@ Auction starts on Friday at 09:00 GMT. If you have paid one-off membership fee, 
 
 ![Client_shady-dealings_live](https://user-images.githubusercontent.com/117689715/201395982-f669742f-6467-4117-bb28-ef7c594dc9ae.jpg)
 
-To place a bid, you need to have required amount of resources, for which lot is trading, in your storage (this information is availablr to view in shady dealing information window "You have: XXXXXX Mahogany planks")
+To place a bid, you need to have required amount of resources, for which lot is trading, in your storage (this information is available to view in shady dealings information window "You have: XXXXXX Mahogany planks")
 
-**Importantr notice!** - resources can be accounted for only those in storage and not in you STAR menu!
+**Important notice!** - resources can be accounted for only those in storage and not in you STAR menu!
 
 If you have enough resources and you are ready to take part in trading, press PLACE BID button, then RELOAD at the bottom of the window. Until the end of auction your bid can be overridden by any player. The winner will be the player who will place the highest bid until the end of auction. Auction ends at 21:00 GMT. Take a note, that a time is not synchronised in the game between players in different geographical time zones, therefore someone can see the auction ends earlier/later than the others. If you won this lot, you will get in-game email with sold item in about 20-30 minutes after the end of auction.
