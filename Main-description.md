@@ -119,5 +119,55 @@ By default all those templates are saved in MY DOCUMENTS folder in a form of *.t
 
 ### Production (F7)
 
+Production manager can start or stop your production buildings. It acts the same with previously described Buffs' manager. All we have to do  - start recording building, select the desired buildings, stop them and save template when needed for the next use. The list of buildings can be redacted with removing/adding more buildings the same way we did with our Buffs' manager. The status of every building can be viewed in information window together with a switch which lets you stop the buildings (grey position) or start them (blue position) as per picture below:
 
+![Client_start-stop_production](https://user-images.githubusercontent.com/117689715/201227362-7e266e1b-2896-4a4b-abcb-6535b7921f7a.jpg)
+
+Start/stop option can be applied as for separate buildings or for all buildings. For individual building use the switch next to it from the left, for all group use the top switch left from QUESTS header. To change the status of the buildings after you have made your selection press SUBMIT button at the right bottom. +/- 1 sec is required for changing start/stop status of 1 single building,, therefore, be patient and wait until all buildings will be stopped or started, do not leave your home zone or close your client.
+
+By default all those templates are saved in MY DOCUMENTS folder in a form of *.txt files. You can change the saving location for your templates, for this you just need to record any new template and save it in your desired folder. Next time client will offer you to save your template in that new folder.
+
+### Timed production (F8)
+
+Menu item which allows you to view all your production queues in all cultural buildings like Provision House, Rarity Provision House, Bookbinder, Adventure bookbinder, Black trees, barracks, elite barracks, etc.
+
+![Client_timed-production](https://user-images.githubusercontent.com/117689715/201230990-5c05be29-5d65-4e5f-aed6-67f47519e578.jpg)
+
+Here we can view the queue size, quantity of tasks, estimated time and completion time, total production time and date/time of production completion respectively. Pressing on opposite arrows from the left of building will spread its production queue as per picture below:
+
+![Client_timed-production_queue](https://user-images.githubusercontent.com/117689715/201233827-c2454a1a-921a-4aeb-94c3-74b3542ddca0.jpg)
+
+Cooldown time will be shown for those buildings, which have need a time to recover:
+
+![Client_timed-production_cooldown](https://user-images.githubusercontent.com/117689715/201234064-55589813-a232-4bb5-baad-0bf7463bcb98.jpg)
+
+In future it is planned to expand the functions of this windows by adding possibility to move to particular building by clicking to it. (We will inform you when this will be done)
+
+### Tools
+
+This section is designed for user scripts' management, which have become available since client's version 1.5.0.0 has become available to download.
+
+**Important notice!** DO not install scripts manually from unknown authors by simple copying them to designated client's folder. Intruders can seriously compromise or harm your computer using harmful code implemented into the scripts. All the installed scripts from this menu are checked personally by SirriS and can be regarded as trusted. At the meantime we have very active Portuguese player  MkFera, who creates scripts for all community of TSO players, for what its extremely thankful to him!
+
+Also, we are very thankful to SirriS who is constantly developing and fixes TSO client and also helps to create various scripts for it.
+
+UPDATE - reloading all user scripts. DO not forget to press UPDATE after their changing/renewing.
+
+OPTIONS
+
+![Client_tools_community-progress](https://user-images.githubusercontent.com/117689715/201235998-95d37496-4d33-4567-a1d2-f97dcd4d6090.jpg)
+
+Script information: fileName - name of the script, ScriptName - short name, Author - script writer, Description - short script definition.
+
+Status -  script status: OK - actual script, file? - script is gained from untrusted source (possibly written and installed by you, therefore you realise what you do), mismatch - script is different from actual (updated) version on GitHub.
+
+Installed - checkmarks are ticked in boxes for those scripts, which are actually installed on your client, empty boxes against other scripts show that those scripts are available for installation on GitHub.
+
+To install new scripts check the needed boxes and press SUBMIT button. To update/fix already installed scripts press FIX MISMATCH button and all your checked scripts will be actualised. DO not forget to press UPDATE button after scripts installation/renewal for TSO client to load those scripts.
+
+At the bottom of this menu all your user scripts will be displayed and any hot key will be shown if available:
+
+![CLient_tools_menu_description](https://user-images.githubusercontent.com/117689715/201237692-c92745b0-a67c-47bc-a9a2-36d179cc85e3.jpg)
+
+### Shady dealings (F6)
 
