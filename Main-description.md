@@ -181,5 +181,7 @@ After that, the window for active auction will have the following view:
 
 ![client_shady-dealing_no_items](https://user-images.githubusercontent.com/117689715/201240369-dc046bf2-7471-4fef-814f-c1828b5e68cb.jpg)
 
-Information will be added later, when the nearest auction will become active on Friday
+Auction starts on Friday at 09:00 GMT. If you have paid one-off membership fee, then you will see the following window below with an information about a current lot, resources, for which it is trading, lot start price and increment amount, number of already made bids and a player, who is currently the highest bidder for this lot.
+
+![Client_shady-dealings_live](https://user-images.githubusercontent.com/117689715/201395982-f669742f-6467-4117-bb28-ef7c594dc9ae.jpg)
 
