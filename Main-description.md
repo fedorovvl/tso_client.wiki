@@ -143,7 +143,7 @@ Cooldown time will be shown for those buildings, which have need a time to recov
 
 In future it is planned to expand the functions of this windows by adding possibility to move to particular building by clicking to it. (We will inform you when this will be done)
 
-### Tools
+## Tools
 
 This section is designed for user scripts' management, which have become available since client's version 1.5.0.0 has become available to download.
 
@@ -169,5 +169,5 @@ At the bottom of this menu all your user scripts will be displayed and any hot k
 
 ![CLient_tools_menu_description](https://user-images.githubusercontent.com/117689715/201237692-c92745b0-a67c-47bc-a9a2-36d179cc85e3.jpg)
 
-### Shady dealings (F6)
+## Shady dealings (F6)
 
