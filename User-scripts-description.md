@@ -79,4 +79,12 @@ Click on NAME/STAR MENU/ARMY in header will sort the list of generals, next clic
 
 Selected generals can be saved as a template for the next selection and loading.
 
+By default all those templates are saved in MY DOCUMENTS folder in a form of *.txt files. You can change the saving location for your templates, for this you just need to record any new template and save it in your desired folder. Next time client will offer you to save your template in that new folder.
 
+** Important notice! ** New folder for templates will be only changed when you will write a new template into it. Simply opening an old template will not change your default folder for saving. Path to this default folder is saved in settings.json file, do not forget to make a regular backup of this file and keep it separate from working client's folder.
+
+List of generals and their skill tree can be viewed not only on your own island for your generals but also for your friend's generals (for that you have to run this script on his island) or for all participants in co-op adventure (run this script in co-op adventure).
+
+Button SEND allows you to send selected generals to star menu, in your own or hosted adventure (hosted adventure will be marked with asterisk * ). If you will run this script on adventure island you will also have a possibility to send generals to star menu/home/hosted (or your own) adventure.
+
+It is not possible to assign troops to generals running this script at the moment!
