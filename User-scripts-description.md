@@ -20,5 +20,23 @@ Pressing on target sign from right side will move you to that deposit. Manager h
 
 ### Spec duty (by SirriS)
 
+Simple information window about your "busy" (sent on task) specialists.
+
+There are buttons to select specialists, for which you want to see info. They are located at the bottom:
+
+![Client_spec-duty_bottom-buttons](https://user-images.githubusercontent.com/117689715/201452483-daef70af-d5a7-45c6-bf6e-28be2d2464ad.jpg)
+
+It shows current time for task (hours:minutes) and time for returning (date/time) for explorers and geologists
+
+![Client_spec-duty](https://user-images.githubusercontent.com/117689715/201452600-29c6f417-f09a-4c01-993e-cacb51708f6d.jpg)
+
+Also it shows estimated time of arrival for generals travelling to adventure or to your home island:
+
+![Client_spec-duty_generals](https://user-images.githubusercontent.com/117689715/201452660-ac26c9cd-7170-4dac-85a8-f51aec189713.jpg)
+
+### Friends
+
+
+
 
 
