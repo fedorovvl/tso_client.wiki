@@ -52,10 +52,31 @@ Click on heart next to STATUS or GUILD will select only those friends who is cur
 
 Commands:
 
+![Client_Friends_commands](https://user-images.githubusercontent.com/117689715/201453289-7204cac5-524a-42ec-b232-42d12ca86abb.jpg)
 
+Clicking on binocular will transfer you to that friend's island (visit friend's island command)
+Clicking on blue double silhouette (middle icon) will open chat to that friend (whisper to friend command)
+Clicking on resources (right icon) will open window to send trades for that friend (trade command)
 
+### Generals by MkFera
 
+This is most functional and actively changing script for today
 
+Options menu
 
+![Client_generals_options](https://user-images.githubusercontent.com/117689715/201453609-f5eff2a9-9997-4d40-a7da-3e3b5b840b25.jpg)
+
+Sort by name - switch sorting order from alphabetical order to any order. It is not possible to determine the principle of sorting in any order, but it will by clarified in future.
+Hide Guests - switch viewing co-op friend's generals in adventures, where there are more than one general participates.
+Hide Unselected - switch viewing all generals or only selected ones (switch is off on picture).
+Exclude Star Menu - switch viewing all generals or only those who is not currently in your STAR menu (switch is off on picture).
+Selected First -  switch sorting all generals or only selected ones (switch is off on picture).
+With switches turned on press UPDATE to refresh your viewing/sorting.
+
+Click on NAME/STAR MENU/ARMY in header will sort the list of generals, next click will change sorting in reverse order. Click on any general on header will select all the generals of that type
+
+![Client_generals](https://user-images.githubusercontent.com/117689715/201454009-2b3d1436-df56-4725-9464-c9adebb6e6f6.jpg)
+
+Selected generals can be saved as a template for the next selection and loading.
 
 
