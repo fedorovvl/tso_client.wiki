@@ -60,7 +60,7 @@ Clicking on resources (right icon) will open window to send trades for that frie
 
 ### Generals by MkFera
 
-This is most functional and actively changing script for today
+This is the most functional and actively changing script for today
 
 Options menu
 
