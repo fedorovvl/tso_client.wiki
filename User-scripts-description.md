@@ -67,10 +67,15 @@ Options menu
 ![Client_generals_options](https://user-images.githubusercontent.com/117689715/201453609-f5eff2a9-9997-4d40-a7da-3e3b5b840b25.jpg)
 
 Sort by name - switch sorting order from alphabetical order to any order. It is not possible to determine the principle of sorting in any order, but it will by clarified in future.
+
 Hide Guests - switch viewing co-op friend's generals in adventures, where there are more than one general participates.
+
 Hide Unselected - switch viewing all generals or only selected ones (switch is off on picture).
+
 Exclude Star Menu - switch viewing all generals or only those who is not currently in your STAR menu (switch is off on picture).
+
 Selected First -  switch sorting all generals or only selected ones (switch is off on picture).
+
 With switches turned on press UPDATE to refresh your viewing/sorting.
 
 Click on NAME/STAR MENU/ARMY in header will sort the list of generals, next click will change sorting in reverse order. Click on any general on header will select all the generals of that type
