@@ -34,7 +34,26 @@ Also it shows estimated time of arrival for generals travelling to adventure or 
 
 ![Client_spec-duty_generals](https://user-images.githubusercontent.com/117689715/201452660-ac26c9cd-7170-4dac-85a8-f51aec189713.jpg)
 
-### Friends
+### Friends (Ctrl + F5) by MkFera and SirriS
+
+![Client_Friends](https://user-images.githubusercontent.com/117689715/201452949-4d67aac3-d46e-4fc9-8d91-db75fd64a95f.jpg)
+
+This is a very convenient script to get information about all your friends and guild members. A list can by sorted by any  of header's fields (Commands), for that you have to click on that header's filed, next click will sort friends in a reverse order.
+
+![Client_friends_header](https://user-images.githubusercontent.com/117689715/201452967-488986a6-260b-4e5c-a644-c2a91404632c.jpg)
+
+Also SirriS has added quick search for any friend - that list is filtering interactively with every input symbol
+
+![Client_friends_search](https://user-images.githubusercontent.com/117689715/201453032-58230320-9afc-48aa-a31b-09f59f698945.jpg)
+
+Click on heart next to STATUS or GUILD will select only those friends who is currently online and/or those who is your guild member, the heart will turn blue. Next click will turn the heart red (filter offline friends first)
+
+![Client_friends_status](https://user-images.githubusercontent.com/117689715/201453137-b7360585-5940-46dc-a0c4-ac5711805b41.jpg)
+
+Commands:
+
+
+
 
 
 
