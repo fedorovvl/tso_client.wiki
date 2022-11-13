@@ -103,7 +103,7 @@ In your %localappdata%\temp\tso_portable\usersripts folder, you can create a *.t
 
 reloadScripts - function, which runs when pressing HOT KEY - can be also viewed in files with scripts.
 
-82 - HOT KEY code (can be used from [here](https://www.toptal.com/developers/keycode/for/shift)
+82 - HOT KEY code (can be used from [here](https://www.toptal.com/developers/keycode/table-of-all-keycodes)
 
 true - attribute to combine CTRL key
 
