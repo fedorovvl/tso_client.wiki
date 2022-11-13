@@ -93,3 +93,18 @@ List of generals and their skill tree can be viewed not only on your own island 
 Button SEND allows you to send selected generals to star menu, in your own or hosted adventure (hosted adventure will be marked with asterisk * ). If you will run this script on adventure island you will also have a possibility to send generals to star menu/home/hosted (or your own) adventure.
 
 It is not possible to assign troops to generals running this script at the moment!
+
+### Features for advanced players
+
+If you would like to add your own HOT KEYS for any script, you can do it as follows:
+In your %localappdata%\temp\tso_portable\usersripts folder, you can create a *.txt file with one or several lines like this
+
+`addKeybBind(reloadScripts, 82, true);`
+
+reloadScripts - function, which runs when pressing HOT KEY - can be also viewed in files with scripts.
+
+82 - HOT KEY code (can be used from [here](https://www.toptal.com/developers/keycode/for/shift)
+
+true - attribute to combine CTRL key
+
+Convenient HOT KEYS also can be added not only for user scripts but also for system scripts in this %localappdata%\temp\tso_portable\sripts folder, which is written by SirriS
