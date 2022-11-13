@@ -97,7 +97,8 @@ It is not possible to assign troops to generals running this script at the momen
 ### Features for advanced players
 
 If you would like to add your own HOT KEYS for any script, you can do it as follows:
-In your %localappdata%\temp\tso_portable\usersripts folder, you can create a *.txt file with one or several lines like this
+
+You can create a *.txt file in your %localappdata%\temp\tso_portable\usersripts folder with one or several lines like this:
 
 `addKeybBind(reloadScripts, 82, true);`
 
@@ -107,4 +108,4 @@ reloadScripts - function, which runs when pressing HOT KEY - can be also viewed 
 
 true - attribute to combine CTRL key
 
-Convenient HOT KEYS also can be added not only for user scripts but also for system scripts in this %localappdata%\temp\tso_portable\sripts folder, which is written by SirriS
+Convenient HOT KEYS also can be added not only for user scripts but also for system scripts in this %localappdata%\temp\tso_portable\sripts folder, which is written by SirriS.
