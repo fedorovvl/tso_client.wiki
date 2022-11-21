@@ -143,7 +143,7 @@ Cooldown time will be shown for those buildings, which have need a time to recov
 
 In future it is planned to expand the functions of this windows by adding possibility to move to particular building by clicking to it. (We will inform you when this will be done)
 
-## Tools
+### Tools
 
 This section is designed for user scripts' management, which have become available since client's version 1.5.0.0 has become available to download.
 
@@ -169,7 +169,7 @@ At the bottom of this menu all your user scripts will be displayed and any hot k
 
 ![CLient_tools_menu_description](https://user-images.githubusercontent.com/117689715/201237692-c92745b0-a67c-47bc-a9a2-36d179cc85e3.jpg)
 
-## Shady dealings (F6)
+### Shady dealings (F6)
 
 New game feature. Shady dealings (auction with classic bidding process) conducted every week from Friday to Sunday. A lot itself will be predetermined automatically by BB server as well as a resource, for which it will be sold. Players cannot interfere in selecting those lots, they can just place a bid with a purpose to buy it as per classic auction process. The goods posted for sale are the same for all players zones. At the same time the goods sell separately for every particular zone. All UNUSED/OVERRIDEN bids will be returned to their buyers, but at the moment there is a bug in this game, which BB has promised to fix in the nearest future. Until the end of auction your bid can be be overridden by any player. The winner will become that player who will make the last greatest bid at the time the auction ends. Auction ends 21:00 GMT for EU Sandycove players. Please note, the time for auction is not synchronised between different players and their time zones, therefore somebody will have the end of auction later/earlier than others and vice versa.
 
