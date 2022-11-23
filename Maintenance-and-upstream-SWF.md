@@ -5,7 +5,7 @@ To make sure that the French players could also play successfully on TSO portabl
 
 ![client-upstream_SWF](https://user-images.githubusercontent.com/117689715/203581041-fffef85c-9b25-49ef-94d0-15f54987b7ce.jpg)
 
-On 23 November 2022 maintenance was also done on Russian, Polish and European servers, but German servers plan to do it **only on 24 November 2022!!!**. Therefore, if the players of abovenamed servers want to play on portable client on 23 November 2022, after maintenance, they have to check that box for upstream SWF as we already have an updated game (whereas German players still have to play on old SWF file - with untick box, respectively).
+On 23 November 2022 maintenance was also done on Russian, Polish and European servers, but German servers plan to do it **only on 24 November 2022!!!**. Therefore, if the players of abovenamed servers want to play on portable client on 23 November 2022, after maintenance, they have to check that box for upstream SWF as we already have an updated game (whereas German players still have to play on old SWF file - with unticked box, respectively).
 
 If you will start game with that box unticked you will get an error message to clear cache as you usually have when your SWF is not updated properly:
 
