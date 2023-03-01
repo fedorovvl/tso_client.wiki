@@ -116,9 +116,11 @@ The monitoring script generates two new commands in the tools menu
 - Building list
 - Building monitor
 
-Monitoring allows you to keep under control the situation of the buildings whether they are uploading or catalyzed
+Monitoring allows you to keep under control the situation of the buildings whether they are uploading or catalyzed.
+
 How Monitoring works:
 First go to Buildings List, look for and mark which buildings you want to be monitored
+
 ![image](https://user-images.githubusercontent.com/114618057/222170400-55831126-ed64-484e-bbc7-86066ab99955.png)
 
 After that, they will appear available in the Buildings Monitor command.
