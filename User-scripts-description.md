@@ -128,5 +128,6 @@ In this window you can:
 - define which sound to play for each notification type
 - enable/disable if the sound can played even when the game has the mute option activated
 - how many minutes to check the situation of the buildings.
+
 ![image](https://user-images.githubusercontent.com/114618057/222171213-d0cf1270-8ac1-4496-aee2-98fda387c373.png)
 
