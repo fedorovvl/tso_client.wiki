@@ -109,3 +109,17 @@ reloadScripts - function, which runs when pressing HOT KEY - can be also viewed 
 true - attribute to combine CTRL key
 
 Convenient HOT KEYS also can be added not only for user scripts but also for system scripts in this %localappdata%\temp\tso_portable\sripts folder, which is written by SirriS.
+
+### Building List and monitoring
+
+The monitoring script generates two new commands in the tools menu, I'll explain what their function is.
+Monitoring allows you to keep under control the situation of the buildings whether they are uploading or catalyzed
+How Monitoring works:
+First go to List of Buildings, look for and mark which buildings you want to be monitored
+![image](https://user-images.githubusercontent.com/114618057/222170400-55831126-ed64-484e-bbc7-86066ab99955.png)
+
+After that, they will appear available in the Monitored Buildings option.
+In this window you can enable the notification, and for each of the buildings decide whether to be notified when the upgrade ends or when the buff ends
+You can also define which sound to play for each notification type, if it plays even when the game has the mute option activated, and how many minutes to check the situation of the buildings.
+![image](https://user-images.githubusercontent.com/114618057/222171213-d0cf1270-8ac1-4496-aee2-98fda387c373.png)
+
