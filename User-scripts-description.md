@@ -112,14 +112,21 @@ Convenient HOT KEYS also can be added not only for user scripts but also for sys
 
 ### Building List and monitoring
 
-The monitoring script generates two new commands in the tools menu, I'll explain what their function is.
+The monitoring script generates two new commands in the tools menu
+- Building list
+- Building monitor
+
 Monitoring allows you to keep under control the situation of the buildings whether they are uploading or catalyzed
 How Monitoring works:
-First go to List of Buildings, look for and mark which buildings you want to be monitored
+First go to Buildings List, look for and mark which buildings you want to be monitored
 ![image](https://user-images.githubusercontent.com/114618057/222170400-55831126-ed64-484e-bbc7-86066ab99955.png)
 
-After that, they will appear available in the Monitored Buildings option.
-In this window you can enable the notification, and for each of the buildings decide whether to be notified when the upgrade ends or when the buff ends
-You can also define which sound to play for each notification type, if it plays even when the game has the mute option activated, and how many minutes to check the situation of the buildings.
+After that, they will appear available in the Buildings Monitor command.
+In this window you can:
+- enable/disable the notification
+- for each of the buildings , decide whether to be notified when the upgrade ends or when the buff ends
+- define which sound to play for each notification type
+- enable/disable if the sound can played even when the game has the mute option activated
+- how many minutes to check the situation of the buildings.
 ![image](https://user-images.githubusercontent.com/114618057/222171213-d0cf1270-8ac1-4496-aee2-98fda387c373.png)
 
