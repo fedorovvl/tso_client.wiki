@@ -23,8 +23,7 @@ You can use some parameters for client shortcut, click on '?' to see all
 
 All list.
 
-
-![image](https://user-images.githubusercontent.com/76757249/200333142-9d6c7cc1-4ff9-4159-8142-d7fe14277379.png)
+![image](https://user-images.githubusercontent.com/12595739/222508111-1eb2ec5a-3cb5-4f59-a728-079ea5a851fa.png)
 
 You can use some parameters below for client shortcut.
 
