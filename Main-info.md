@@ -54,6 +54,9 @@ Additionally settings.date keeps information about your language, window, collec
 
 `client.exe --http_timeout 60000` - sets timeout for server connection in milliseconds. Default value is 20000 miliseconds. Could be useful if your internet connection is slow or unstable. Typical reason to increase it - authorization error by timeout. 
 
+Example of complex runnig bat file:
+`client.exe --autologin --config julius.dat --clientconfig NICKNAME --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
+
 
 ## Client's browser with a game
 
