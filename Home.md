@@ -4,8 +4,8 @@
 
 ![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
 
-1. This button deletes a content of USERSCRIPTS folder inside tso_portable folder here: %localappdata%\temp\tso_portable\Userscripts
-2. This button opens the client's work folder (%localappdata%\temp\tso_portable).
+1. This button deletes a content of USERSCRIPTS folder inside tso_portable folder here: %localappdata%\tso_portable\Userscripts
+2. This button opens the client's work folder (%localappdata%\tso_portable).
 3. Version info
 4. Login e-mail (normally your email, which is registered with your Ubisoft account)
 5. Password
