@@ -7,8 +7,9 @@
 3. Version info
 4. Login e-mail (normally your email, which is registered with your Ubisoft account)
 5. Password
-6. You need to check this box if you have maintenance earlier than in all other worlds (now, this is France realms).
-7. 'Select' listbox - the list of available game worlds.
+6. You need to check this box if you have maintenance earlier than in all other worlds (now, this is France realms). 
+   Note! Starting form version 1.5.4.4 checkbox does nothing, choice of correct cwf happens automatically.
+7. 'Select' listbox - the list of available game worlds. Starting from version 1.5.4.4 you can choose test server as well. It is located at the bottom of the list. **Warning! ** Starting client on the test server overwrites client.cwf in folder tso_portable. If you like to avoid this - use parameter --tsofolder <folder_name> (see detailed description below).
 8. The button for start connection.
 9. The info line with current status of client.
 10. Exit from client
