@@ -3,7 +3,7 @@
 * [Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
 * [клиент для Android](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Android-а) 
 * [клиент для Linux](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Linux) 
-* [клиент и подсветка для Mac]()
+* [клиент и подсветка для Mac](https://github.com/fedorovvl/tso_client/wiki/Клиент-и-подсветка-для-Mac)
 * [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) 
 
 English wiki
