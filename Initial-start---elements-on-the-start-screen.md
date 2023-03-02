@@ -1,5 +1,3 @@
-# Welcome to TSO client wiki!
-
 ## Initial start - elements on the start screen
 
 ![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
