@@ -5,7 +5,7 @@
 
 
 English wiki
-* [Initial start - elements on the start screen](https://github.com/fedorovvl/tso_client/wiki/Initial-start---elements-on-the-start-screen) 
+* [Main info](https://github.com/fedorovvl/tso_client/wiki/Main-info) 
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) 
 
