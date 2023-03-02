@@ -1,8 +1,8 @@
 Русская справка
 * [Общая информация о клиенте](https://github.com/fedorovvl/tso_client/wiki/Общая-информация-о-клиенте) 
 * [Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
+* [Как играть на Android-е](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Android-а) 
 * [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) 
-
 
 English wiki
 * [Main info](https://github.com/fedorovvl/tso_client/wiki/Main-info) 
