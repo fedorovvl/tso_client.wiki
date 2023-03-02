@@ -23,6 +23,7 @@ You can use some parameters for client shortcut, click on '?' to see all
 
 All list.
 
+
 ![image](https://user-images.githubusercontent.com/76757249/200333142-9d6c7cc1-4ff9-4159-8142-d7fe14277379.png)
 
 You can use some parameters below for client shortcut.
@@ -35,13 +36,25 @@ You can use some parameters below for client shortcut.
 
 `client.exe --skip` - allows to skip up to date checking of client.swf (this parameter will be useful in any problems with sirris.tsomaps.com). Warning! To update client.swf you will need to remove it after maintenance.
 
-`client.exe --autologin` - allows to start client with login/password from setting.dat file automatically without Ubicollect question screen and without collectible item highlights.
+`client.exe --autologin` - allows to start client with login/password from setting.dat
 
 `client.exe --autologin --collect` - same as the previous one, but with collectible item highlights. Warning! UbiCollect should be running!
 
 `client.exe --window [fullscreen|maximized]` - start game fullscreen or in maximized window
 
-`client.exe --config file.dat` - allow to start client with login/password from custom file.dat. You can use different config files for different accounts in one folder. 
+`client.exe --config file.dat` - allow to start client with login/password from custom file.dat. You can use different config files for different accounts in one folder. If file does not exist settings.dat will be created, you should rename it to file.dat or whatever name you prefer.
+
+`client.exe --clientconfig NICKNAME`. **NICKNAME - is a case sensitive parameter, do not replace it by your nickname.** On first start creates in folder tso_portable file with settings named like your_nickname.json instead of settings.json. Next starts use this file automatically. Here client keeps settings such as template folders, user scripts, default filters. This could be useful for those who has multiple accounts on the same computer.
+
+`client.exe --fastlogin`. Parameter allows you to skip all Ubisoft authorization steps and run client instantly. 
+**Important note!** First run should be done without this parameter, it writes authorization token to file settings.dat and then uses it for subsequent auth. **Any log-in from another place (from another computer, from browser to Settlers main page and so on) will make this token invalid and you will get authorization error.** 
+
+Additionally settings.date keeps information about your language, window, collect, clientconfig and so on if they were specified during start. This actually means if you first run "client.exe --lang ru --window maximized --collect", second run "client.exe --fastlogin" will start with Russian language, maximized window and UbiCollect enabled.
+
+`client.exe --tsofolder some_folder_name` - allows to set alternative folder for working files instead of tso_portable. Useful for multiple accounts on the same computer or for playing on test server.
+
+`client.exe --http_timeout 60000` - sets timeout for server connection. Could be useful if your internet connection is slow or unstable. Typical reason to increase it - authorization error by timeout. 
+
 
 ## Client's browser with a game
 
@@ -58,7 +71,7 @@ Also you can see menu elements (tabs), in brackets hot keys are shown. Relates t
 
 Zone filter allows you to apply any of suggested visual effects. This effect applies to home island, adventure island and when visiting your friend's island. Selected filter lasts until you restart a client. After next start the default filter will be applied - NONE or that, which you had temporary applied for fixed period of time.
 
-Update (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronising visual data on your PC display with data on BB game server.
+Update (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronizing visual data on your PC display with data on BB game server.
 This action lets you fix such bugs like switching places amongst generals upon landing on adventure island, not shown quests or elements of collectibles on adventure island, continuous fighting (already destroyed enemies' camps by you or your co-operative players are shown with eternal fighting).
 
 **Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC.
