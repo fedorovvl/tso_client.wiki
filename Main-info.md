@@ -47,7 +47,7 @@ You can use some parameters below for client shortcut.
 `client.exe --clientconfig NICKNAME`. **NICKNAME - is a case sensitive parameter, do not replace it by your nickname.** On first start creates in folder tso_portable file with settings named like your_nickname.json instead of settings.json. Next starts use this file automatically. Here client keeps settings such as template folders, user scripts, default filters. This could be useful for those who has multiple accounts on the same computer.
 
 `client.exe --fastlogin`. Parameter allows you to skip all Ubisoft authorization steps and run client instantly. 
-**Important note!** First run should be done without this parameter, it writes authorization token to file settings.dat and then uses it for subsequent auth. **Any log-in from another place (from another computer, from browser to Settlers main page and so on) will make this token invalid and you will get authorization error.** 
+**Important note!** First run should be done without this parameter, it writes authorization token to file settings.dat and then uses it for subsequent auth. **Any log-in from another place (from another computer, from browser to Settlers main page and so on) will make this token invalid and you will get authorization error on next client start.** 
 
 Additionally settings.date keeps information about your language, window, collect, clientconfig and so on if they were specified during start. This actually means if you first run "client.exe --lang ru --window maximized --collect", second run "client.exe --fastlogin" will start with Russian language, maximized window and UbiCollect enabled.
 
