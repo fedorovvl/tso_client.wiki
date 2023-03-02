@@ -53,7 +53,7 @@ Additionally settings.date keeps information about your language, window, collec
 
 `client.exe --tsofolder some_folder_name` - allows to set alternative folder for working files instead of tso_portable. Useful for multiple accounts on the same computer or for playing on test server.
 
-`client.exe --http_timeout 60000` - sets timeout for server connection. Could be useful if your internet connection is slow or unstable. Typical reason to increase it - authorization error by timeout. 
+`client.exe --http_timeout 60000` - sets timeout for server connection in milliseconds. Default value is 20000 miliseconds. Could be useful if your internet connection is slow or unstable. Typical reason to increase it - authorization error by timeout. 
 
 
 ## Client's browser with a game
