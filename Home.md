@@ -1,13 +1,13 @@
 Русская справка
-[Общая информация о клиенте](https://github.com/fedorovvl/tso_client/wiki/Общая-информация-о-клиенте) 
-[Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
-[Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) 
+* [Общая информация о клиенте](https://github.com/fedorovvl/tso_client/wiki/Общая-информация-о-клиенте) 
+* [Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
+* [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) 
 
 
 English wiki
-[Welcome to TSO client wiki!](https://github.com/fedorovvl/tso_client/wiki/Welcome-to-TSO-client-wiki!) 
-[User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
-[Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) 
+* [Welcome to TSO client wiki!](https://github.com/fedorovvl/tso_client/wiki/Welcome-to-TSO-client-wiki!) 
+* [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
+* [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) 
 
 
 
