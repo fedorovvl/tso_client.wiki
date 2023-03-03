@@ -120,8 +120,11 @@ Monitoring allows you to keep under control the situation of the buildings wheth
 
 How Monitoring works:
 First go to Buildings List, look for and mark which buildings you want to be monitored
+The "Mark Upgrading" button adds all those buildings currently being updated to the list of monitored buildings.
+The "Clear selected" button removes from the list of monitored buildings all those that are marked for updating.
 
-![image](https://user-images.githubusercontent.com/114618057/222170400-55831126-ed64-484e-bbc7-86066ab99955.png)
+![2023-03-03_10h12_42](https://user-images.githubusercontent.com/114618057/222742572-31dd877c-a0ef-4505-9839-a5893c3afaa1.png)
+
 
 After that, they will appear available in the Buildings Monitor command.
 In this window you can:
@@ -131,5 +134,6 @@ In this window you can:
 - enable/disable if the sound can played even when the game has the mute option activated
 - how many minutes to check the situation of the buildings.
 
-![image](https://user-images.githubusercontent.com/114618057/222171213-d0cf1270-8ac1-4496-aee2-98fda387c373.png)
+![2023-03-03_10h13_48](https://user-images.githubusercontent.com/114618057/222742678-1bc99149-b776-4cd5-87c3-8bfa3e5efcd3.png)
+
 
