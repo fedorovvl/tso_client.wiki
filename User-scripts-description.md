@@ -120,8 +120,8 @@ Monitoring allows you to keep under control the situation of the buildings wheth
 
 How Monitoring works:
 First go to Buildings List, look for and mark which buildings you want to be monitored
-The "Mark Upgrading" button adds all those buildings currently being updated to the list of monitored buildings.
-The "Clear selected" button removes from the list of monitored buildings all those that are marked for updating.
+- The "Mark Upgrading" button adds all those buildings currently being updated to the list of monitored buildings.
+- The "Clear selected" button removes from the list of monitored buildings all those that are marked for updating.
 
 ![2023-03-03_10h12_42](https://user-images.githubusercontent.com/114618057/222742572-31dd877c-a0ef-4505-9839-a5893c3afaa1.png)
 
