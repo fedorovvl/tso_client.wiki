@@ -12,8 +12,9 @@ English wiki
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) 
 
 
-
-
+Discord servers
+* Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
+* A separate channel of Dvoriane's RU server for non-Russian speaking players - https://discord.gg/jQZnNAXg99
 
 
 
