@@ -1,3 +1,6 @@
+## Troubleshooting
+[Here](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting) is the page with explanation and solutions for most common and bewildering TSO client problems.
+
 ## Initial start - elements on the start screen
 
 ![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
