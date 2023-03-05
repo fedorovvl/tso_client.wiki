@@ -4,7 +4,7 @@
 https://sirris.tsomaps.com/vedroid-play/client.apk
 и установить файл apk на устройство  (Приложение имеет имя  TSOclient). Важно!  На устройстве должна быть разрешена установка из сторонних источников.
 После каждых тех работ перед обновлением обязательно удалить прошлую версию клиента через Приложения (ищем по имени TSOclient).
-В браузере на устройстве перейти на страницу авторизации  https://sirris.tsomaps.com/vedroid-play/  и ввести логин/пароль от игрового акка для авторизации.
+В браузере на устройстве перейти на страницу авторизации (для РУ-серверов это https://sirris.tsomaps.com/vedroid-play/)  и ввести логин/пароль от игрового акка для авторизации.
 Внимание! На почту может прийти  уведомление, что произведен вход с IP из Германии - это нормально.
 Дождаться появления в браузере синей кнопки Play и нажать ее. Андроид-клиент запустится автоматически.
 Если все сделано правильно - игра запустится.
@@ -12,3 +12,11 @@ https://sirris.tsomaps.com/vedroid-play/client.apk
 
 После каждых тех работ надо будет ждать  обновления и заново переустанавливать apk
 ВАЖНО! Перед установкой новой версии apk сначала удалите старую (ищем по названию TSOclient).
+
+В настоящее время Android клиент поддерживает следующие игровые зоны
+Brazil/Portuguese - https://sirris.tsomaps.com/vedroid-play-br/
+European - https://sirris.tsomaps.com/vedroid-play-en/
+France - https://sirris.tsomaps.com/vedroid-play-fr/
+Germany - https://sirris.tsomaps.com/vedroid-play-de/
+Polski - https://sirris.tsomaps.com/vedroid-play-pl/
+Russian - https://sirris.tsomaps.com/vedroid-play/
