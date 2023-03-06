@@ -53,8 +53,6 @@ Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicolle
 ***
 # Barra de navegación del cliente
 
-## Encabezado
-
 En el encabezado del cliente, puedes ver el nombre del servidor y el nick del jugador (El ejemplo muestra el servidor español Tierras Salvajes y el nick USER). También se ven los elementos del menú (pestañas), las teclas de acceso rápido, que se ven entre paréntesis, y la versión del cliente.
 
 ![Screenshot_41](https://user-images.githubusercontent.com/116684854/223098330-92b5ba42-0621-403b-b8af-fa3b026ec3d9.png)
@@ -79,7 +77,7 @@ Envía una solicitud al servidor BlueByte para que se actualice tu zona de inici
 Abre una pestaña de debug, uso de programadores de scripts.
 
 ![Screenshot_52](https://user-images.githubusercontent.com/116684854/223106339-c3e91bed-ed0d-4bcd-92dd-2f9a4b139e0b.png)
-
+***
 ## Especialistas
 
 ### Explorador (F3) y Geólogo (F4)
@@ -122,8 +120,7 @@ Una vez presionado el botón, los generales comenzarán a cargarse poco a poco, 
 
 ![](https://i.imgur.com/ioGPJQK.png)
 
-Este script está muy relacionado con otro userscript que se llama "Adventures Shortcut" creado por Mk_Fera y SirriS, haz click aquí para más información. (todavía no hay link)
-
+Este script está muy relacionado con otro userscript que se llama "Adventures Shortcut" creado por Mk_Fera y SirriS.
 ***
 ## Edificios
 ### Potenciadores (F5)
@@ -163,7 +160,7 @@ Negocios turbios realizados todas las semanas de viernes a domingo **¡¡¡Nota 
 
 Antes de comenzar a hacer ofertas, debe pagar un pago único de membresía que actualmente es de 10,000 monedas de oro.
 
-![Screenshot_64](https://user-images.githubusercontent.com/116684854/223147768-666b0a0d-0a85-4017-84dc-9f0b536602d4.png)ç
+![Screenshot_64](https://user-images.githubusercontent.com/116684854/223147768-666b0a0d-0a85-4017-84dc-9f0b536602d4.png)
 
 Si has pagado la tarifa de membresía única y hay una subasta, verás la siguiente ventana a continuación con información sobre el artículo, los recursos para los que se está negociando, el precio de inicio del lote y la cantidad de incremento, la cantidad de ofertas ya realizadas y un jugador quien es actualmente el mejor postor del artículo.
 
@@ -174,7 +171,7 @@ Para realizar una oferta, debes tener la cantidad requerida de recursos para el 
 **¡Nota importante!** - ¡Los recursos solo se pueden contabilizar en el almacenamiento y no en su menú estrella!
 
 Si tienes suficientes recursos y estás listo para participar en la subasta, presione el botón "Pujar". Hasta el final de la subasta, cualquier jugador puede anular su oferta. El ganador será el jugador que haga la oferta más alta antes del final de la subasta. Si ganas la subasta, recibirás un correo electrónico en el juego con el artículo vendido en aproximadamente 20-30 minutos después del final de la subasta.
-
+***
 ## Herramientas
 
 Esta sección está diseñada para la gestión de userscripts, que están disponibles desde la versión 1.5.0.0 del cliente.
@@ -196,4 +193,4 @@ Descripción: Definición del script abreviado.
 Status: [ok - script correcto y actualizado] [diferente - script es distinto al más reciente, requiere actualizar]
 Installed: Las cajas de verificación están marcadas si el script ya está instalado, las casillas vacías contra otros scripts muestran que esos scripts están disponibles para su instalación en GitHub. Para instalar nuevos scripts, marque las casillas necesarias y presione el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencias" y se actualizarán todos los scripts marcados. No olvide presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
 
-**¡Noticia importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente su computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
+**¡Nota importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente su computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
