@@ -199,4 +199,5 @@ Installed: Las cajas de verificación están marcadas si el script ya está inst
 ## Ayuda
 
 Esta pestaña simplemente ofrece enlaces a la misma wiki que estás leyendo y a los distintos servidores de Discord de la comunidad. También hay enlaces para hacer donativos a SirriS.
+
 ![Screenshot_69](https://user-images.githubusercontent.com/116684854/223163080-cb8d70bb-9792-4e23-980e-4fc9e9b5c617.png)
