@@ -14,7 +14,7 @@ https://sirris.tsomaps.com/vedroid-play/client.apk
 ВАЖНО! Перед установкой новой версии apk сначала удалите старую (ищем по названию TSOclient).
 
 В настоящее время Android клиент поддерживает следующие игровые зоны
-B* razil/Portuguese - https://sirris.tsomaps.com/vedroid-play-br/
+* Brazil/Portuguese - https://sirris.tsomaps.com/vedroid-play-br/
 * European - https://sirris.tsomaps.com/vedroid-play-en/
 * France - https://sirris.tsomaps.com/vedroid-play-fr/
 * Germany - https://sirris.tsomaps.com/vedroid-play-de/
