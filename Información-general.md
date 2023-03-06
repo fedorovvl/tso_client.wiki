@@ -179,7 +179,8 @@ En la parte inferior de este menú, se mostrarán todos los userscripts instalad
 
 ![Screenshot_67](https://user-images.githubusercontent.com/116684854/223151096-9bcd7e6b-3584-4c28-934a-daaee2024aa5.png)
 
-### Actualizar: Recarga de todos los scripts de usuario. No olvide pulsar Actualizar después de modificar un script.
+### Actualizar
+Recarga de todos los scripts de usuario. No olvide pulsar Actualizar después de modificar un script.
 
 ### Opciones
 Ofrece la lista de scripts verificados por SirriS listos para ser instalados y informa sobre su útilidad y estado actual.
