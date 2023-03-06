@@ -153,8 +153,8 @@ Aquí podemos ver el tamaño de la cola, el tiempo estimado y la data de finaliz
 ![Screenshot_63](https://user-images.githubusercontent.com/116684854/223144079-2295cc65-0c43-4fb1-a343-8a375cc553ca.png)
 
 Al dar click sobre el nombre del edificio, se te abrirá el edificio que seleccionaste.
-
-### Tejemanejes turbios (F6)
+***
+## Tejemanejes turbios (F6)
 
 Negocios turbios realizados todas las semanas de viernes a domingo **¡¡¡Nota importante!!! de momento no se hacen mas subastas debido a que esto generaba un problema de rendimiento muy grave relacionado con el Zone Refresh a cada vez que se hacía una puja**. Un lote en sí mismo será predeterminado automáticamente por el servidor, así como un recurso por el cual se pujará. Los jugadores pueden hacer una puja, los bienes puestos a la venta son los mismos para todos los servidores y los artículos se venden por separado (1) para cada servidor. Todas las ofertas superadas serán devueltas a sus compradores. El ganador se convertirá en aquel jugador que haga la última oferta más alta en el momento en que termine la subasta. La subasta finaliza a las 21:00 h ESP. Ten en cuenta que la hora de la subasta no está sincronizada entre los diferentes servidores y sus zonas horarias, por lo tanto, alguien terminará la subasta más tarde o antes que otros y viceversa.
 
