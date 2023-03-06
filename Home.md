@@ -12,13 +12,12 @@ English wiki
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) 
 
-Wiki Española
+Wiki española
 * [Información y parámetros de arranque](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general)
+* Solución de problemas
+* Descripción de Userscripts
+* [FAQ] Preguntas frecuentes
 
 Discord servers
 * Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
 * A separate channel of Dvoriane's RU server for non-Russian speaking players - https://discord.gg/jQZnNAXg99
-
-
-
-
