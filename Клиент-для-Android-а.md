@@ -5,7 +5,7 @@ https://sirris.tsomaps.com/vedroid-play/client.apk
 и установить файл apk на устройство  (Приложение имеет имя  TSOclient). Важно!  На устройстве должна быть разрешена установка из сторонних источников.
 После каждых тех работ перед обновлением обязательно удалить прошлую версию клиента через Приложения (ищем по имени TSOclient).
 В браузере на устройстве перейти на страницу авторизации (для РУ-серверов это https://sirris.tsomaps.com/vedroid-play/)  и ввести логин/пароль от игрового акка для авторизации.
-Внимание! На почту может прийти  уведомление, что произведен вход с IP из Германии - это нормально.
+Внимание! На почту может прийти  уведомление, что произведен вход с IP из Германии/Франции/другой страны - это нормально.
 Дождаться появления в браузере синей кнопки Play и нажать ее. Андроид-клиент запустится автоматически.
 Если все сделано правильно - игра запустится.
 Масштабировать элементы интерфейса нельзя - только карту.
@@ -14,9 +14,18 @@ https://sirris.tsomaps.com/vedroid-play/client.apk
 ВАЖНО! Перед установкой новой версии apk сначала удалите старую (ищем по названию TSOclient).
 
 В настоящее время Android клиент поддерживает следующие игровые зоны
-Brazil/Portuguese - https://sirris.tsomaps.com/vedroid-play-br/
-European - https://sirris.tsomaps.com/vedroid-play-en/
-France - https://sirris.tsomaps.com/vedroid-play-fr/
-Germany - https://sirris.tsomaps.com/vedroid-play-de/
-Polski - https://sirris.tsomaps.com/vedroid-play-pl/
-Russian - https://sirris.tsomaps.com/vedroid-play/
+B* razil/Portuguese - https://sirris.tsomaps.com/vedroid-play-br/
+* European - https://sirris.tsomaps.com/vedroid-play-en/
+* France - https://sirris.tsomaps.com/vedroid-play-fr/
+* Germany - https://sirris.tsomaps.com/vedroid-play-de/
+* Polski - https://sirris.tsomaps.com/vedroid-play-pl/
+* Russian - https://sirris.tsomaps.com/vedroid-play/
+
+Альтернативная вариант авторизации через Главную страницу (актуальный *.apk должен быть установлен)
+Альтернативный (через Главную) вариант авторизации
+1. Ставим браузер https://github.com/fork-maintainers/iceraven-browser
+2. Ищем и ставим в нем аддон tampermonkey
+3. Устанавливаем скрипт https://sirris.tsomaps.com/TSOlastBreath.user.js
+4. Заходим на Главную как обычно
+5. Жмем на Old client 
+ 
