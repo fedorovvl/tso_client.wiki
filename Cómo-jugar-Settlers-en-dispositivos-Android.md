@@ -1,5 +1,3 @@
-# Cómo jugar Settlers en dispositivos Android
-
 * 1-1. Instalamos el navegador https://github.com/fork-maintainers/iceraven-browser/releases. ¡Importante! La instalación desde fuentes de terceros debe estar permitida en el dispositivo. Elegimos apk para su conjunto de chips, cómo encontrar el conjunto de chips para su dispositivo: buscamos en Google.
 
 ![Screenshot_70](https://user-images.githubusercontent.com/116684854/223169078-2f20f9a8-d9fa-4cb1-8576-efcfd0fec0dd.png)
