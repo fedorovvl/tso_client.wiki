@@ -22,10 +22,9 @@ B* razil/Portuguese - https://sirris.tsomaps.com/vedroid-play-br/
 * Russian - https://sirris.tsomaps.com/vedroid-play/
 
 Альтернативная вариант авторизации через Главную страницу (актуальный *.apk должен быть установлен)
-Альтернативный (через Главную) вариант авторизации
 1. Ставим браузер https://github.com/fork-maintainers/iceraven-browser
 2. Ищем и ставим в нем аддон tampermonkey
 3. Устанавливаем скрипт https://sirris.tsomaps.com/TSOlastBreath.user.js
 4. Заходим на Главную как обычно
 5. Жмем на Old client 
- 
+6. Ждем загрузки и играем 
