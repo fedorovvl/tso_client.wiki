@@ -195,3 +195,8 @@ Status: [ok - script correcto y actualizado] [diferente - script es distinto al 
 Installed: Las cajas de verificación están marcadas si el script ya está instalado, las casillas vacías contra otros scripts muestran que esos scripts están disponibles para su instalación en GitHub. Para instalar nuevos scripts, marque las casillas necesarias y presione el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencias" y se actualizarán todos los scripts marcados. No olvide presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
 
 **¡Nota importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente su computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
+***
+## Ayuda
+
+Esta pestaña simplemente ofrece enlaces a la misma wiki que estás leyendo y a los distintos servidores de Discord de la comunidad. También hay enlaces para hacer donativos a SirriS.
+![Screenshot_69](https://user-images.githubusercontent.com/116684854/223163080-cb8d70bb-9792-4e23-980e-4fc9e9b5c617.png)
