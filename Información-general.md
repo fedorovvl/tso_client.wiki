@@ -50,3 +50,38 @@ Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicolle
 * `client.exe --autologin --config test.dat --window maximized --clientconfig NICKNAME --lang es --tsofolder tso_alternativa --http_timeout 60000`
 * Y luego del primer arranque, borrar todo y poner simplemente:
 * `client.exe --fastlogin`
+***
+# Barra de navegación del cliente
+
+## Cabecera
+
+En el encabezado del cliente, puede ver el nombre del servidor TSO y el apodo de un jugador (El ejemplo muestra el servidor español Tierras Salvaje y el nombre del jugador USER como ejemplo). También puede ver los elementos del menú (pestañas), entre paréntesis se muestran las teclas de acceso rápido. La imagen está sacada con la versión 1.5.5.1 del cliente.
+
+![Screenshot_41](https://user-images.githubusercontent.com/116684854/223098330-92b5ba42-0621-403b-b8af-fa3b026ec3d9.png)
+
+## General
+
+### Opciones
+En el menú de opciones tenemos varias configuraciones para modificar que nos facilitarán el manejo del cliente; modificar la manera en la que se muestran las distintas pestañas de la barra de navegación; escoger un filtro del juego predeterminado; modificar el formato de fechas; seleccionar un directorio para las plantillas de scripts; escoger tareas predeterminadas para los especialistas; modificar el modo de cálculo de tiempo y "Force use GC" (Garbage Collector), lo cual significa "Forzar el uso del recolector de basura" y sirve para reducir el consumo de datos.
+Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de Guardar, y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
+
+![Screenshot_50](https://user-images.githubusercontent.com/116684854/223102201-f2bbdcd5-9108-4511-aa62-d09ec0884ae8.png)
+
+### Filtro
+El filtro de zona le permite aplicar cualquiera de los efectos visuales sugeridos. Este efecto se aplica a la isla de origen, la isla de aventura y cuando visitas la isla de tu amigo. El filtro seleccionado dura hasta que se reinicia el cliente. Después del próximo inicio, se volverá a poner el filtro predeterminado. Para que el filtro del mapa quede permanente, se debe escoger el filtro deseado en la pestaña de Opciones.
+
+### Actualizar (F2)
+Envía una solicitud al servidor BlueByte para que se actualice tu zona de inicio. Se toma la misma acción cuando va a la isla de una aventura o cuando regresas a casa, sincroniza los datos en el servidor con los datos visuales en la pantalla de tu PC. Esta acción te permite corregir varios errores gráficos como; la posición de las guarniciones de los generales al aterrizar en la isla de la aventura; las misiones no mostradas; los coleccionables en la isla de la aventura o la lucha eterna (los campamentos enemigos ya destruidos por ti o tus compañeros luchan eternamente).
+
+**¡Importante!** Muy a menudo, la actualización (F2) puede causar una pérdida de memoria y, como resultado, su cliente puede congelarse, especialmente en PC antiguos o básicos.
+
+### Debug window
+Abre una pestaña de debug, uso de programadores de scripts.
+
+![Screenshot_52](https://user-images.githubusercontent.com/116684854/223106339-c3e91bed-ed0d-4bcd-92dd-2f9a4b139e0b.png)
+
+## Especialistas
+
+
+
+
