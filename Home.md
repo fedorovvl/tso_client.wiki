@@ -16,6 +16,7 @@ Wiki española
 * [Información y parámetros de arranque](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general)
 * Solución de problemas
 * Descripción de Userscripts
+* Cómo jugar para Android
 * [FAQ] Preguntas frecuentes
 
 Discord servers
