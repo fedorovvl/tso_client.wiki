@@ -2,8 +2,9 @@
 
 1. Предварительный порядок действий:
 
-* 1-1. Ставим браузер https://github.com/fork-maintainers/iceraven-browser
-* 1-2. Ищем и добавляем в браузер аддон tampermonkey
+* 1-1. Ставим браузер https://github.com/fork-maintainers/iceraven-browser/releases. **Важно!** На устройстве должна быть разрешена установка из сторонних источников. Выбираем exe для вашего чипсета, как узнать чипсет для Вашего устройства - ищем в Гугле.
+![image](https://user-images.githubusercontent.com/76757249/223116190-c60207c0-6f22-4fc5-b934-1d2eafe7f91b.png)
+* 1-2. Ищем и добавляем в установленный браузер аддон tampermonkey
 * 1-3. Устанавливаем скрипт https://sirris.tsomaps.com/TSOlastBreath.user.js
 * 1-4. Устанавливаем client.apk - скачать по ссылке https://sirris.tsomaps.com/vedroid-play/client.apk и установить файл apk на устройство (Приложение имеет имя TSOclient). **Важно!** На устройстве должна быть разрешена установка из сторонних источников. Перед установкой новой версии apk сначала удалите старую (ищем по названию TSOclient).
 
