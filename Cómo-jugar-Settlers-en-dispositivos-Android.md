@@ -7,6 +7,6 @@
 * 1-4. Instalamos client.apk: Descárgalo desde el enlace https://sirris.tsomaps.com/vedroid-play/client.apk e instalamos el archivo apk en el dispositivo (la aplicación se llama TSOclient). Antes de instalar una nueva versión .apk, primero elimina la anterior (buscando el nombre TSOclient). ¡Importante! La instalación desde fuentes de terceros debe estar permitida en el dispositivo.
 ## Cómo jugar
 * 2-1. En el navegador Iceraven (desde el paso 1-1) vamos a la página principal del juego e iniciamos sesión como de costumbre.
-* 2-2. Hacemos clic en Cliente antiguo. **¡Atención!** No marques la opción "Highlight", ya que no tenemos UbiCollect en el dispositivo Android.
-* 2-3. Esperamos para descargar y jugar.
+* 2-2. Hacemos clic en "Old Client". **¡Atención!** No marques la opción "Highlight", ya que no tenemos UbiCollect en el dispositivo Android.
+* 2-3. Esperamos a que cargue y jugamos.
 **¡IMPORTANTE!** Después de cada mantenimiento del juego, esperamos la actualización de la aplicación y repetimos 1-4.
