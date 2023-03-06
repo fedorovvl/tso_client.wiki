@@ -37,7 +37,7 @@ Puedes usar algunos parámetros de arranque creando un acceso directo del client
 
 `client.exe --clientconfig NICKNAME.` - **NICKNAME: Es un valor que distingue entre mayúsculas y minúsculas, cópialo tal cual. No es necesario que lo reemplaces por tu nick.** En el primer inicio, el cliente crea en la carpeta el archivo tso_portable con la configuración denominada tu_nick.json en lugar de settings.json. Si usa cualquier otra cosa que no sea NICKNAME (por ejemplo, --clientconfig test), se usará tal cual, sin reemplazo, y el archivo se llamará test.json. En el archivo .json el cliente mantiene configuraciones como carpetas de plantillas, scripts, filtros predeterminados. Esto podría ser útil para aquellos que tienen varias cuentas en la misma computadora.
 
-`cliente.exe --fastlogin.` - **No recomendado a menos que comprenda los posibles problemas. Lee atentamente este párrafo.**. El parámetro te permite omitir todos los pasos de autorización de Ubisoft y ejecutar el cliente al instante. La primera ejecución debe realizarse sin este parámetro, escribe el token de autorización en el archivo settings.dat y luego lo usa para la autenticación posterior. Cualquier inicio de sesión desde otro lugar (desde otra computadora, desde el navegador hasta la página principal de Settlers, etc.) hará que este token se invalide y obtendrá un error (el tipo dando martillazos al ordenador) en el próximo inicio del cliente.
+`cliente.exe --fastlogin.` - **No recomendado a menos que comprendas los posibles problemas. Lee atentamente este párrafo.**. El parámetro te permite omitir todos los pasos de autorización de Ubisoft y ejecutar el cliente al instante. La primera ejecución debe realizarse sin este parámetro, escribe el token de autorización en el archivo settings.dat y luego lo usa para la autenticación posterior. Cualquier inicio de sesión desde otro lugar (desde otra computadora, desde el navegador hasta la página principal de Settlers, etc.) hará que este token se invalide y obtendrá un error (el tipo dando martillazos al ordenador) en el próximo inicio del cliente.
 
 Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicollect, clientconfig, etc., si se especificaron durante la primera ejecución. Esto significa que si en tu primera ejecución haces uso de "client.exe --lang ru --window maximized --collect", la segunda ejecución "client.exe --fastlogin" comenzará con el idioma ruso, la ventana maximizada y UbiCollect habilitado.
 
@@ -53,28 +53,27 @@ Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicolle
 ***
 # Barra de navegación del cliente
 
-## Cabecera
+## Encabezado
 
-En el encabezado del cliente, puede ver el nombre del servidor y el apodo del jugador (El ejemplo muestra el servidor español Tierras Salvajes y el nombre del jugador USER). También se ven los elementos del menú (pestañas), las teclas de acceso rápido, que se ven entre paréntesis y la versión del cliente.
+En el encabezado del cliente, puedes ver el nombre del servidor y el nick del jugador (El ejemplo muestra el servidor español Tierras Salvajes y el nick USER). También se ven los elementos del menú (pestañas), las teclas de acceso rápido, que se ven entre paréntesis, y la versión del cliente.
 
 ![Screenshot_41](https://user-images.githubusercontent.com/116684854/223098330-92b5ba42-0621-403b-b8af-fa3b026ec3d9.png)
-
 
 ## General
 
 ### Opciones
 En el menú de opciones tenemos varias configuraciones para modificar que nos facilitarán el manejo del cliente; modificar la manera en la que se muestran las distintas pestañas de la barra de navegación; escoger un filtro del juego predeterminado; modificar el formato de fechas; seleccionar un directorio para las plantillas de scripts; escoger tareas predeterminadas para los especialistas; modificar el modo de cálculo de tiempo y "Force use GC" (Garbage Collector), lo cual significa "Forzar el uso del recolector de basura" y sirve para reducir el consumo de datos.
-Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de Guardar, y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
+Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de "Guardar", y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
 
 ![Screenshot_50](https://user-images.githubusercontent.com/116684854/223102201-f2bbdcd5-9108-4511-aa62-d09ec0884ae8.png)
 
 ### Filtro
-El filtro de zona le permite aplicar cualquiera de los efectos visuales sugeridos. Este efecto se aplica a la isla de origen, la isla de aventura y cuando visitas la isla de tu amigo. El filtro seleccionado dura hasta que se reinicia el cliente. Después del próximo inicio, se volverá a poner el filtro predeterminado. Para que el filtro del mapa quede permanente, se debe escoger el filtro deseado en la pestaña de Opciones.
+El filtro de zona te permite aplicar cualquiera de los efectos visuales sugeridos. Este efecto se aplica a la isla de origen, la isla de aventura y cuando visitas la isla de tu amigo. El filtro seleccionado dura hasta que se reinicia el cliente. Después del próximo inicio, se volverá a poner el filtro predeterminado. Para que el filtro del mapa quede permanente, se debe escoger el filtro deseado en la pestaña de Opciones.
 
 ### Actualizar (F2)
 Envía una solicitud al servidor BlueByte para que se actualice tu zona de inicio. Se toma la misma acción cuando vas a la isla de una aventura o cuando regresas a casa, sincroniza los datos del servidor con los datos visuales en la pantalla de tu PC. Esta acción te permite corregir varios errores gráficos como; la posición de las guarniciones de los generales al aterrizar en la isla de la aventura; las misiones no mostradas; los coleccionables en la isla de la aventura o la lucha eterna (los campamentos enemigos ya destruidos por ti o tus compañeros luchan eternamente).
 
-**¡Importante!** Muy a menudo, la actualización (F2) puede causar una pérdida de memoria y, como resultado, su cliente puede congelarse, especialmente en computadoras antiguas o muy básicas.
+**¡Importante!** Muy a menudo, la actualización (F2) puede causar una pérdida de memoria y, como resultado, tu cliente puede congelarse, especialmente en computadoras antiguas o muy básicas.
 
 ### Debug window
 Abre una pestaña de debug, uso de programadores de scripts.
@@ -89,7 +88,7 @@ Envío masivo/grupal/individual de especialistas para búsquedas.
 
 Ambas pestañas tienen una interfaz similar, por lo que la siguiente explicación sirve para los dos.
 
-Asignar una misma tarea para TODOS los especialistas: para esto debes seleccionar una tarea del menú desplegable de arriba y hacer clic con el botón izquierdo. Si selecciona una tarea para la que su especialista no está capacitado (por ejemplo, para búsqueda de artefactos o búsqueda rara), entonces este especialista no será enviado a ninguna parte.
+Asignar una misma tarea para TODOS los especialistas: para esto debes seleccionar una tarea del menú desplegable de arriba y presionarla. Si seleccionas una tarea para la que tu especialista no está capacitado (por ejemplo, para búsqueda de artefactos o búsqueda rara), entonces este especialista no será enviado a ninguna parte.
 
 ![Screenshot_53](https://user-images.githubusercontent.com/116684854/223119313-ca43c7be-4193-40c3-9589-2c1fc1c269b0.png)
 
@@ -97,19 +96,19 @@ Modo de cálculo de tiempo: La interfaz dispone de una opción para modificar el
 
 ![Screenshot_55](https://user-images.githubusercontent.com/116684854/223121031-024d6ac0-509a-469b-8b39-2af997ef570c.png)
 
-Es posible asignar una tarea a un especialista o grupo de especialistas. La selección de varios especialistas se puede hacer con las herramientas estándar de Windows: mantenga presionada la tecla MAYÚS y/o CTRL. También puede simplemente hacer clic con el botón izquierdo del mouse en cualquier especialista, mantener presionado y arrastrar el mouse hacia abajo o arriba para seleccionar el grupo requerido, luego asignarles una tarea seleccionándola del menú desplegable para cualquiera de esos especialistas seleccionados.
+Es posible asignar una tarea a un especialista o grupo de especialistas. La selección de varios especialistas se puede hacer con las herramientas estándar de Windows: mantenga presionada la tecla MAYÚS y/o CTRL. También puede simplemente presionar click en cualquier especialista, mantener presionado y arrastrar el mouse hacia abajo o arriba para seleccionar el grupo requerido, luego asignarles una tarea seleccionándola del menú desplegable para cualquiera de esos especialistas seleccionados.
 
 ![Screenshot_57](https://user-images.githubusercontent.com/116684854/223123075-45c8eb33-561d-4131-b0bc-8ff6899334bc.png)
 
 Para enviar tus especialistas a las búsquedas deseadas, simplemente presione Enviar.
 
-**¡Nota importante!** El envío masivo de especialistas solo se puede ejecutar en tu isla. Se puede enviar aproximadamente 1 especialista por segundo, si su PC o conexión a Internet no tienen retrasos, por lo tanto, no abandone la isla de origen antes de que todos sus especialistas sean enviados (espere hasta que se envíe el último especialista seleccionado) .
+**¡Nota importante!** El envío masivo de especialistas solo se puede ejecutar en tu isla. Se puede enviar aproximadamente 1 especialista por segundo, si su PC o conexión a Internet no tienen retrasos, por lo tanto, no abandone la isla de origen antes de que todos sus especialistas sean enviados (espere hasta que se envíe el último especialista seleccionado).
 
-Puedes guardar tu lista de búsquedas en plantillas, que puedes reusar la próxima vez. Para eso existen 2 botones en la parte inferior de la ventana Guardar plantilla y Cargar plantilla.
+Puedes guardar tu lista de búsquedas en plantillas, que puedes reusar la próxima vez. Para eso existen 2 botones en la parte inferior de la ventana "Guardar plantilla" y "Cargar plantilla".
 
 ### Ejército (F9)
 
-Este script permite usar plantillas, que antes has de crear, con generales cargados de unidades, al usar estas plantillas, los generales se cargaran de la cantidad y tipo de unidades que esté en tu plantilla. También permite descargar todas las unidades de los generales con el botón "Descargar unidades" y enviar los generales a la estrella o a la aventura con el botón "Enviar".
+Este script permite crear plantillas con generales cargados de unidades, al usar estas plantillas, los generales se cargaran de la cantidad y tipo de unidades que indique la plantilla. También permite descargar todas las unidades de los generales con el botón "Descargar unidades" y enviar los generales a la estrella o a la aventura con el botón "Enviar".
 
 ![](https://i.imgur.com/mvhl7wI.png)
 
@@ -127,8 +126,74 @@ Este script está muy relacionado con otro userscript que se llama "Adventures S
 
 ***
 ## Edificios
-### Potenciadores /F5)
+### Potenciadores (F5)
 
 ![Screenshot_58](https://user-images.githubusercontent.com/116684854/223128454-0c58e1ef-429b-4ed0-8017-a0083fafec96.png)
 
-(texting)
+El gestor de potenciadores tiene la posibilidad de guardar plantillas para los edificios, que podrás reusar luego. Se mejorarán esos edificios, que están disponibles para mejorar con mensajes LISTO:
+
+![Screenshot_59](https://user-images.githubusercontent.com/116684854/223137295-ee324a09-e923-4af4-b8a3-3574f3a28259.png)
+
+**¡Nota importante!** Su plantilla funcionará solo en esa zona donde se ha grabado, es decir, si grabaste la plantilla en la isla de tu personaje, debes abrirla en ella, de lo contrario obtendrá el error Zona incorrecta.
+
+![Screenshot_60](https://user-images.githubusercontent.com/116684854/223137705-8cae1319-bbae-44c6-aee8-9434197c363b.png)
+
+En la parte inferior de la ventana de información de los potenciadores, se mostrará la cantidad total de potenciadores necesarios para la plantilla. Para aplicar los potenciadores, simplemente presiona Enviar. Las listas de potenciadores se pueden editar, agregando más potenciadores (Con el botón "Grabar más) o eliminándolos (haciendo click en el botón con la cruz)
+
+![Screenshot_61](https://user-images.githubusercontent.com/116684854/223139056-c0676fdc-be87-4196-a3c9-9ededb0e4397.png)
+
+### Producción (F7)
+El gestor de producción puede iniciar o detener tus edificios de producción. Actúa de la misma manera que el gestor de potenciadores descrito anteriormente. Tenemos que; comenzar a grabar; seleccionar los edificios deseados; detenerlos y guardar la plantilla. La lista de edificios se puede editar de la misma manera que con el gestor de potenciadores. El estado de cada edificio se puede ver en la ventana de información junto con un interruptor que le permite detener los edificios (gris) o iniciarlos (azul) como se muestra en la siguiente imagen:
+
+![Screenshot_62](https://user-images.githubusercontent.com/116684854/223140705-b8bf6a42-3851-4932-9b99-955a401ea8a7.png)
+
+La opción de inicio/parada se puede aplicar para edificios individuales de una plantilla o para todos los edificios. Para edificios individuales, usa el interruptor al lado derecho del edificio, para todos los edificios usa el interruptor del encabezado "Misiones". Para cambiar el estado de los edificios después de haber hecho tu selección, presiona el botón "Enviar" en la parte inferior derecha. Se requiere aproximadamente 1 segundo para cambiar el estado de inicio/parada de 1 solo edificio, por lo tanto, se paciente y espera hasta que todos los edificios se detengan o inicien, no abandone su zona de origen ni cierre su cliente.
+
+### Temporizador de Producción (F8)
+Este elemento permite ver todas las colas de producción en todos los edificios culturales como la Casa de Provisiones Raras, Encuadernador, Árboles Negros, Cuartel, Cuartel de Élite, etc.
+Aquí podemos ver el tamaño de la cola, el tiempo estimado y la data de finalización. El "Tiempo de espera" se mostrará para aquellos edificios que necesitan un tiempo para recuperarse:
+
+![Screenshot_63](https://user-images.githubusercontent.com/116684854/223144079-2295cc65-0c43-4fb1-a343-8a375cc553ca.png)
+
+Al dar click sobre el nombre del edificio, se te abrirá el edificio que seleccionaste.
+
+### Tejemanejes turbios (F6)
+
+Negocios turbios realizados todas las semanas de viernes a domingo **¡¡¡Nota importante!!! de momento no se hacen mas subastas debido a que esto generaba un problema de rendimiento muy grave relacionado con el Zone Refresh a cada vez que se hacía una puja**. Un lote en sí mismo será predeterminado automáticamente por el servidor, así como un recurso por el cual se pujará. Los jugadores pueden hacer una puja, los bienes puestos a la venta son los mismos para todos los servidores y los artículos se venden por separado (1) para cada servidor. Todas las ofertas superadas serán devueltas a sus compradores. El ganador se convertirá en aquel jugador que haga la última oferta más alta en el momento en que termine la subasta. La subasta finaliza a las 21:00 h ESP. Ten en cuenta que la hora de la subasta no está sincronizada entre los diferentes servidores y sus zonas horarias, por lo tanto, alguien terminará la subasta más tarde o antes que otros y viceversa.
+
+Antes de comenzar a hacer ofertas, debe pagar un pago único de membresía que actualmente es de 10,000 monedas de oro.
+
+![Screenshot_64](https://user-images.githubusercontent.com/116684854/223147768-666b0a0d-0a85-4017-84dc-9f0b536602d4.png)ç
+
+Si has pagado la tarifa de membresía única y hay una subasta, verás la siguiente ventana a continuación con información sobre el artículo, los recursos para los que se está negociando, el precio de inicio del lote y la cantidad de incremento, la cantidad de ofertas ya realizadas y un jugador quien es actualmente el mejor postor del artículo.
+
+![Screenshot_66](https://user-images.githubusercontent.com/116684854/223148541-c47b82d4-09bd-4dc9-8165-3a369da158f1.png)
+
+Para realizar una oferta, debes tener la cantidad requerida de recursos para el artículo que se está negociando en su almacenamiento (esta información está disponible para ver en la ventana de información de transacciones sospechosas "Tiene: XXXXXX tablones de caoba")
+
+**¡Nota importante!** - ¡Los recursos solo se pueden contabilizar en el almacenamiento y no en su menú estrella!
+
+Si tienes suficientes recursos y estás listo para participar en la subasta, presione el botón "Pujar". Hasta el final de la subasta, cualquier jugador puede anular su oferta. El ganador será el jugador que haga la oferta más alta antes del final de la subasta. Si ganas la subasta, recibirás un correo electrónico en el juego con el artículo vendido en aproximadamente 20-30 minutos después del final de la subasta.
+
+## Herramientas
+
+Esta sección está diseñada para la gestión de userscripts, que están disponibles desde la versión 1.5.0.0 del cliente.
+En la parte inferior de este menú, se mostrarán todos los userscripts instalados y se mostrará cualquier tecla de acceso rápido si está habilitada.
+
+![Screenshot_67](https://user-images.githubusercontent.com/116684854/223151096-9bcd7e6b-3584-4c28-934a-daaee2024aa5.png)
+
+### Actualizar: Recarga de todos los scripts de usuario. No olvide pulsar Actualizar después de modificar un script.
+
+### Opciones
+Ofrece la lista de scripts verificados por SirriS listos para ser instalados y informa sobre su útilidad y estado actual.
+
+![xfTqtou](https://user-images.githubusercontent.com/116684854/223151557-f7747b29-66bd-4839-9cb9-32b470cb960a.png)
+
+Filename: Nombre del archivo
+ScriptName: Nombre del script
+Author: Programador/es del script
+Descripción: Definición del script abreviado.
+Status: [ok - script correcto y actualizado] [diferente - script es distinto al más reciente, requiere actualizar]
+Installed: Las cajas de verificación están marcadas si el script ya está instalado, las casillas vacías contra otros scripts muestran que esos scripts están disponibles para su instalación en GitHub. Para instalar nuevos scripts, marque las casillas necesarias y presione el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencias" y se actualizarán todos los scripts marcados. No olvide presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
+
+**¡Noticia importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente su computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
