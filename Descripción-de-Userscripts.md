@@ -1,10 +1,54 @@
 Lista de scripts de usuario verificados por SirriS y su descripción
 
+## Acceso rápido para Aventuras
+Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército".
+
+Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
+
+![](https://i.imgur.com/p1ExUf6.png)
+
+Se nos abre la interfaz del script, que nos permite crear una nueva lista de macros para una aventura.
+
+![](https://i.imgur.com/YsGuewX.png)
+
+Una vez creada la lista, la seleccionamos
+
+![](https://i.imgur.com/gz0dwpo.png)
+
+Ahora aquí, podemos agregar las plantillas que antes creamos con el script de Ejército (F9)
+
+![Screenshot_90](https://user-images.githubusercontent.com/116684854/223401644-409b1bbe-0ee4-40e8-88d9-73869383253f.png)
+
+De esta manera podemos acceder de manera mucho más cómoda y rápida a las plantillas de Ejército, sin necesidad de abrir la interfaz.
+
+![Screenshot_91](https://user-images.githubusercontent.com/116684854/223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc.png)
+
+## Lista de edificios y monitoreo
+El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
+
+* Lista de edificios
+* Monitor de edificios
+El monitoreo le permite tener control sobre la situación de tus edificios, ya sea que estén subiendo de nivel o potenciados.
+
+¿Cómo funciona el Monitor?: Primero ve a la Lista de edificios, busca y marca los edificios que deseas monitorear.
+
+El botón "Marcar subiendo de nivel" agrega todos los edificios que se están subiendo de nivel actualmente a la lista de edificios monitoreados.
+El botón "Limpiar lista" elimina de la lista de edificios monitoreados.
+
+![Screenshot_82](https://user-images.githubusercontent.com/116684854/223391909-b14c6acc-6915-4e66-9de9-b17834a39053.png)
+
+Después de eso, aparecerán disponibles en el comando Monitor de edificios. En esta ventana puedes:
+
+Activar/desactivar la notificación con sonido.
+Activar/desactivar que la notificación de sonido suene incluso si el juego está silenciado desde las opciones del juego.
+Cambiar cada cuantos minutos quieres recibir una notificación.
+Definir qué sonido reproducir para cada tipo de notificación
+Decide si deseas recibir una notificación cuando finalice la subida de nivel o cuando finalice el potenciador.
+
+![Screenshot_83](https://user-images.githubusercontent.com/116684854/223393296-1da362b0-9609-48d2-952b-41d2d82ed772.png)
+
 ## Coleccionables (Ctrl + F4)
 Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario. Puede retrasarse un poco a veces, por favor, recuerda ejecutarlo unas 203 veces para asegurarse de que hará el trabajo correctamente.
-
-## Gremio
-Este script te muestra información sobre tu gremio y todos sus miembros. Esta información en realidad duplica la información del menú del gremio, pero tiene una ventaja: Al ejecutar este script, puedes exportar este texto como archivo .csv, con el propósito de crear algún tipo de estadísticas y análisis para sitios web.
 
 ## Depósitos encantadores
 Gestor de depósitos para tu isla de origen y para las islas de tus amigos. Puedes seleccionar un tipo de depósito:
@@ -17,21 +61,6 @@ Al presionar el símbolo de destino del lado derecho, se te moverá a ese depós
 
 El gestor de depósitos ofrece mucha información útil como la cantidad de depósito, la duración del ciclo de producción de sus trabajadores, y a partir de esos dos datos, ofrece una fecha aproximada de agotación del depósito, también muestra la fecha de agotación del potenciador.
 La fecha de agotación es aproximada, puede tener imprecisiones en el caso de los depósitos de piedra/marmol/granito debido a que la agotación de un depósito determinado provoca que un mampostero cambie su ruta y avance el proceso de agotación de otro depósito.
-
-## Temporizador de Especialistas
-Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
-
-Hay botones para seleccionar de qué especialistas quieres ver información. Se encuentran en la parte inferior:
-
-![Screenshot_73](https://user-images.githubusercontent.com/116684854/223209500-938a8d19-db5c-4a2c-b259-cda2a5dc5bda.png)
-
-Muestra tanto la duración actual de la tarea (horas/minutos) como la hora de regreso (fecha/hora).
-
-![Screenshot_74](https://user-images.githubusercontent.com/116684854/223209479-222995a8-7ffc-4c9b-9efa-c27178347c3c.png)
-
-También muestra el tiempo estimado de llegada para los generales que viajan a la aventura o a tu isla de origen:
-
-![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
 
 ## Amigos (Ctrl + F5)
 
@@ -82,52 +111,14 @@ Los generales seleccionados se pueden guardar como plantilla para estas ser reut
 
 El botón "Enviar" permite enviar los generales seleccionados al Menú Estrella, a tu propia aventura o a una aventura a la que fuiste invitado (esta se marcará con un asterisco *). Si ejecutas este script en la isla de aventura, también podrás enviar los generales al Menú Estrella/Casa/Otra aventura.
 
-## Lista de edificios y monitoreo
-El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
+## Gremio
+Este script te muestra información sobre tu gremio y todos sus miembros. Esta información en realidad duplica la información del menú del gremio, pero tiene una ventaja: Al ejecutar este script, puedes exportar este texto como archivo .csv, con el propósito de crear algún tipo de estadísticas y análisis para sitios web.
 
-* Lista de edificios
-* Monitor de edificios
-El monitoreo le permite tener control sobre la situación de tus edificios, ya sea que estén subiendo de nivel o potenciados.
+## Languages
 
-¿Cómo funciona el Monitor?: Primero ve a la Lista de edificios, busca y marca los edificios que deseas monitorear.
+Este script permite cambiar el idioma del juego con el juego ya arrancado, entre los siguientes
+![Screenshot_92](https://user-images.githubusercontent.com/116684854/223405310-3b337d17-a175-4502-a897-775cde906ca5.png)
 
-El botón "Marcar subiendo de nivel" agrega todos los edificios que se están subiendo de nivel actualmente a la lista de edificios monitoreados.
-El botón "Limpiar lista" elimina de la lista de edificios monitoreados.
-
-![Screenshot_82](https://user-images.githubusercontent.com/116684854/223391909-b14c6acc-6915-4e66-9de9-b17834a39053.png)
-
-Después de eso, aparecerán disponibles en el comando Monitor de edificios. En esta ventana puedes:
-
-Activar/desactivar la notificación con sonido.
-Activar/desactivar que la notificación de sonido suene incluso si el juego está silenciado desde las opciones del juego.
-Cambiar cada cuantos minutos quieres recibir una notificación.
-Definir qué sonido reproducir para cada tipo de notificación
-Decide si deseas recibir una notificación cuando finalice la subida de nivel o cuando finalice el potenciador.
-
-![Screenshot_83](https://user-images.githubusercontent.com/116684854/223393296-1da362b0-9609-48d2-952b-41d2d82ed772.png)
-
-## Adventures shortcut
-Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército".
-
-Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
-
-![](https://i.imgur.com/p1ExUf6.png)
-
-Se nos abre la interfaz del script, que nos permite crear una nueva lista de macros para una aventura.
-
-![](https://i.imgur.com/YsGuewX.png)
-
-Una vez creada la lista, la seleccionamos
-
-![](https://i.imgur.com/gz0dwpo.png)
-
-Ahora aquí, podemos agregar las plantillas que antes creamos con el script de Ejército (F9)
-
-![Screenshot_90](https://user-images.githubusercontent.com/116684854/223401644-409b1bbe-0ee4-40e8-88d9-73869383253f.png)
-
-De esta manera podemos acceder de manera mucho más cómoda y rápida a las plantillas de Ejército, sin necesidad de abrir la interfaz.
-
-![Screenshot_91](https://user-images.githubusercontent.com/116684854/223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc.png)
 
 ## ShowMyLoot
 
@@ -152,6 +143,21 @@ La página ShowMyLoot muestra estadísticas muy interesantes sobre los lotes de 
 En esta página todos tus lotes de aventuras quedan subidos junto a tu nickname, servidor y hora de subida. Puedes también buscar tu nick en el buscador y ver todas las aventuras que hiciste.
 
 ![Screenshot_88](https://user-images.githubusercontent.com/116684854/223398909-92e562c1-3e5a-45f3-ab13-dfec98b5ec29.png)
+
+## Temporizador de Especialistas
+Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
+
+Hay botones para seleccionar de qué especialistas quieres ver información. Se encuentran en la parte inferior:
+
+![Screenshot_73](https://user-images.githubusercontent.com/116684854/223209500-938a8d19-db5c-4a2c-b259-cda2a5dc5bda.png)
+
+Muestra tanto la duración actual de la tarea (horas/minutos) como la hora de regreso (fecha/hora).
+
+![Screenshot_74](https://user-images.githubusercontent.com/116684854/223209479-222995a8-7ffc-4c9b-9efa-c27178347c3c.png)
+
+También muestra el tiempo estimado de llegada para los generales que viajan a la aventura o a tu isla de origen:
+
+![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
 
 ## Funciones avanzadas para jugadores
 Si deseas agregar tus propias Teclas de Acceso Rápido para cualquier script de la Barra de Navegación del cliente, puedes hacerlo de la siguiente manera:
