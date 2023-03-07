@@ -1,6 +1,6 @@
 Lista de scripts de usuario verificados por SirriS y su descripción
 
-## Acceso rápido para Aventuras
+## Adventures
 Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército".
 
 Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
@@ -117,8 +117,8 @@ Este script te muestra información sobre tu gremio y todos sus miembros. Esta i
 ## Languages
 
 Este script permite cambiar el idioma del juego con el juego ya arrancado, entre los siguientes
-![Screenshot_92](https://user-images.githubusercontent.com/116684854/223405310-3b337d17-a175-4502-a897-775cde906ca5.png)
 
+![Screenshot_92](https://user-images.githubusercontent.com/116684854/223405310-3b337d17-a175-4502-a897-775cde906ca5.png)
 
 ## ShowMyLoot
 
