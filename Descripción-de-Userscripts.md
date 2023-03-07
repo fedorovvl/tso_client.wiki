@@ -2,10 +2,10 @@ Lista de scripts de usuario verificados por SirriS y su descripción
 
 ## Coleccionables (Ctrl + F4)
 Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario. Puede retrasarse un poco a veces, por favor, recuerda ejecutarlo unas 203 veces para asegurarse de que hará el trabajo correctamente.
-***
+
 ## Gremio
 Este script te muestra información sobre tu gremio y todos sus miembros. Esta información en realidad duplica la información del menú del gremio, pero tiene una ventaja: Al ejecutar este script, puedes exportar este texto como archivo .csv, con el propósito de crear algún tipo de estadísticas y análisis para sitios web.
-***
+
 ## Depósitos encantadores
 Gestor de depósitos para tu isla de origen y para las islas de tus amigos. Puedes seleccionar un tipo de depósito:
 
@@ -32,7 +32,7 @@ Muestra tanto la duración actual de la tarea (horas/minutos) como la hora de re
 También muestra el tiempo estimado de llegada para los generales que viajan a la aventura o a tu isla de origen:
 
 ![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
-***
+
 ## Amigos (Ctrl + F5)
 
 Este es un script muy conveniente para obtener información sobre todos tus amigos y miembros del gremio. La lista puede ordenarse por cualquiera de los campos del encabezado (Comandos), para eso debe hacer clic en el archivo de ese encabezado, el siguiente clic ordenará a los amigos en orden inverso.
