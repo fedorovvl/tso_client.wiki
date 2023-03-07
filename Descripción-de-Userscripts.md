@@ -111,17 +111,17 @@ Este script sirve para poder organizar de mejor manera las plantillas creadas co
 
 Les explico como funciona con imágenes.
 
-[img]https://i.imgur.com/p1ExUf6.png[/img]
+![](https://i.imgur.com/p1ExUf6.png)
 
-[img]https://i.imgur.com/3JUVLNh.png[/img]
+![](https://i.imgur.com/YsGuewX.png)
 
-[img]https://i.imgur.com/YsGuewX.png[/img]
+![](https://i.imgur.com/YsGuewX.png)
 
-[img]https://i.imgur.com/gz0dwpo.png[/img]
+![](https://i.imgur.com/gz0dwpo.png)
 
-[img]https://i.imgur.com/yYfdKkj.png[/img]
+![](https://i.imgur.com/yYfdKkj.png)
 
-[img]https://i.imgur.com/Jq5qO9D.png[/img]
+![](https://i.imgur.com/Jq5qO9D.png)
 
 Espero que las indicaciones sobre el funcionamiento hayan quedado claras.
 
@@ -138,7 +138,16 @@ Si vamos al comando del script en la barra de Herramientas, podremos ver que nue
 Al hacer click en "Mostrar ayuda", se nos abrirá un enlace con el link de nuestro lote.
 
 [![Screenshot_86](https://user-images.githubusercontent.com/116684854/223396132-9dbcdebb-af2e-429f-85d0-56d5e2ca3ea0.png)](https://es.tsomaps.com/loot-table/244707386/)
-Clic en la imagen para ver el lote.
+
+Puedes hacer click en el enlace para ver el lote.
+
+La página ShowMyLoot muestra estadísticas muy interesantes sobre los lotes de las aventuras, pues todos los lotes subidos por los usuarios ayudan a crear una estadística de probabilidades de que te salga algo en los lotes de las aventuras. 
+
+![Screenshot_87](https://user-images.githubusercontent.com/116684854/223398492-adc97ba3-1863-41a9-97ca-36dacfd986b7.png)
+
+En esta página todos tus lotes de aventuras quedan subidos junto a tu nickname, servidor y hora de subida. Puedes también buscar tu nick en el buscador y ver todas las aventuras que hiciste.
+
+![Screenshot_88](https://user-images.githubusercontent.com/116684854/223398909-92e562c1-3e5a-45f3-ab13-dfec98b5ec29.png)
 
 ## Funciones avanzadas para jugadores
 Si deseas agregar tus propias Teclas de Acceso Rápido para cualquier script de la Barra de Navegación del cliente, puedes hacerlo de la siguiente manera:
