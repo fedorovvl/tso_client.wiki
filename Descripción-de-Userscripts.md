@@ -164,6 +164,14 @@ También muestra el tiempo estimado de llegada para los generales que viajan a l
 
 ![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
 
+## Esconder especialistas
+
+Este script, como su nombre bien indica, sirve para esconder los especialistas, el script oculta Exploradores, Geólogos y Generales de tu menú estrella y de las interfaces de los scripts de Especialistas: Explorador (F3), Geólogo (F4) y Ejército (F9). Además, este script oculta a los generales marcados como ocultos en el script de Generales de MkFera.
+
+![Screenshot_94](https://user-images.githubusercontent.com/116684854/223408292-536f46c1-907c-4bb8-ac3b-2cb4461837a5.png)
+
+Dispone de tres botones para escoger qué tipo de especialista ocultar. Hay un interruptor por cada especialista que deberá indicar el estado que tú deseas en cada caso (En la imagen, lo especialistas que no utilizo estan escondidos). Tiene un botón "Guardar" para Guardar la configuración, que será almacenada en el archivo "settings.json" de tu capeta `%localappdata%\tso_portable` y el típico botón "Cerrar" para cerrar la interfaz.
+
 ## Funciones avanzadas para jugadores
 Si deseas agregar tus propias Teclas de Acceso Rápido para cualquier script de la Barra de Navegación del cliente, puedes hacerlo de la siguiente manera:
 
