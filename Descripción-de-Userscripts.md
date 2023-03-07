@@ -26,7 +26,7 @@ Al hacer click sobre los macros, los generales comenzarán a cargarse según su 
 
 El interrptor "Descargar unidades siempre" sirve para decidir si, al hacer click sobre cualquier macro, todos los generales deban ser descargados completamente antes de ejecutar los comandos de carga de generales, o en su defecto impedir que haga esto.
 
-![Screenshot_93](https://user-images.githubusercontent.com/116684854/223406854-fee5f8b0-755f-4a92-ac22-3020cf6994d2.png)
+![Screenshot_95](https://user-images.githubusercontent.com/116684854/223413519-e4ed445e-75a7-4ecf-8f89-111ad98eec4e.png)
 
 ## Lista de edificios y monitoreo
 El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
