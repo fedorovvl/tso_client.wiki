@@ -120,7 +120,7 @@ Una vez presionado el botón, los generales comenzarán a cargarse poco a poco, 
 
 ![](https://i.imgur.com/ioGPJQK.png)
 
-Este script está muy relacionado con otro userscript que se llama "Adventures Shortcut" creado por Mk_Fera y SirriS.
+Este script está muy relacionado con otro userscript que se llama "[Adventures](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts#adventures)" creado por Mk_Fera y SirriS.
 ***
 ## Edificios
 ### Potenciadores (F5)
