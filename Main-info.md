@@ -60,7 +60,7 @@ Additionally settings.date keeps information about your language, window, collec
 
 Example:
 
-`client.exe --autologin --config julius.dat --clientconfig NICKNAME --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
+`client.exe --autologin --config julius.dat --clientconfig julius.json --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
 
 
 ## Client's browser with a game
