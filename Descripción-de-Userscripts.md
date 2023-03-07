@@ -1,9 +1,9 @@
 Lista de scripts de usuario verificados por SirriS y su descripción
 
 ## Aventuras
-Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército".
+Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército". Para poder utilizar este script, se deben crear plantillas antes con el script mencionado, que se encentra en "Especialistas -> Ejército (F9)"
 
-Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
+Para abrir la interfaz del script nos dirigimos al apartado de Herramientas y presionamos sobre "Macros"
 
 ![68747470733a2f2f692e696d6775722e636f6d2f703145785566362e706e67](https://user-images.githubusercontent.com/116684854/223411000-58d2a1dc-2f0e-40a3-bacb-70946a931b10.png)
 
