@@ -5,7 +5,7 @@ Este script sirve para poder organizar de mejor manera las plantillas creadas co
 
 Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
 
-![](https://i.imgur.com/p1ExUf6.png)
+![68747470733a2f2f692e696d6775722e636f6d2f703145785566362e706e67](https://user-images.githubusercontent.com/116684854/223411000-58d2a1dc-2f0e-40a3-bacb-70946a931b10.png)
 
 Se nos abre la interfaz del script, que nos permite crear una nueva lista de macros para una aventura.
 
