@@ -14,10 +14,8 @@ English wiki
 
 Wiki española
 * [Información y parámetros de arranque](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general)
-* Solución de problemas
 * [Descripción de Userscripts](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts)
 * [Cómo jugar Settlers en dispositivos Android](https://github.com/fedorovvl/tso_client/wiki/C%C3%B3mo-jugar-Settlers-en-dispositivos-Android)
-* [FAQ] Preguntas frecuentes
 
 Discord servers
 * Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
