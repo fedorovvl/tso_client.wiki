@@ -22,7 +22,7 @@ Ahora aquí, podemos agregar las plantillas que antes creamos con el script de E
 De esta manera podemos acceder de manera mucho más cómoda y rápida a las plantillas de Ejército, sin necesidad de abrir la interfaz.
 Al hacer click sobre los macros, los generales comenzarán a cargarse según su configuraciòn.
 
-![Screenshot_91](https://user-images.githubusercontent.com/116684854/223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc.png)
+![223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc](https://user-images.githubusercontent.com/116684854/223413287-22283546-fa5e-43e9-8901-75ef287698e8.png)
 
 El interrptor "Descargar unidades siempre" sirve para decidir si, al hacer click sobre cualquier macro, todos los generales deban ser descargados completamente antes de ejecutar los comandos de carga de generales, o en su defecto impedir que haga esto.
 
