@@ -24,7 +24,7 @@ Al hacer click sobre los macros, los generales comenzarán a cargarse según su 
 
 ![Screenshot_91](https://user-images.githubusercontent.com/116684854/223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc.png)
 
-El interrptor "Descargar unidades siempre" sirve para decidir si, al hacer click sobre cualquier macro, todos los generales deban ser descargados completamente, o no.
+El interrptor "Descargar unidades siempre" sirve para decidir si, al hacer click sobre cualquier macro, todos los generales deban ser descargados completamente antes de ejecutar los comandos de carga de generales, o en su defecto impedir que haga esto.
 
 ![Screenshot_93](https://user-images.githubusercontent.com/116684854/223406854-fee5f8b0-755f-4a92-ac22-3020cf6994d2.png)
 
