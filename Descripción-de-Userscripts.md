@@ -20,8 +20,13 @@ Ahora aquí, podemos agregar las plantillas que antes creamos con el script de E
 ![Screenshot_90](https://user-images.githubusercontent.com/116684854/223401644-409b1bbe-0ee4-40e8-88d9-73869383253f.png)
 
 De esta manera podemos acceder de manera mucho más cómoda y rápida a las plantillas de Ejército, sin necesidad de abrir la interfaz.
+Al hacer click sobre los macros, los generales comenzarán a cargarse según su configuraciòn.
 
 ![Screenshot_91](https://user-images.githubusercontent.com/116684854/223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc.png)
+
+El interrptor "Descargar unidades siempre" sirve para decidir si, al hacer click sobre cualquier macro, todos los generales deban ser descargados completamente, o no.
+
+![Screenshot_93](https://user-images.githubusercontent.com/116684854/223406854-fee5f8b0-755f-4a92-ac22-3020cf6994d2.png)
 
 ## Lista de edificios y monitoreo
 El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
