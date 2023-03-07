@@ -107,23 +107,27 @@ Decide si deseas recibir una notificación cuando finalice la subida de nivel o 
 ![Screenshot_83](https://user-images.githubusercontent.com/116684854/223393296-1da362b0-9609-48d2-952b-41d2d82ed772.png)
 
 ## Adventures shortcut
-Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército", y tiene pinta de que es el inicio del script para hacer aventuras automáticamente, aunque todavía falta mucho.
+Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército".
 
-Les explico como funciona con imágenes.
+Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
 
 ![](https://i.imgur.com/p1ExUf6.png)
 
-![](https://i.imgur.com/YsGuewX.png)
+Se nos abre la interfaz del script, que nos permite crear una nueva lista de macros para una aventura.
 
 ![](https://i.imgur.com/YsGuewX.png)
+
+Una vez creada la lista, la seleccionamos
 
 ![](https://i.imgur.com/gz0dwpo.png)
 
-![](https://i.imgur.com/yYfdKkj.png)
+Ahora aquí, podemos agregar las plantillas que antes creamos con el script de Ejército (F9)
 
-![](https://i.imgur.com/Jq5qO9D.png)
+![Screenshot_90](https://user-images.githubusercontent.com/116684854/223401644-409b1bbe-0ee4-40e8-88d9-73869383253f.png)
 
-Espero que las indicaciones sobre el funcionamiento hayan quedado claras.
+De esta manera podemos acceder de manera mucho más cómoda y rápida a las plantillas de Ejército, sin necesidad de abrir la interfaz.
+
+![Screenshot_91](https://user-images.githubusercontent.com/116684854/223403483-65342b52-a772-4aba-a5f0-cdbd94fa19bc.png)
 
 ## ShowMyLoot
 
