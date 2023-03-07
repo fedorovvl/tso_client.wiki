@@ -1,6 +1,6 @@
 Lista de scripts de usuario verificados por SirriS y su descripción
 
-## Adventures
+## Aventruas
 Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército".
 
 Primero de todo seleccionamos el comando "Macros" en la barra de Herramientas.
