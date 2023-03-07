@@ -17,7 +17,7 @@ Al presionar el símbolo de destino del lado derecho, se te moverá a ese depós
 
 El gestor de depósitos ofrece mucha información útil como la cantidad de depósito, la duración del ciclo de producción de sus trabajadores, y a partir de esos dos datos, ofrece una fecha aproximada de agotación del depósito, también muestra la fecha de agotación del potenciador.
 La fecha de agotación es aproximada, puede tener imprecisiones en el caso de los depósitos de piedra/marmol/granito debido a que la agotación de un depósito determinado provoca que un mampostero cambie su ruta y avance el proceso de agotación de otro depósito.
-***
+
 ## Temporizador de Especialistas
 Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
 
@@ -71,7 +71,7 @@ Mostrar seleccionados primero: Cambia la visibilidad de los generales selecciona
 
 Con los interruptores ya configurados, presiona "Actualizar" para guardar tus ajustes de visibilidad.
 
-Haz click en Nombre/Menú Estrella/Ejército en el encabezado para ordenar la lista de generales, el siguiente click cambiará la clasificación en orden inverso. 
+Haz click en Nombre/Menú Estrella/Ejército en el encabezado para ordenar la lista de generales, el siguiente click revertirá el orden de clasificación.
 Haz click en cualquier general del encabezado para seleccionar todos los generales de ese tipo. 
 Haz click sobre el icono de un general de la lista para ver su árbol de habilidades.
 
@@ -81,3 +81,75 @@ La lista de generales y su árbol de habilidades se puede usar no solo para tus 
 Los generales seleccionados se pueden guardar como plantilla para estas ser reutilizadas en un futuro.
 
 El botón "Enviar" permite enviar los generales seleccionados al Menú Estrella, a tu propia aventura o a una aventura a la que fuiste invitado (esta se marcará con un asterisco *). Si ejecutas este script en la isla de aventura, también podrás enviar los generales al Menú Estrella/Casa/Otra aventura.
+
+## Lista de edificios y monitoreo
+El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
+
+* Lista de edificios
+* Monitor de edificios
+El monitoreo le permite tener control sobre la situación de tus edificios, ya sea que estén subiendo de nivel o potenciados.
+
+¿Cómo funciona el Monitor?: Primero ve a la Lista de edificios, busca y marca los edificios que deseas monitorear.
+
+El botón "Marcar subiendo de nivel" agrega todos los edificios que se están subiendo de nivel actualmente a la lista de edificios monitoreados.
+El botón "Limpiar lista" elimina de la lista de edificios monitoreados.
+
+![Screenshot_82](https://user-images.githubusercontent.com/116684854/223391909-b14c6acc-6915-4e66-9de9-b17834a39053.png)
+
+Después de eso, aparecerán disponibles en el comando Monitor de edificios. En esta ventana puedes:
+
+Activar/desactivar la notificación con sonido.
+Activar/desactivar que la notificación de sonido suene incluso si el juego está silenciado desde las opciones del juego.
+Cambiar cada cuantos minutos quieres recibir una notificación.
+Definir qué sonido reproducir para cada tipo de notificación
+Decide si deseas recibir una notificación cuando finalice la subida de nivel o cuando finalice el potenciador.
+
+![Screenshot_83](https://user-images.githubusercontent.com/116684854/223393296-1da362b0-9609-48d2-952b-41d2d82ed772.png)
+
+## Adventures shortcut
+Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército", y tiene pinta de que es el inicio del script para hacer aventuras automáticamente, aunque todavía falta mucho.
+
+Les explico como funciona con imágenes.
+
+[img]https://i.imgur.com/p1ExUf6.png[/img]
+
+[img]https://i.imgur.com/3JUVLNh.png[/img]
+
+[img]https://i.imgur.com/YsGuewX.png[/img]
+
+[img]https://i.imgur.com/gz0dwpo.png[/img]
+
+[img]https://i.imgur.com/yYfdKkj.png[/img]
+
+[img]https://i.imgur.com/Jq5qO9D.png[/img]
+
+Espero que las indicaciones sobre el funcionamiento hayan quedado claras.
+
+## ShowMyLoot
+
+Este script sirve para guardar automáticamente el lote obtenido de una aventura en [la web](https://es.tsomaps.com/loots/), cuando terminas una aventura, puedes ver este mensaje en el chat de Noticias del juego.
+
+![Screenshot_84](https://user-images.githubusercontent.com/116684854/223395650-6c2444d2-2014-4132-b61d-f1350e47da29.png)
+
+Si vamos al comando del script en la barra de Herramientas, podremos ver que nuestro script se subió correctamente.
+ 
+![Screenshot_85](https://user-images.githubusercontent.com/116684854/223396012-113ff5d5-1c56-47e3-9454-72a8119fbe97.png)
+
+Al hacer click en "Mostrar ayuda", se nos abrirá un enlace con el link de nuestro lote.
+
+[![Screenshot_86](https://user-images.githubusercontent.com/116684854/223396132-9dbcdebb-af2e-429f-85d0-56d5e2ca3ea0.png)](https://es.tsomaps.com/loot-table/244707386/)
+Clic en la imagen para ver el lote.
+
+## Funciones avanzadas para jugadores
+Si deseas agregar tus propias Teclas de Acceso Rápido para cualquier script de la Barra de Navegación del cliente, puedes hacerlo de la siguiente manera:
+
+Puedes crear un archivo *.txt en tu carpeta para userscripts `%localappdata%\temp\tso_portable\usersripts` o en tu carpeta para scripts del cliente `%localappdata%\temp\tso_portable\scripts`, con una o varias líneas como esta:
+
+`addKeybBind(reloadScripts, 82, true);`
+
+* reloadScripts - Siendo la función, que se ejecuta al presionar la Hotkey.
+
+* 82 - Código de la Tecla de Acceso Rápido (se puede escoger una desde [aquí](https://docstore.mik.ua/orelly/webprog/DHTML_javascript/0596004672_jvdhtmlckbk-app-b.html))
+
+* `true` = CTRL + 82
+* `false` = 82
