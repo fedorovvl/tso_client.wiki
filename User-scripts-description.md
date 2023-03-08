@@ -76,7 +76,7 @@ Exclude Star Menu - switch viewing all generals or only those who is not current
 
 Selected First -  switch sorting all generals or only selected ones (switch is off on picture).
 
-Shortcuts - click the icon ![2023-03-08_12h41_38](https://user-images.githubusercontent.com/114618057/223774659-7ad25a11-3796-46b5-802b-2859ec3d02dc.png)  and select the main folder where your general templates are located so your scripts 
+Shortcuts - click the icon ![2023-03-08_12h41_38](https://user-images.githubusercontent.com/114618057/223774659-7ad25a11-3796-46b5-802b-2859ec3d02dc.png)  and select the main folder where your general templates are located 
 so the templates will be available directly through the menu
 ![2023-03-08_12h44_54](https://user-images.githubusercontent.com/114618057/223775486-89a581b5-5f61-45c0-802e-9ca8f99df7c7.png)
 
