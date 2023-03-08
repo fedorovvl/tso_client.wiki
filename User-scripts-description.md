@@ -152,5 +152,16 @@ Let's select our group, and ad one let's add the macros
 When finished, just press "Save changes" now our shortcuts are available in the menu
 ![image](https://user-images.githubusercontent.com/114618057/222904094-3faddae3-3ee3-425e-ab9b-45c11ce8edcb.png)
 
+if you want to create subgroups , when editing the macros,
 
+![2023-03-08_12h24_54](https://user-images.githubusercontent.com/114618057/223770655-4432cc13-d7bb-456b-a429-ba2bf07cf454.png)
 
+![2023-03-08_12h25_50](https://user-images.githubusercontent.com/114618057/223770885-aceabd7c-2b2e-4b12-8428-a9bcb6348c28.png)
+
+ execute the Add command again, name the subgroup and confirm. 
+![2023-03-08_12h27_11](https://user-images.githubusercontent.com/114618057/223771200-7c08ebff-e550-4884-b1ea-710b965216dc.png)
+
+now you can add the macros in the subgroup
+![2023-03-08_12h27_31](https://user-images.githubusercontent.com/114618057/223771359-0e2e950c-43e2-4c76-9551-3fab16e1a596.png)
+
+![2023-03-08_12h28_30](https://user-images.githubusercontent.com/114618057/223771533-9f140d20-7f23-4e0c-bf40-c54d8d916a0e.png)
