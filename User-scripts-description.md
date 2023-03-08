@@ -64,7 +64,7 @@ This is the most functional and actively changing script for today
 
 Options menu
 
-![Client_generals_options](https://user-images.githubusercontent.com/117689715/201453609-f5eff2a9-9997-4d40-a7da-3e3b5b840b25.jpg)
+![2023-03-08_12h40_29](https://user-images.githubusercontent.com/114618057/223774411-8d17c782-5662-4530-9416-98ae04a92985.png)
 
 Sort by name - switch sorting order from alphabetical order to any order. It is not possible to determine the principle of sorting in any order, but it will by clarified in future.
 
@@ -75,6 +75,11 @@ Hide Unselected - switch viewing all generals or only selected ones (switch is o
 Exclude Star Menu - switch viewing all generals or only those who is not currently in your STAR menu (switch is off on picture).
 
 Selected First -  switch sorting all generals or only selected ones (switch is off on picture).
+
+Shortcuts - click the icon ![2023-03-08_12h41_38](https://user-images.githubusercontent.com/114618057/223774659-7ad25a11-3796-46b5-802b-2859ec3d02dc.png)  and select the main folder where your general templates are located so your scripts 
+so the templates will be available directly through the menu
+![2023-03-08_12h44_54](https://user-images.githubusercontent.com/114618057/223775486-89a581b5-5f61-45c0-802e-9ca8f99df7c7.png)
+
 
 With switches turned on press UPDATE to refresh your viewing/sorting.
 
