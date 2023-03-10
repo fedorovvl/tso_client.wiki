@@ -141,32 +141,3 @@ In this window you can:
 
 ![2023-03-03_10h13_48](https://user-images.githubusercontent.com/114618057/222742678-1bc99149-b776-4cd5-87c3-8bfa3e5efcd3.png)
 
-### Adventures shortcuts
-
-After having prepared the macros for the entire adventure, we can organize them in the shortcut manager for adventures.
-
-![image](https://user-images.githubusercontent.com/114618057/222903924-e5b0e876-8f3c-4838-9c29-25a761e8c96a.png)
-
-First, let's go into options , let's choose "Add" and give the group a name, for example if I'm going to create the group of macros for the adventure Woodcutter, I'm going to call it Woodcutter.
-Done, it will appear in the list
-![image](https://user-images.githubusercontent.com/114618057/222904006-dc5ccc37-7355-413b-ba05-c7396a019ca3.png)
-
-Let's select our group, and ad one let's add the macros
-![image](https://user-images.githubusercontent.com/114618057/222904050-c3d18f92-f391-4fd5-b360-83fec3646987.png)
-
-When finished, just press "Save changes" now our shortcuts are available in the menu
-![image](https://user-images.githubusercontent.com/114618057/222904094-3faddae3-3ee3-425e-ab9b-45c11ce8edcb.png)
-
-if you want to create subgroups , when editing the macros,
-
-![2023-03-08_12h24_54](https://user-images.githubusercontent.com/114618057/223770655-4432cc13-d7bb-456b-a429-ba2bf07cf454.png)
-
-![2023-03-08_12h25_50](https://user-images.githubusercontent.com/114618057/223770885-aceabd7c-2b2e-4b12-8428-a9bcb6348c28.png)
-
- execute the Add command again, name the subgroup and confirm. 
-![2023-03-08_12h27_11](https://user-images.githubusercontent.com/114618057/223771200-7c08ebff-e550-4884-b1ea-710b965216dc.png)
-
-now you can add the macros in the subgroup
-![2023-03-08_12h27_31](https://user-images.githubusercontent.com/114618057/223771359-0e2e950c-43e2-4c76-9551-3fab16e1a596.png)
-
-![2023-03-08_12h28_30](https://user-images.githubusercontent.com/114618057/223771533-9f140d20-7f23-4e0c-bf40-c54d8d916a0e.png)
