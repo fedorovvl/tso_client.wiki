@@ -125,7 +125,7 @@ Este script está muy relacionado con otro userscript que se llama "[Aventuras](
 ### Guerra Mundana
 (a desarrollar)
 
-## Detalles de producción
+### Detalles de producción
 Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
 
 Hay botones para seleccionar de qué especialistas quieres ver información. Se encuentran en la parte inferior:
@@ -140,7 +140,7 @@ También muestra el tiempo estimado de llegada para los generales que viajan a l
 
 ![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
 
-## Ocultar especialistas
+### Ocultar especialistas
 
 Este script, como su nombre bien indica, sirve para esconder los especialistas, el script oculta Exploradores, Geólogos y Generales de tu menú estrella y de las interfaces de los scripts de Especialistas: Explorador (F3), Geólogo (F4) y Ejército (F9). Además, este script oculta a los generales marcados como ocultos en el script de Generales de MkFera.
 
