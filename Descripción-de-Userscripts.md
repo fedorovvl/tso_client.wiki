@@ -52,9 +52,6 @@ Decide si deseas recibir una notificación cuando finalice la subida de nivel o 
 
 ![Screenshot_83](https://user-images.githubusercontent.com/116684854/223393296-1da362b0-9609-48d2-952b-41d2d82ed772.png)
 
-## Coleccionables (Ctrl + F4)
-Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario. Puede retrasarse un poco a veces, por favor, recuerda ejecutarlo unas 203 veces para asegurarse de que hará el trabajo correctamente.
-
 ## Depósitos encantadores
 Gestor de depósitos para tu isla de origen y para las islas de tus amigos. Puedes seleccionar un tipo de depósito:
 
@@ -148,29 +145,6 @@ La página ShowMyLoot muestra estadísticas muy interesantes sobre los lotes de 
 En esta página todos tus lotes de aventuras quedan subidos junto a tu nickname, servidor y hora de subida. Puedes también buscar tu nick en el buscador y ver todas las aventuras que hiciste.
 
 ![Screenshot_88](https://user-images.githubusercontent.com/116684854/223398909-92e562c1-3e5a-45f3-ab13-dfec98b5ec29.png)
-
-## Temporizador de Especialistas
-Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
-
-Hay botones para seleccionar de qué especialistas quieres ver información. Se encuentran en la parte inferior:
-
-![Screenshot_73](https://user-images.githubusercontent.com/116684854/223209500-938a8d19-db5c-4a2c-b259-cda2a5dc5bda.png)
-
-Muestra tanto la duración actual de la tarea (horas/minutos) como la hora de regreso (fecha/hora).
-
-![Screenshot_74](https://user-images.githubusercontent.com/116684854/223209479-222995a8-7ffc-4c9b-9efa-c27178347c3c.png)
-
-También muestra el tiempo estimado de llegada para los generales que viajan a la aventura o a tu isla de origen:
-
-![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
-
-## Esconder especialistas
-
-Este script, como su nombre bien indica, sirve para esconder los especialistas, el script oculta Exploradores, Geólogos y Generales de tu menú estrella y de las interfaces de los scripts de Especialistas: Explorador (F3), Geólogo (F4) y Ejército (F9). Además, este script oculta a los generales marcados como ocultos en el script de Generales de MkFera.
-
-![Screenshot_94](https://user-images.githubusercontent.com/116684854/223408292-536f46c1-907c-4bb8-ac3b-2cb4461837a5.png)
-
-Dispone de tres botones para escoger qué tipo de especialista ocultar. Hay un interruptor por cada especialista que deberá indicar el estado que tú deseas en cada caso (En la imagen, lo especialistas que no utilizo estan escondidos). Tiene un botón "Guardar" para Guardar la configuración, que será almacenada en el archivo "settings.json" de tu capeta `%localappdata%\tso_portable` y el típico botón "Cerrar" para cerrar la interfaz.
 
 ## Funciones avanzadas para jugadores
 Si deseas agregar tus propias Teclas de Acceso Rápido para cualquier script de la Barra de Navegación del cliente, puedes hacerlo de la siguiente manera:
