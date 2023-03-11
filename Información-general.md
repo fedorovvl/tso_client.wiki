@@ -122,7 +122,7 @@ Una vez presionado el botón, los generales comenzarán a cargarse poco a poco, 
 
 Este script está muy relacionado con otro userscript que se llama "[Aventuras](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts#aventuras)" creado por Mk_Fera y SirriS.
 
-### Guerra Mundana
+### Guerra Mundana (F10)
 (a desarrollar)
 
 ### Detalles de producción
