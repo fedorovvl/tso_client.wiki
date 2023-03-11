@@ -55,7 +55,7 @@ Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicolle
 
 En el encabezado del cliente, puedes ver el nombre del servidor y el nick del jugador (El ejemplo muestra el servidor español Tierras Salvajes y el nick USER). También se ven los elementos del menú (pestañas), las teclas de acceso rápido, que se ven entre paréntesis, y la versión del cliente.
 
-![Screenshot_41](https://user-images.githubusercontent.com/116684854/223098330-92b5ba42-0621-403b-b8af-fa3b026ec3d9.png)
+![Screenshot_123](https://user-images.githubusercontent.com/116684854/224506620-ba05a59e-3e61-4fa1-b17b-30f53971e3c3.png)
 
 ## General
 
@@ -121,6 +121,33 @@ Una vez presionado el botón, los generales comenzarán a cargarse poco a poco, 
 ![](https://i.imgur.com/ioGPJQK.png)
 
 Este script está muy relacionado con otro userscript que se llama "[Aventuras](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts#aventuras)" creado por Mk_Fera y SirriS.
+
+### Guerra Mundana
+(a desarrollar)
+
+## Detalles de producción
+Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
+
+Hay botones para seleccionar de qué especialistas quieres ver información. Se encuentran en la parte inferior:
+
+![Screenshot_73](https://user-images.githubusercontent.com/116684854/223209500-938a8d19-db5c-4a2c-b259-cda2a5dc5bda.png)
+
+Muestra tanto la duración actual de la tarea (horas/minutos) como la hora de regreso (fecha/hora).
+
+![Screenshot_74](https://user-images.githubusercontent.com/116684854/223209479-222995a8-7ffc-4c9b-9efa-c27178347c3c.png)
+
+También muestra el tiempo estimado de llegada para los generales que viajan a la aventura o a tu isla de origen:
+
+![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
+
+## Ocultar especialistas
+
+Este script, como su nombre bien indica, sirve para esconder los especialistas, el script oculta Exploradores, Geólogos y Generales de tu menú estrella y de las interfaces de los scripts de Especialistas: Explorador (F3), Geólogo (F4) y Ejército (F9). Además, este script oculta a los generales marcados como ocultos en el script de Generales de MkFera.
+
+![Screenshot_94](https://user-images.githubusercontent.com/116684854/223408292-536f46c1-907c-4bb8-ac3b-2cb4461837a5.png)
+
+Dispone de tres botones para escoger qué tipo de especialista ocultar. Hay un interruptor por cada especialista que deberá indicar el estado que tú deseas en cada caso (En la imagen, lo especialistas que no utilizo estan escondidos). Tiene un botón "Guardar" para Guardar la configuración, que será almacenada en el archivo "settings.json" de tu capeta `%localappdata%\tso_portable` y el típico botón "Cerrar" para cerrar la interfaz.
+
 ***
 ## Edificios
 ### Potenciadores (F5)
@@ -172,6 +199,43 @@ Para realizar una oferta, debes tener la cantidad requerida de recursos para el 
 
 Si tienes suficientes recursos y estás listo para participar en la subasta, presione el botón "Pujar". Hasta el final de la subasta, cualquier jugador puede anular su oferta. El ganador será el jugador que haga la oferta más alta antes del final de la subasta. Si ganas la subasta, recibirás un correo electrónico en el juego con el artículo vendido en aproximadamente 20-30 minutos después del final de la subasta.
 ***
+
+## Atajos
+
+### Opciones
+En la ventana de Opciones podremos crear nuestras propias pestañas para la barra de navegación del cliente con el botón "Agregar Partición", esto con el fin de organizar de manera cómoda todas nuestras plantillas. Podemos agregar accesos directos a todas las plantillas que usamos con más frecuencia dando click en "Añadir elemento" y seleccionando el tipo de plantlla que utilizaremos. 
+
+![Screenshot_132](https://user-images.githubusercontent.com/116684854/224507269-1d226ea7-6f3b-4655-8eda-2dd4df96a224.png)
+
+Cada elemento que añadamos tendrá su propio prefijo en función del script que sabe leer.
+
+`a - attack (Guerra Mundana)`
+`l - load army (Ejército)`
+`m - move (Guerra Mundana)`
+`g - geologist (Geólogo)`
+`e - explorer (Explorador)`
+`b - buffs (Potenciadores)`
+`p - production (Producción)`
+
+Es importante que escojamos bien el tipo de cada elemento, pues esto hará que al hacer click sobre estos, funcionen o no. Si escogemos un tipo de elemento incorrecto, no leerá correctamente el script y simplemente abrirá la pestaña del elemento escogido, pero como no entiende el código proporcionado no podremos hacer nada.
+
+![Screenshot_133](https://user-images.githubusercontent.com/116684854/224507592-e75a5d00-28a0-49dd-bd4d-6b14da3e8803.png)
+
+A medida que vayamos agregando particiones, se verán reflejadas debajo de la misma pestaña de Atajos.
+
+![Screenshot_134](https://user-images.githubusercontent.com/116684854/224507760-d8502295-ff20-4535-9fde-3d8280c3165a.png)
+
+### Descargar todas las unidades
+
+Simple, descarga todas las unidades de todos tus generales ya sea en tu isla o en una aventura/expedición.
+
+## Devolver generales a la estrella
+
+¡Igual de simple! Devuelve a todos tus generales a la estrella, ya sea en tu isla o en una aventura/expedición.
+
+### Coleccionables (Ctrl + F4)
+Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario. Puede retrasarse un poco a veces, por favor, recuerda ejecutarlo unas 203 veces para asegurarse de que hará el trabajo correctamente.
+
 ## Herramientas
 
 Esta sección está diseñada para la gestión de userscripts, que están disponibles desde la versión 1.5.0.0 del cliente.
