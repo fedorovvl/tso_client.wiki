@@ -229,7 +229,7 @@ A medida que vayamos agregando particiones, se verán reflejadas debajo de la mi
 
 Simple, descarga todas las unidades de todos tus generales ya sea en tu isla o en una aventura/expedición.
 
-## Devolver generales a la estrella
+### Devolver generales a la estrella
 
 ¡Igual de simple! Devuelve a todos tus generales a la estrella, ya sea en tu isla o en una aventura/expedición.
 
