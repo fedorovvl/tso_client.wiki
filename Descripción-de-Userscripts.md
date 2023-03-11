@@ -1,33 +1,5 @@
 Lista de scripts de usuario verificados por SirriS y su descripción
 
-## Aventuras
-Este script sirve para poder organizar de mejor manera las plantillas creadas con el script "Ejército". Para poder utilizar este script, se deben crear plantillas antes con el script mencionado, que se encentra en "Especialistas -> Ejército (F9)"
-
-Para abrir la interfaz del script nos dirigimos al apartado de Herramientas y presionamos sobre "Macros"
-
-![68747470733a2f2f692e696d6775722e636f6d2f703145785566362e706e67](https://user-images.githubusercontent.com/116684854/223411000-58d2a1dc-2f0e-40a3-bacb-70946a931b10.png)
-
-Se nos abre la interfaz del script, que nos permite crear una nueva lista de macros para una aventura.
-
-![](https://i.imgur.com/YsGuewX.png)
-
-Una vez creada la lista, la seleccionamos
-
-![](https://i.imgur.com/gz0dwpo.png)
-
-Ahora aquí, podemos agregar las plantillas que antes creamos con el script de Ejército (F9)
-
-![Screenshot_90](https://user-images.githubusercontent.com/116684854/223401644-409b1bbe-0ee4-40e8-88d9-73869383253f.png)
-
-De esta manera podemos acceder de manera mucho más cómoda y rápida a las plantillas de Ejército, sin necesidad de abrir la interfaz.
-Al hacer click sobre los macros, los generales comenzarán a cargarse según su configuraciòn.
-
-![Screenshot_95](https://user-images.githubusercontent.com/116684854/223413519-e4ed445e-75a7-4ecf-8f89-111ad98eec4e.png)
-
-El interrptor "Descargar unidades siempre" sirve para decidir si, al hacer click sobre cualquier macro, todos los generales deban ser descargados completamente antes de ejecutar los comandos de carga de generales, o en su defecto impedir que haga esto.
-
-![Screenshot_93](https://user-images.githubusercontent.com/116684854/223413780-8589d35d-8a3e-48c0-968e-8d26b7ad0b66.png)
-
 ## Lista de edificios y monitoreo
 El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
 
