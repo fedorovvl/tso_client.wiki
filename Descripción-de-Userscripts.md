@@ -5,7 +5,8 @@ El script de monitoreo genera dos nuevos comandos en el menú de Herramientas
 
 * Lista de edificios
 * Monitor de edificios
-El monitoreo le permite tener control sobre la situación de tus edificios, ya sea que estén subiendo de nivel o potenciados.
+
+El monitoreo te permite tener control sobre la situación de tus edificios, ya sea que estén subiendo de nivel o potenciados.
 
 ¿Cómo funciona el Monitor?: Primero ve a la Lista de edificios, busca y marca los edificios que deseas monitorear.
 
