@@ -65,6 +65,14 @@ Después de terminar de hacer los cambios pertinentes tenemos que darle al botó
 
 ![Screenshot_50](https://user-images.githubusercontent.com/116684854/223102201-f2bbdcd5-9108-4511-aa62-d09ec0884ae8.png)
 
+### Teclas rápidas
+En el menú podemos agregar o eliminar Teclas de acceso rápido para cualquier elemento del encabezado del cliente. 
+* Para agregar estas teclas también conocidas como "Hotkeys" tenemos que darle clic al botón "Agregar" que se encuentra en la parte inferior izquierda del menú, escoger la tecla y escoger la función que queremos que haga. 
+* Antes de cerrar el menú debmos darle a "Guardar" para que se efectuen correctamente los cambios. 
+* El botón "Reiniciar" restablecerá al estado predeterminado todas las teclas de acceso rápido.
+
+![Screenshot_194](https://user-images.githubusercontent.com/116684854/225949412-c48d38ea-75fa-499a-9051-d541cf84ffc4.png)
+
 ### Filtro
 El filtro de zona te permite aplicar cualquiera de los efectos visuales sugeridos. Este efecto se aplica a la isla de origen, la isla de aventura y cuando visitas la isla de tu amigo. El filtro seleccionado dura hasta que se reinicia el cliente. Después del próximo inicio, se volverá a poner el filtro predeterminado. Para que el filtro del mapa quede permanente, se debe escoger el filtro deseado en la pestaña de Opciones.
 
@@ -125,7 +133,7 @@ Este script está muy relacionado con otro userscript que se llama "[Aventuras](
 ### Guerra Mundana (F10)
 (a desarrollar)
 
-### Detalles de producción
+### Tareas de los especialistas
 Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
 
 Hay botones para seleccionar de qué especialistas quieres ver información. Se encuentran en la parte inferior:
@@ -141,7 +149,6 @@ También muestra el tiempo estimado de llegada para los generales que viajan a l
 ![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
 
 ### Ocultar especialistas
-
 Este script, como su nombre bien indica, sirve para esconder los especialistas, el script oculta Exploradores, Geólogos y Generales de tu menú estrella y de las interfaces de los scripts de Especialistas: Explorador (F3), Geólogo (F4) y Ejército (F9). Además, este script oculta a los generales marcados como ocultos en el script de Generales de MkFera.
 
 ![Screenshot_94](https://user-images.githubusercontent.com/116684854/223408292-536f46c1-907c-4bb8-ac3b-2cb4461837a5.png)
@@ -154,15 +161,15 @@ Dispone de tres botones para escoger qué tipo de especialista ocultar. Hay un i
 
 ![Screenshot_58](https://user-images.githubusercontent.com/116684854/223128454-0c58e1ef-429b-4ed0-8017-a0083fafec96.png)
 
-El gestor de potenciadores tiene la posibilidad de guardar plantillas para los edificios, que podrás reusar luego. Se mejorarán esos edificios, que están disponibles para mejorar con mensajes LISTO:
+El gestor de potenciadores permite guardar plantillas para potenciar los edificios, que podrás reusar luego. Se potenciarán los edificios que están disponibles, aquellos en color verde y con el mensaje "listo"
 
-![Screenshot_59](https://user-images.githubusercontent.com/116684854/223137295-ee324a09-e923-4af4-b8a3-3574f3a28259.png)
+![223137295-ee324a09-e923-4af4-b8a3-3574f3a28259](https://user-images.githubusercontent.com/116684854/225952090-e3bb6a4d-cc0b-4d73-b982-e5a4d51f65b9.png)
 
-**¡Nota importante!** Su plantilla funcionará solo en esa zona donde se ha grabado, es decir, si grabaste la plantilla en la isla de tu personaje, debes abrirla en ella, de lo contrario obtendrá el error Zona incorrecta.
+**¡Nota importante!** Su plantilla funcionará solo en la zona donde se ha grabado, es decir, si grabaste la plantilla en tu isal, debes abrirla en ella, de lo contrario obtendrás el error Zona incorrecta.
 
-![Screenshot_60](https://user-images.githubusercontent.com/116684854/223137705-8cae1319-bbae-44c6-aee8-9434197c363b.png)
+![223137705-8cae1319-bbae-44c6-aee8-9434197c363b](https://user-images.githubusercontent.com/116684854/225952115-7a37aef0-a854-498b-98a1-7ed76a73b260.png)
 
-En la parte inferior de la ventana de información de los potenciadores, se mostrará la cantidad total de potenciadores necesarios para la plantilla. Para aplicar los potenciadores, simplemente presiona Enviar. Las listas de potenciadores se pueden editar, agregando más potenciadores (Con el botón "Grabar más) o eliminándolos (haciendo click en el botón con la cruz)
+En la parte inferior de la ventana tenemos información sobre los potenciadores, se mostrará la cantidad total de potenciadores necesarios para la plantilla y si tenemos suficientes para potenciar. Para aplicar los potenciadores, simplemente presiona Enviar. Las listas de potenciadores se pueden editar, agregando más potenciadores (Con el botón Grabar más) o eliminándolos (haciendo click en el botón con la cruz)
 
 ![Screenshot_61](https://user-images.githubusercontent.com/116684854/223139056-c0676fdc-be87-4196-a3c9-9ededb0e4397.png)
 
@@ -209,13 +216,13 @@ En la ventana de Opciones podremos crear nuestras propias pestañas para la barr
 
 Cada elemento que añadamos tendrá su propio prefijo en función del script que sabe leer.
 
-`a - attack (Guerra Mundana)`
-`l - load army (Ejército)`
-`m - move (Guerra Mundana)`
-`g - geologist (Geólogo)`
-`e - explorer (Explorador)`
-`b - buffs (Potenciadores)`
-`p - production (Producción)`
+* `a - attack (Guerra Mundana)`
+* `l - load army (Ejército)`
+* `m - move (Guerra Mundana)`
+* `g - geologist (Geólogo)`
+* `e - explorer (Explorador)`
+* `b - buffs (Potenciadores)`
+* `p - production (Producción)`
 
 Es importante que escojamos bien el tipo de cada elemento, pues esto hará que al hacer click sobre estos, funcionen o no. Si escogemos un tipo de elemento incorrecto, no leerá correctamente el script y simplemente abrirá la pestaña del elemento escogido, pero como no entiende el código proporcionado no podremos hacer nada.
 
@@ -234,7 +241,7 @@ Simple, descarga todas las unidades de todos tus generales ya sea en tu isla o e
 ¡Igual de simple! Devuelve a todos tus generales a la estrella, ya sea en tu isla o en una aventura/expedición.
 
 ### Coleccionables (Ctrl + F4)
-Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario. Puede retrasarse un poco a veces, por favor, recuerda ejecutarlo unas 203 veces para asegurarse de que hará el trabajo correctamente.
+Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario.
 
 ## Herramientas
 
@@ -244,24 +251,26 @@ En la parte inferior de este menú, se mostrarán todos los userscripts instalad
 ![Screenshot_67](https://user-images.githubusercontent.com/116684854/223151096-9bcd7e6b-3584-4c28-934a-daaee2024aa5.png)
 
 ### Actualizar
-Recarga de todos los scripts de usuario. No olvide pulsar Actualizar después de modificar un script.
+Recarga de todos los scripts de usuario. No olvides pulsar Actualizar después de modificar un script.
 
 ### Opciones
 Ofrece la lista de scripts verificados por SirriS listos para ser instalados y informa sobre su útilidad y estado actual.
 
 ![xfTqtou](https://user-images.githubusercontent.com/116684854/223151557-f7747b29-66bd-4839-9cb9-32b470cb960a.png)
 
-Filename: Nombre del archivo
-ScriptName: Nombre del script
-Author: Programador/es del script
-Descripción: Definición del script abreviado.
-Status: [ok - script correcto y actualizado] [diferente - script es distinto al más reciente, requiere actualizar]
-Installed: Las cajas de verificación están marcadas si el script ya está instalado, las casillas vacías contra otros scripts muestran que esos scripts están disponibles para su instalación en GitHub. Para instalar nuevos scripts, marque las casillas necesarias y presione el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencias" y se actualizarán todos los scripts marcados. No olvide presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
+* Filename: Nombre del archivo
+* ScriptName: Nombre del script
+* Author: Programador/es del script
+* Descripción: Definición del script abreviado.
+* Status: [ok - script correcto y actualizado] [diferente - script es distinto al más reciente, requiere actualizar]
+* Installed: Las cajas de verificación están marcadas si el script ya está instalado, las casillas vacías contra otros scripts muestran que esos scripts están disponibles para su instalación en GitHub. Para instalar nuevos scripts, marque las casillas necesarias y presione el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencias" y se actualizarán todos los scripts marcados. No olvide presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
 
-**¡Nota importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente su computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
+**¡Nota importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente tu computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
 ***
 ## Ayuda
 
-Esta pestaña simplemente ofrece enlaces a la misma wiki que estás leyendo y a los distintos servidores de Discord de la comunidad. También hay enlaces para hacer donativos a SirriS.
+Esta pestaña simplemente ofrece enlaces a la misma wiki que estás leyendo y a los distintos servidores de Discord de la comunidad.
+Aquí puedes encontrar enlaces para ofrecer donativos a SirriS.
+Y también una pestaña para ofrecer tu opinión, dar sugerencias o feedback sobre el Cliente.
 
-![Screenshot_69](https://user-images.githubusercontent.com/116684854/223163080-cb8d70bb-9792-4e23-980e-4fc9e9b5c617.png)
+![Screenshot_195](https://user-images.githubusercontent.com/116684854/225954637-41040da4-a081-4970-a86a-29130db95f56.png)
