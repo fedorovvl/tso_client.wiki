@@ -60,6 +60,9 @@ En el encabezado del cliente, puedes ver el nombre del servidor y el nick del ju
 ## General
 
 ### Opciones
+
+![Screenshot_196](https://user-images.githubusercontent.com/116684854/225956476-4c6c0b53-b81e-4ce5-ac94-8e263c84e343.png)
+
 En el menú de opciones tenemos varias configuraciones para modificar que nos facilitarán el manejo del cliente.
 * Estilo del menú - Modificar la manera en la que se muestran las distintas pestañas de la barra de navegación 
 * Filtro del juego - Escoger un filtro del juego predeterminado
@@ -72,9 +75,8 @@ En el menú de opciones tenemos varias configuraciones para modificar que nos fa
 * OK color, FAIL color - Modificar el color mostrado cuando una acción se puede ejecutar o no, afecta a los scripts: [Potenciadores](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#potenciadores-f5), [Ejército](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#ej%C3%A9rcito-f9) y [Guerra Mundana](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#guerra-mundana-f10).
 * Same grid color - Modificar el color mostrado cuando el general está colocado en la posición correcta, para el script [Guerra Mundana](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#guerra-mundana-f10).
 * Tipo de acceso rápido a edificios - Modifica la regla por la cual se visitarán los edificios con el script: [Visitar](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#visitar)
-Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de "Guardar", y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
 
-![Screenshot_196](https://user-images.githubusercontent.com/116684854/225956476-4c6c0b53-b81e-4ce5-ac94-8e263c84e343.png)
+Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de "Guardar", y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
 
 ### Teclas rápidas
 En el menú podemos agregar o eliminar Teclas de acceso rápido para cualquier elemento del encabezado del cliente. 
@@ -100,7 +102,6 @@ Abre una pestaña de debug, uso de programadores de scripts.
 ## Especialistas
 
 ### Explorador (F3) y Geólogo (F4)
-
 Envío masivo/grupal/individual de especialistas para búsquedas.
 
 Ambas pestañas tienen una interfaz similar, por lo que la siguiente explicación sirve para los dos.
@@ -109,19 +110,20 @@ Asignar una misma tarea para TODOS los especialistas: para esto debes selecciona
 
 ![Screenshot_53](https://user-images.githubusercontent.com/116684854/223119313-ca43c7be-4193-40c3-9589-2c1fc1c269b0.png)
 
-Modo de cálculo de tiempo: La interfaz dispone de una opción para modificar el modo en el que se calcula el tiempo de llegada. Duración de búsqueda (horas/min) u Hora de llegada (fecha/hora). En el menú de opciones general del cliente tenemos 2 opciones relacionadas con esto, el Formato de fechas (para mostrar la fecha de llegada de una manera u otra dependiendo de tu costumbre) y el Modo de cálculo de tiempo, que modificándolo desde el menú de opciones se quedará de la manera que tú quieras de manera permanente.
+Modo de cálculo de tiempo: En General -> Opciones podemos modificar el modo predeterminado en el que se calcula el tiempo de llegada. Duración de búsqueda (horas/min) u Hora de llegada (fecha/hora). 
+Adicionalmente, tenemos otra opcion configurable relacionada con este script, el Formato de fechas (para mostrar las fechas con un orden distinto).
 
 ![Screenshot_55](https://user-images.githubusercontent.com/116684854/223121031-024d6ac0-509a-469b-8b39-2af997ef570c.png)
 
-Es posible asignar una tarea a un especialista o grupo de especialistas. La selección de varios especialistas se puede hacer con las herramientas estándar de Windows: mantenga presionada la tecla MAYÚS y/o CTRL. También puede simplemente presionar click en cualquier especialista, mantener presionado y arrastrar el mouse hacia abajo o arriba para seleccionar el grupo requerido, luego asignarles una tarea seleccionándola del menú desplegable para cualquiera de esos especialistas seleccionados.
+La asignación de una misma tarea a varios especialistas (pero no todos) se puede hacer manteniendo presionado el click y arrastrando hacía abajo o hacía arriba, y luego asignándoles una tarea, seleccionable desde el menú desplegable de cualquiera de los especialistas en el grupo.
 
 ![Screenshot_57](https://user-images.githubusercontent.com/116684854/223123075-45c8eb33-561d-4131-b0bc-8ff6899334bc.png)
 
-Para enviar tus especialistas a las búsquedas deseadas, simplemente presione Enviar.
+Para enviar tus especialistas a las búsquedas deseadas, simplemente presiona Enviar.
 
-**¡Nota importante!** El envío masivo de especialistas solo se puede ejecutar en tu isla. Se puede enviar aproximadamente 1 especialista por segundo, si su PC o conexión a Internet no tienen retrasos, por lo tanto, no abandone la isla de origen antes de que todos sus especialistas sean enviados (espere hasta que se envíe el último especialista seleccionado).
+**¡Nota importante!** El envío masivo de especialistas solo se puede ejecutar en tu isla. Se puede enviar aproximadamente 1 especialista por segundo si tu PC o conexión a Internet no tienen retrasos, por lo tanto, no abandones la isla de origen antes de que todos sus especialistas sean enviados (espera hasta que se envíe el último especialista seleccionado).
 
-Puedes guardar tu lista de búsquedas en plantillas, que puedes reusar la próxima vez. Para eso existen 2 botones en la parte inferior de la ventana "Guardar plantilla" y "Cargar plantilla".
+Puedes guardar tu lista de búsquedas en una plantilla, que podrás reusar la próxima vez. Para eso existen 2 botones en la parte inferior de la ventana "Guardar plantilla" y "Cargar plantilla".
 
 ### Ejército (F9)
 
