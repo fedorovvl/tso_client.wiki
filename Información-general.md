@@ -87,7 +87,7 @@ En el menú podemos agregar o eliminar Teclas de acceso rápido para cualquier e
 ![Screenshot_194](https://user-images.githubusercontent.com/116684854/225949412-c48d38ea-75fa-499a-9051-d541cf84ffc4.png)
 
 ### Filtro
-El filtro de zona te permite aplicar cualquiera de los efectos visuales sugeridos. Este efecto se aplica a la isla de origen, la isla de aventura y cuando visitas la isla de tu amigo. El filtro seleccionado dura hasta que se reinicia el cliente. Después del próximo inicio, se volverá a poner el filtro predeterminado. Para que el filtro del mapa quede permanente, se debe escoger el filtro deseado en la pestaña de Opciones.
+El filtro de zona te permite aplicar cualquiera de los efectos visuales sugeridos. Este efecto se aplica a la isla de origen, la isla de aventura y cuando visitas la isla de tu amigo. El filtro seleccionado dura hasta que se reinicia el cliente. Después del próximo inicio, se volverá a poner el filtro predeterminado. Para que el filtro del mapa quede permanente, se debe escoger el filtro deseado en la [pestaña de Opciones](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#opciones).
 
 ### Actualizar (F2)
 Envía una solicitud al servidor BlueByte para que se actualice tu zona de inicio. Se toma la misma acción cuando vas a la isla de una aventura o cuando regresas a casa, sincroniza los datos del servidor con los datos visuales en la pantalla de tu PC. Esta acción te permite corregir varios errores gráficos como; la posición de las guarniciones de los generales al aterrizar en la isla de la aventura; las misiones no mostradas; los coleccionables en la isla de la aventura o la lucha eterna (los campamentos enemigos ya destruidos por ti o tus compañeros luchan eternamente).
@@ -162,11 +162,17 @@ También muestra el tiempo estimado de llegada para los generales que viajan a l
 ![Screenshot_75](https://user-images.githubusercontent.com/116684854/223210640-d5a9a178-a65a-40a8-8e14-9525bd36c0a3.png)
 
 ### Ocultar especialistas
-Este script, como su nombre bien indica, sirve para esconder los especialistas, el script oculta Exploradores, Geólogos y Generales de tu menú estrella y de las interfaces de los scripts de Especialistas: Explorador (F3), Geólogo (F4) y Ejército (F9). Además, este script oculta a los generales marcados como ocultos en el script de Generales de MkFera.
+Este script, como su nombre bien indica, sirve para esconder los especialistas. 
+
+El script oculta Exploradores, Geólogos y Generales de tu menú estrella y también los oculta de las interfaces de los scripts de [especialistas](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#especialistas).
+
+Además, este script oculta a los generales en el userscript de [Generales](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts#generales) de MkFera.
 
 ![Screenshot_94](https://user-images.githubusercontent.com/116684854/223408292-536f46c1-907c-4bb8-ac3b-2cb4461837a5.png)
 
-Dispone de tres botones para escoger qué tipo de especialista ocultar. Hay un interruptor por cada especialista que deberá indicar el estado que tú deseas en cada caso (En la imagen, lo especialistas que no utilizo estan escondidos). Tiene un botón "Guardar" para Guardar la configuración, que será almacenada en el archivo "settings.json" de tu capeta `%localappdata%\tso_portable` y el típico botón "Cerrar" para cerrar la interfaz.
+Dispone de tres botones para escoger qué tipo de especialista ocultar. Hay un interruptor por cada especialista que indica su estado (En la imagen, los especialistas que no utilizo estan escondidos). 
+
+Tiene un botón "Guardar" para Guardar la configuración, que será almacenada en el archivo "settings.json" de tu capeta `%localappdata%\tso_portable`.
 
 ***
 ## Edificios
@@ -187,15 +193,16 @@ En la parte inferior de la ventana tenemos información sobre los potenciadores,
 ![Screenshot_61](https://user-images.githubusercontent.com/116684854/223139056-c0676fdc-be87-4196-a3c9-9ededb0e4397.png)
 
 ### Producción (F7)
-El gestor de producción puede iniciar o detener tus edificios de producción. Actúa de la misma manera que el gestor de potenciadores descrito anteriormente. Tenemos que; comenzar a grabar; seleccionar los edificios deseados; detenerlos y guardar la plantilla. La lista de edificios se puede editar de la misma manera que con el gestor de potenciadores. El estado de cada edificio se puede ver en la ventana de información junto con un interruptor que le permite detener los edificios (gris) o iniciarlos (azul) como se muestra en la siguiente imagen:
+El gestor de producción puede iniciar o detener tus edificios de producción. Actúa de la misma manera que el gestor de potenciadores descrito anteriormente. Tenemos que; comenzar a grabar; seleccionar los edificios deseados desde tu isla; detener la grabación y guardar la plantilla. La lista de edificios se puede editar de la misma manera que con el gestor de potenciadores. El estado de cada edificio se puede ver en la ventana de información junto con un interruptor que te permite detener (gris) o iniciar (azul) los edificios.
 
 ![Screenshot_62](https://user-images.githubusercontent.com/116684854/223140705-b8bf6a42-3851-4932-9b99-955a401ea8a7.png)
 
-La opción de inicio/parada se puede aplicar para edificios individuales de una plantilla o para todos los edificios. Para edificios individuales, usa el interruptor al lado derecho del edificio, para todos los edificios usa el interruptor del encabezado "Misiones". Para cambiar el estado de los edificios después de haber hecho tu selección, presiona el botón "Enviar" en la parte inferior derecha. Se requiere aproximadamente 1 segundo para cambiar el estado de inicio/parada de 1 solo edificio, por lo tanto, se paciente y espera hasta que todos los edificios se detengan o inicien, no abandone su zona de origen ni cierre su cliente.
+La opción de inicio/parada se puede aplicar para edificios individuales de una plantilla o para todos los edificios. Para edificios individuales, usa el interruptor al lado derecho del edificio, para todos los edificios usa el interruptor del encabezado "Misiones". Para cambiar el estado de los edificios después de haber hecho tu selección, presiona el botón "Enviar" en la parte inferior derecha. Se requiere aproximadamente 1 segundo para cambiar el estado de inicio/parada de 1 solo edificio, por lo tanto, se paciente y espera hasta que todos los edificios se detengan o inicien, no abandones tu zona de origen ni cierres el Cliente.
 
 ### Temporizador de Producción (F8)
 Este elemento permite ver todas las colas de producción en todos los edificios culturales como la Casa de Provisiones Raras, Encuadernador, Árboles Negros, Cuartel, Cuartel de Élite, etc.
-Aquí podemos ver el tamaño de la cola, el tiempo estimado y la data de finalización. El "Tiempo de espera" se mostrará para aquellos edificios que necesitan un tiempo para recuperarse:
+Aquí podemos ver el tamaño de la cola, el tiempo estimado y la data de finalización. 
+El "Tiempo de espera" se mostrará para aquellos edificios que necesitan un tiempo para volver a usar su potenciador.
 
 ![Screenshot_63](https://user-images.githubusercontent.com/116684854/223144079-2295cc65-0c43-4fb1-a343-8a375cc553ca.png)
 
@@ -239,15 +246,15 @@ En la ventana de Opciones podremos crear nuestras propias pestañas para la barr
 
 Cada elemento que añadamos tendrá su propio prefijo en función del script que sabe leer.
 
-* `a - attack (Guerra Mundana)`
-* `l - load army (Ejército)`
-* `m - move (Guerra Mundana)`
-* `g - geologist (Geólogo)`
-* `e - explorer (Explorador)`
-* `b - buffs (Potenciadores)`
-* `p - production (Producción)`
+* [Ataque] - (Guerra Mundana)`
+* [Ejército] - (Ejército)`
+* [Mover] - (Guerra Mundana)`
+* [Geólogo] - (Geólogo)`
+* [Explorador] - (Explorador)`
+* [Potenciadores] - (Potenciadores)`
+* [Producción] - (Producción)`
 
-Es importante que escojamos bien el tipo de cada elemento, pues esto hará que al hacer click sobre estos, funcionen o no. Si escogemos un tipo de elemento incorrecto, no leerá correctamente el script y simplemente abrirá la pestaña del elemento escogido, pero como no entiende el código proporcionado no podremos hacer nada.
+Es importante que escojamos bien el tipo de cada elemento, pues esto hará que al hacer click sobre estos funcionen o no. Si escogemos un tipo de elemento incorrecto, no leerá correctamente el script y no podremos hacer nada.
 
 ![Screenshot_133](https://user-images.githubusercontent.com/116684854/224507592-e75a5d00-28a0-49dd-bd4d-6b14da3e8803.png)
 
@@ -255,21 +262,24 @@ A medida que vayamos agregando particiones, se verán reflejadas debajo de la mi
 
 ![Screenshot_134](https://user-images.githubusercontent.com/116684854/224507760-d8502295-ff20-4535-9fde-3d8280c3165a.png)
 
-### Descargar todas las unidades
+### Atajo: Descargar todas las unidades
 
 Simple, descarga todas las unidades de todos tus generales ya sea en tu isla o en una aventura/expedición.
 
-### Devolver generales a la estrella
+### Atajo: Devolver generales a la estrella
 
 ¡Igual de simple! Devuelve a todos tus generales a la estrella, ya sea en tu isla o en una aventura/expedición.
 
 ### Coleccionables (Ctrl + F4)
-Script muy simple pero al mismo tiempo muy útil, que te permite recoger todos los coleccionables en tu isla y en la isla de aventuras. También puede resaltar coleccionables en las islas de amigos. Además de eso, este script funciona en todos los escenarios y mini-aventuras como en La Calavera Perdida (recoge árboles) y en Explosión Ártica (recoge cajas y carros). Además, este script se ejecuta con éxito en escenarios retro durante el evento de aniversario.
+Script que te permite recoger todos los coleccionables, puedes hacer uso del mismo:
+* En tu isla.
+* En las islas de amigos. 
+* En todo tipo de mapas (aventuras, escenarios, mini-aventuras, lances) p. ej: Los gemelos (recoge material base del puente y herramientas) y Explosión Ártica (recoge cajas y carros).
 
 ## Herramientas
 
 Esta sección está diseñada para la gestión de userscripts, que están disponibles desde la versión 1.5.0.0 del cliente.
-En la parte inferior de este menú, se mostrarán todos los userscripts instalados y se mostrará cualquier tecla de acceso rápido si está habilitada.
+En la parte inferior de este menú, se mostrarán todos los userscripts instalados.
 
 ![Screenshot_67](https://user-images.githubusercontent.com/116684854/223151096-9bcd7e6b-3584-4c28-934a-daaee2024aa5.png)
 
@@ -284,16 +294,18 @@ Ofrece la lista de scripts verificados por SirriS listos para ser instalados y i
 * Filename: Nombre del archivo
 * ScriptName: Nombre del script
 * Author: Programador/es del script
-* Descripción: Definición del script abreviado.
+* Descripción: Definición abreviada del script.
 * Status: [ok - script correcto y actualizado] [diferente - script es distinto al más reciente, requiere actualizar]
-* Installed: Las cajas de verificación están marcadas si el script ya está instalado, las casillas vacías contra otros scripts muestran que esos scripts están disponibles para su instalación en GitHub. Para instalar nuevos scripts, marque las casillas necesarias y presione el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencias" y se actualizarán todos los scripts marcados. No olvide presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
+* Installed: Las casillas muestran si el script ya está instalado o no. Para instalar nuevos scripts, marca las casillas necesarias y presiona el botón "Enviar". Para actualizar/arreglar los scripts ya instalados, presione el botón "corregir diferencia(s)" y se actualizarán todos los scripts marcados. No olvides presionar el botón "Actualizar" después de la instalación/renovación de los scripts.
 
-**¡Nota importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta %localappdata%\tso_portable\userscripts. Los intrusos pueden comprometer o dañar seriamente tu computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde este menú son verificados personalmente por SirriS y pueden considerarse confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
+**¡Nota importante!** NO instales scripts manualmente de autores desconocidos simplemente copiándolos en la carpeta `%localappdata%\tso_portable\userscripts`. Los intrusos pueden comprometer o dañar tu computadora usando código dañino implementado en los scripts. Todos los scripts instalados desde el menú son verificados personalmente por SirriS y son confiables, de momento él y el jugador portugués MkFera, son quienes crean scripts para toda la comunidad de jugadores de TSO, ¡por lo que estamos muy agradecidos!
 ***
 ## Ayuda
 
-Esta pestaña simplemente ofrece enlaces a la misma wiki que estás leyendo y a los distintos servidores de Discord de la comunidad.
-Aquí puedes encontrar enlaces para ofrecer donativos a SirriS.
-Y también una pestaña para ofrecer tu opinión, dar sugerencias o feedback sobre el Cliente.
+* Esta pestaña ofrece diversos enlaces de ayuda para los usuarios del Cliente.
+* Un link a la misma Wiki que estás leyendo ahora mismo.
+* Link a los distintos servidores de Discord de la comunidad.
+* Enlaces para ofrecer donativos a SirriS, quien se encarga de mantener el Cliente operativo.
+* Pestaña para ofrecer tu opinión, dar sugerencias o feedback sobre el Cliente.
 
 ![Screenshot_195](https://user-images.githubusercontent.com/116684854/225954637-41040da4-a081-4970-a86a-29130db95f56.png)
