@@ -60,10 +60,22 @@ En el encabezado del cliente, puedes ver el nombre del servidor y el nick del ju
 ## General
 
 ### Opciones
-En el menú de opciones tenemos varias configuraciones para modificar que nos facilitarán el manejo del cliente; modificar la manera en la que se muestran las distintas pestañas de la barra de navegación; escoger un filtro del juego predeterminado; modificar el formato de fechas; seleccionar un directorio para las plantillas de scripts; escoger tareas predeterminadas para los especialistas; modificar el modo de cálculo de tiempo y "Force use GC" (Garbage Collector), lo cual significa "Forzar el uso del recolector de basura" y sirve para reducir el consumo de datos.
+En el menú de opciones tenemos varias configuraciones para modificar que nos facilitarán el manejo del cliente.
+Estilo del menú - Modificar la manera en la que se muestran las distintas pestañas de la barra de navegación 
+Filtro del juego - Escoger un filtro del juego predeterminado
+Formato de fechas - Modificar el formato de fechas
+Plantillas de X - Seleccionar un directorio para las distintas plantillas de scripts
+Tarea predeterminada de X - Escoger tareas predeterminadas para los especialistas
+Modificar el modo de cálculo de tiempo - Que se mostrará las interfaces de los scripts: Explorador, Geólogo y Tareas de los especialistas
+Ordenar especialistas por - Escoger el tipo de orden en el que se muestran los especialistas en los distintos scripts del cliente.
+Force use GC - (Garbage Collector) "Forzar el uso del recolector de basura" sirve para reducir el consumo de datos.
+OK color, FAIL color - Modificar el color mostrado cuando una acción se puede ejecutar o no, afecta a los scripts: Potenciadores, Producción, Ejército y Guerra Mundana.
+Same grid color - Modificar el color mostrado cuando el general está colocado en la posición correcta, para el script "Guerra Munana".
+Tipo de acceso rápido a edificios - Modifica la regla por la cual se visitarán los edificios con el script: Visitar.
 Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de "Guardar", y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
 
-![Screenshot_50](https://user-images.githubusercontent.com/116684854/223102201-f2bbdcd5-9108-4511-aa62-d09ec0884ae8.png)
+![Screenshot_196](https://user-images.githubusercontent.com/116684854/225956476-4c6c0b53-b81e-4ce5-ac94-8e263c84e343.png)
+
 
 ### Teclas rápidas
 En el menú podemos agregar o eliminar Teclas de acceso rápido para cualquier elemento del encabezado del cliente. 
@@ -187,6 +199,16 @@ Aquí podemos ver el tamaño de la cola, el tiempo estimado y la data de finaliz
 ![Screenshot_63](https://user-images.githubusercontent.com/116684854/223144079-2295cc65-0c43-4fb1-a343-8a375cc553ca.png)
 
 Al dar click sobre el nombre del edificio, se te abrirá el edificio que seleccionaste.
+
+### Visitar
+
+Este script te mueve y selecciona automáticamente un edificio especial del mapa que tú escojas. Está dividido en varias secciones dependiendo de las funcionalidades de los edificios, por favor, no juzguen las traducciones automáticas del juego.
+
+![Screenshot_197](https://user-images.githubusercontent.com/116684854/225959883-df22e5bc-df84-4a24-98b0-12e6b4fa6498.png)
+
+Una muy buena utilidad de este script es combinarlo con el script de Teclas rápidas. Asignamos teclas rápidas al Salón de Festejos, Campo de fútbol, Parque de primavera, etc. Y nos olvidamos de tener que buscarlos por el mapa para aplicar sus efectos de zona.
+También puede servir para encontrar la casa de provisiones raras de la isla de un amigo cuando te pide que le potencies, por ejemplo.
+
 ***
 ## Tejemanejes turbios (F6)
 
