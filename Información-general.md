@@ -47,7 +47,7 @@ Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicolle
 
 ## Ejemplo de parámetros de arranque
 
-* `client.exe --autologin --config test.dat --window maximized --clientconfig NICKNAME --lang es --tsofolder tso_alternativa --http_timeout 60000`
+* `client.exe --autologin --tsofolder tso_test --config test.dat --window maximized --clientconfig NICKNAME --lang es --http_timeout 60000`
 * Y luego del primer arranque, borrar todo y poner simplemente:
 * `client.exe --fastlogin`
 ***
@@ -61,21 +61,20 @@ En el encabezado del cliente, puedes ver el nombre del servidor y el nick del ju
 
 ### Opciones
 En el menú de opciones tenemos varias configuraciones para modificar que nos facilitarán el manejo del cliente.
-Estilo del menú - Modificar la manera en la que se muestran las distintas pestañas de la barra de navegación 
-Filtro del juego - Escoger un filtro del juego predeterminado
-Formato de fechas - Modificar el formato de fechas
-Plantillas de X - Seleccionar un directorio para las distintas plantillas de scripts
-Tarea predeterminada de X - Escoger tareas predeterminadas para los especialistas
-Modificar el modo de cálculo de tiempo - Que se mostrará las interfaces de los scripts: Explorador, Geólogo y Tareas de los especialistas
-Ordenar especialistas por - Escoger el tipo de orden en el que se muestran los especialistas en los distintos scripts del cliente.
-Force use GC - (Garbage Collector) "Forzar el uso del recolector de basura" sirve para reducir el consumo de datos.
-OK color, FAIL color - Modificar el color mostrado cuando una acción se puede ejecutar o no, afecta a los scripts: Potenciadores, Producción, Ejército y Guerra Mundana.
-Same grid color - Modificar el color mostrado cuando el general está colocado en la posición correcta, para el script "Guerra Munana".
-Tipo de acceso rápido a edificios - Modifica la regla por la cual se visitarán los edificios con el script: Visitar.
+* Estilo del menú - Modificar la manera en la que se muestran las distintas pestañas de la barra de navegación 
+* Filtro del juego - Escoger un filtro del juego predeterminado
+* Formato de fechas - Modificar el formato de fechas, que afectará a los scripts [Tareas de los especialistas](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#explorador-f3-y-ge%C3%B3logo-f4) y [Temporizador de Producción](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#temporizador-de-producci%C3%B3n-f8)
+* Plantillas de X - Seleccionar un directorio para las distintas plantillas de scripts
+* Tarea predeterminada de X - Escoger tareas predeterminadas para los especialistas
+* Modificar el modo de cálculo de tiempo - Que se mostrará las interfaces de los scripts: [Explorador y Geólogo](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#explorador-f3-y-ge%C3%B3logo-f4)
+* Ordenar especialistas por - Escoger el tipo de orden en el que se muestran los especialistas en los distintos scripts del cliente.
+* Force use GC - (Garbage Collector) "Forzar el uso del recolector de basura" sirve para reducir el consumo de datos.
+* OK color, FAIL color - Modificar el color mostrado cuando una acción se puede ejecutar o no, afecta a los scripts: [Potenciadores](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#potenciadores-f5), [Ejército](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#ej%C3%A9rcito-f9) y [Guerra Mundana](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#guerra-mundana-f10).
+* Same grid color - Modificar el color mostrado cuando el general está colocado en la posición correcta, para el script [Guerra Mundana](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#guerra-mundana-f10).
+* Tipo de acceso rápido a edificios - Modifica la regla por la cual se visitarán los edificios con el script: [Visitar](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#visitar)
 Después de terminar de hacer los cambios pertinentes tenemos que darle al botón de "Guardar", y estas configuraciones quedarán guardadas para siempre en el archivo settings.json de la carpeta %localappdata%\tso_portable o la que se haya creado con --tsofolder.
 
 ![Screenshot_196](https://user-images.githubusercontent.com/116684854/225956476-4c6c0b53-b81e-4ce5-ac94-8e263c84e343.png)
-
 
 ### Teclas rápidas
 En el menú podemos agregar o eliminar Teclas de acceso rápido para cualquier elemento del encabezado del cliente. 
@@ -206,7 +205,7 @@ Este script te mueve y selecciona automáticamente un edificio especial del mapa
 
 ![Screenshot_197](https://user-images.githubusercontent.com/116684854/225959883-df22e5bc-df84-4a24-98b0-12e6b4fa6498.png)
 
-Una muy buena utilidad de este script es combinarlo con el script de Teclas rápidas. Asignamos teclas rápidas al Salón de Festejos, Campo de fútbol, Parque de primavera, etc. Y nos olvidamos de tener que buscarlos por el mapa para aplicar sus efectos de zona.
+Una muy buena utilidad de este script es combinarlo con el script de [Teclas rápidas](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#teclas-r%C3%A1pidas). Asignamos teclas rápidas al Salón de Festejos, Campo de fútbol, Parque de primavera, etc. Y nos olvidamos de tener que buscarlos por el mapa para aplicar sus efectos de zona.
 También puede servir para encontrar la casa de provisiones raras de la isla de un amigo cuando te pide que le potencies, por ejemplo.
 
 ***
