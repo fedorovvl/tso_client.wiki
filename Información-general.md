@@ -17,39 +17,44 @@
 # Parámetros de arranque
 
 Puedes usar algunos parámetros de arranque creando un acceso directo del client.exe, da clic derecho al acceso directo y vete a Propiedades, en la pestaña de "Acceso directo" vas a donde dice "Destino:" seguido de esa ruta puedes comenzar a poner los argumentos.
-`[...]\client.exe --arg1 --arg2 --arg3`
+* `[...]\client.exe --arg1 --arg2 --arg3`
 
-`client.exe --debug` - Crea un archivo debug.txt con un informe de error en caso de falla.
+![avVh9bY](https://user-images.githubusercontent.com/116684854/226115107-a80b8eb5-1928-4789-8ec2-cd140b7b51ff.png)
 
-`client.exe --lang [de|us|en|fr|ru|pl|es2|es|nl|cz|pt|it|el|ro]` - Cambia el idioma de la interfaz del juego. Por ejemplo, `client.exe --lang de` permite jugar en alemán en cualquier servidor.
+* `client.exe --debug` - Crea un archivo debug.txt con un informe de error en caso de falla, con este parámetro, también tienes total acceso a la carpeta `%localappdata%\tso_portable\scripts`, por lo que puedes modificar scripts como 0-lang.js si quieres cambiar elementos de texto en el cliente, o cualquier otro archivo.
 
-`client.exe --login blabla@gmail.com --password contraseña` - Establece --login blabla@gmail.com y --password contraseña para iniciar el cliente.
+* `client.exe --lang [de|us|en|fr|ru|pl|es2|es|nl|cz|pt|it|el|ro]` - Cambia el idioma de la interfaz del juego. Por ejemplo, `client.exe --lang es` permite jugar en español en cualquier servidor.
 
-`client.exe --skip` - Omite la comprobación del client.swf (este parámetro será útil en cualquier problema con sirris.tsomaps.com). **¡Advertencia!** Para actualizar client.swf, deberá eliminar el parámetro después de un mantenimiento.
+* `client.exe --config archivo.dat` - Permite iniciar el cliente con el email/contraseña de un archivo personalizado .dat. Puedes usar diferentes archivos de configuración para iniciar sesión con diferentes cuentas, por ejemplo `--config tierrassalvajes.dat` para tu cuenta del servidor español, `--config nuevodorado.dat` para tu cuenta del servidor latino y `--config tsotesting.dat` para tu cuenta del servidor de pruebas. Si el archivo no existe aún, se creará settings.dat en la carpeta del client.exe, puedes ponerle el nombre que prefieras y utilizar el argumento con el nuevo nombre... settings.dat guardará toda la información de los parámetros de arranque si se especificaron en la primera ejecucióm.
 
-`client.exe --autologin` - Permite iniciar el cliente con email/contraseña de settings.dat
+* `client.exe --login blabla@gmail.com --password contraseña` - Establece --login blabla@gmail.com y --password contraseña para iniciar el cliente.
 
-`client.exe --collect` - Arrancar el juego con los coleccionables marcados de UbiCollect. **¡Advertencia!** ¡UbiCollect debería estar funcionando!
+* `client.exe --autologin` - **Recomendado, simple de usar** Permite iniciar el cliente con email/contraseña de settings.dat de manera automática, sin tener que darle click a Jugar.
 
-`client.exe --window [fullscreen|maximized]` - Inicia el juego en pantalla completa o en ventana maximizada.
+* `cliente.exe --fastlogin` - **No recomendado a menos que comprendas los posibles problemas. Lee atentamente este párrafo.**. El parámetro te permite omitir todos los pasos de autorización de Ubisoft y ejecutar el cliente al instante. La primera ejecución del cliente debe realizarse sin este parámetro, pirmero debe escribirse el token de autorización en el archivo settings.dat y luego se puede añadir --fastlogin para la autenticación posterior. Cualquier inicio de sesión desde otro lugar (desde otra computadora, desde el navegador hasta la página principal de Settlers, etc.) hará que este token se invalide y obtendrá un error (el tipo dando martillazos al ordenador) en el próximo inicio del cliente.
 
-`client.exe --config archivo.dat` - Permite iniciar el cliente con el email/contraseña del archivo personalizado .dat. Puedes usar diferentes archivos de configuración para iniciar sesión con diferentes cuentas. Si el archivo no existe, se creará settings.dat en la carpeta del client.exe, puedes cambiarle el nombre a archivo.dat o el nombre que prefieras y utilizar el argumento con el nuevo nombre.
+> **Caso en el que se recomienda**: Solamente abres el juego desde el client.exe, no abres la página inicial del juego, no abres el foro.
 
-`client.exe --clientconfig NICKNAME.` - **NICKNAME: Es un valor que distingue entre mayúsculas y minúsculas, cópialo tal cual. No es necesario que lo reemplaces por tu nick.** En el primer inicio, el cliente crea en la carpeta el archivo tso_portable con la configuración denominada tu_nick.json en lugar de settings.json. Si usa cualquier otra cosa que no sea NICKNAME (por ejemplo, --clientconfig test), se usará tal cual, sin reemplazo, y el archivo se llamará test.json. En el archivo .json el cliente mantiene configuraciones como carpetas de plantillas, scripts, filtros predeterminados. Esto podría ser útil para aquellos que tienen varias cuentas en la misma computadora.
+> Además, settings.dat guardará información sobre tu idioma, ventana, ubicollect, clientconfig, etc., si se especificaron durante la primera ejecución. Esto significa que si en tu primera ejecución haces uso de "client.exe --lang es --window maximized --collect", la segunda ejecución "client.exe --fastlogin" comenzará con el idioma ruso, la ventana maximizada y UbiCollect habilitado.
 
-`cliente.exe --fastlogin.` - **No recomendado a menos que comprendas los posibles problemas. Lee atentamente este párrafo.**. El parámetro te permite omitir todos los pasos de autorización de Ubisoft y ejecutar el cliente al instante. La primera ejecución debe realizarse sin este parámetro, escribe el token de autorización en el archivo settings.dat y luego lo usa para la autenticación posterior. Cualquier inicio de sesión desde otro lugar (desde otra computadora, desde el navegador hasta la página principal de Settlers, etc.) hará que este token se invalide y obtendrá un error (el tipo dando martillazos al ordenador) en el próximo inicio del cliente.
+* `client.exe --skip` - Omite la comprobación del client.swf (este parámetro será útil en cualquier problema con sirris.tsomaps.com). **¡Advertencia!** Para actualizar client.swf, deberá eliminar el parámetro después de un mantenimiento.
 
-Además, settings.dat mantendrá información sobre tu idioma, ventana, ubicollect, clientconfig, etc., si se especificaron durante la primera ejecución. Esto significa que si en tu primera ejecución haces uso de "client.exe --lang ru --window maximized --collect", la segunda ejecución "client.exe --fastlogin" comenzará con el idioma ruso, la ventana maximizada y UbiCollect habilitado.
+* `client.exe --collect` - Arrancar el juego con los coleccionables marcados de UbiCollect. **¡Advertencia!** ¡UbiCollect debería estar funcionando!
 
-`client.exe --tsofolder nombre_carpeta` - Permite crear carpetas alternativas para los archivos del cliente en lugar de tso_portable. Útil para múltiples cuentas en la misma computadora o para jugar en un servidor de prueba.
+* `client.exe --window [fullscreen|maximized]` - Inicia el juego en pantalla completa o en ventana maximizada.
 
-`client.exe --http_timeout 60000` - Establece el tiempo de espera para la conexión del servidor en milisegundos. El valor predeterminado es 20000 milisegundos. Podría ser útil si tu conexión a Internet es lenta o inestable. Razón típica para aumentarlo: Error de autorización por tiempo de espera (Timeout).
+* `client.exe --clientconfig NICKNAME` - **NICKNAME: Es un valor que distingue entre mayúsculas y minúsculas, cópialo tal cual. No es necesario que lo reemplaces por tu nick.** En el primer inicio, el cliente crea en la carpeta el archivo tso_portable con la configuración denominada tu_nick.json en lugar de settings.json. Si usas cualquier otra cosa que no sea NICKNAME (por ejemplo, --clientconfig test), se usará tal cual, sin reemplazo, y el archivo se llamará test.json. En el archivo .json el cliente mantiene configuraciones de plantillas, scripts, filtro predeterminado. Esto podría ser útil para aquellos que tienen varias cuentas en la misma computadora.
+
+* `client.exe --tsofolder tso_carpeta` - Permite crear carpetas alternativas para los archivos del cliente en lugar de tso_portable. Útil para múltiples cuentas en la misma computadora o para jugar en el [servidor de prueba](https://www.tsotesting.com/en).
+
+* `client.exe --http_timeout 60000` - Establece el tiempo de espera para la conexión con servidor en milisegundos. El valor predeterminado es 20000 milisegundos. Podría ser útil si tu conexión a Internet es lenta o inestable. Razón típica para aumentarlo: Error de autorización por tiempo de espera (Timeout).
 
 ## Ejemplo de parámetros de arranque
 
 * `client.exe --autologin --tsofolder tso_test --config test.dat --window maximized --clientconfig NICKNAME --lang es --http_timeout 60000`
 * Y luego del primer arranque, borrar todo y poner simplemente:
 * `client.exe --fastlogin`
+
 ***
 # Barra de navegación del cliente
 
