@@ -149,7 +149,12 @@ Una vez presionado el botón, los generales comenzarán a cargarse poco a poco, 
 Este script está muy relacionado con otro userscript que se llama "[Aventuras](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts#aventuras)" creado por Mk_Fera y SirriS.
 
 ### Guerra Mundana (F10)
-(a desarrollar)
+
+Pronto explicación, paciencia. De momento puedes ver un vídeo de prueba :) 
+
+[![Ábreme en otra pestaña!](https://i.imgur.com/npMszdr.png)](https://www.youtube.com/watch?v=LgGxhKnjh9M "Ábreme en otra pestaña!")
+
+> Haz click en la imagen
 
 ### Tareas de los especialistas
 Ventana de información simple sobre el transcurso de las tareas de tus especialistas ocupados.
