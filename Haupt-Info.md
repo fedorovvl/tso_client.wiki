@@ -1,5 +1,3 @@
-Platzhalter für DE Wiki
-
 ## Allgemeine Informationen
 
 ### Allgemeine Einstellungen
