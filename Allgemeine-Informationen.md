@@ -18,6 +18,8 @@
 
 ### Spezialisten verwalten
 
+### Truppen
+
 ### Einfache Kriegsfuehrung
 ##### Vorlagen Erstellung und Nutzung als Video
 https://youtu.be/ANUle09_oOE
