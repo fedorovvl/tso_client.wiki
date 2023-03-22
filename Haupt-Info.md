@@ -2,16 +2,30 @@ Platzhalter für DE Wiki
 
 ## Allgemeine Informationen
 
-### Zwielichtige Geschäfte (F6)
+### Allgemeine Einstellungen
+
+### Tasten Schnellzugriff
+
+### Feedback und Anregungen
+
+### Zwielichtige Geschaefte
 
 ### Werkzeuge
 
 ### Spezialisten
 
-## Gebäude
+### Spezialisten Zeiten
 
-### Förderungen (F5)
+### Spezialisten verwalten
 
-### Produktionen (F7)
+### Einfache Kriegsfuehrung
 
-### Produktionsstätten Übersicht (F8)
+### Verknuepfungen
+
+## Gebaeude
+
+### Foerderungen
+
+### Produktionen
+
+### Produktionsstaetten Uebersicht
