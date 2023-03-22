@@ -19,7 +19,7 @@ Platzhalter für DE Wiki
 ### Spezialisten verwalten
 
 ### Einfache Kriegsfuehrung
-https://www.youtube.com/watch?v=ANUle09_oOE
+https://youtu.be/ANUle09_oOE
 
 ### Verknuepfungen
 
