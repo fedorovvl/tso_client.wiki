@@ -10,7 +10,10 @@ English wiki
 * [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info) 
 * [Troubleshooting](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting)
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
-* [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) 
+* [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF)
+
+Deutsches Wiki
+* [Allgemeine Informationen und Anleitungen](https://github.com/fedorovvl/tso_client/wiki/Allgemeine-Informationen) 
 
 Wiki española
 * [Información y parámetros de arranque](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general)
