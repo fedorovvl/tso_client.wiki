@@ -19,9 +19,9 @@ Platzhalter für DE Wiki
 ### Spezialisten verwalten
 
 ### Einfache Kriegsfuehrung
-# Vorlagen Erstellung und Nutzung als Video
+#### Vorlagen Erstellung und Nutzung als Video
 https://youtu.be/ANUle09_oOE
-# Vorlagen Erstellung und Nutzung als PDF
+#### Vorlagen Erstellung und Nutzung als PDF
 https://a-calc.de/download/Anleitung.pdf
 
 ### Verknuepfungen
