@@ -88,6 +88,8 @@ https://a-calc.de/download/dso/Anleitung_Spezialisten_Zeiten_Einsatzzeit.pdf
 https://a-calc.de/download/dso/Anleitung_spezialisten_verwalten.pdf
 
 ### Truppen
+##### Truppen befüllen und ins AT schicken als PDF von 7thDragon
+https://a-calc.de/download/dso/Beispiel_fur_ein_AT.pdf
 
 ### Einfache Kriegsfuehrung
 ##### Vorlagen Erstellung und Nutzung als Video von PiTi
