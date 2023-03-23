@@ -1,6 +1,8 @@
 ## Allgemeine Informationen
 
 ### Allgemeine Einstellungen
+![grafik](https://user-images.githubusercontent.com/117899493/227232903-74c1a624-5bb6-4d6d-affa-47c774f77f2c.png)
+
 
 ### Tasten Schnellzugriff
 
