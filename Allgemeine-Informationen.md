@@ -17,7 +17,7 @@
 ### Spezialisten
 #### Spezialisten Zeiten
 ##### Anleitung als PDF von Anja2103
-https://a-calc.de/download/dso/zeiten_einsatzzeit.pdf
+https://a-calc.de/download/dso/Anleitung_Spezialisten_Zeiten_Einsatzzeit.pdf
 
 #### Spezialisten verwalten
 ##### Anleitung als PDF von Anja2103
