@@ -68,6 +68,9 @@ Beispiel:
 ### Häufige Fehler
 
 ### Zwielichtige Geschaefte
+Neue Funktion. Zwielichtige Geschäfte (Auktion mit klassischem Bieterverfahren) wird jede Woche von Freitag bis Sonntag durchgeführt. Das Los selbst wird automatisch vom BB-Server bestimmt, ebenso wie die Ressource, für die es verkauft wird. Die Spieler können sich nicht in die Auswahl der Lose einmischen, sie können nur ein Gebot abgeben, um es nach dem klassischen Auktionsverfahren zu kaufen. Die Waren, die zum Verkauf angeboten werden, sind für alle Spielerzonen gleich. Gleichzeitig werden die Waren für jede einzelne Zone separat verkauft. Alle UNGEBRAUCHTEN/ÜBERZOGENEN Gebote werden an ihre Käufer zurückgegeben, aber im Moment gibt es einen Fehler in diesem Spiel, den BB versprochen hat, in naher Zukunft zu beheben. Bis zum Ende der Auktion kann Ihr Gebot von jedem Spieler überboten werden. Der Gewinner ist der Spieler, der zum Zeitpunkt des Auktionsendes das höchste Gebot abgegeben hat. Die Auktion endet um 21:00 GMT für EU-Sandycove-Spieler. Bitte beachten Sie, dass die Zeit für die Auktion nicht zwischen den verschiedenen Spielern und deren Zeitzonen synchronisiert ist, daher wird das Ende der Auktion für einige Spieler später/früher sein als für andere und umgekehrt.
+
+Bevor Sie Gebote abgeben können, müssen Sie eine einmalige Zahlung für die Mitgliedschaft leisten, die derzeit bei 10.000 Goldmünzen liegt.
 
 ### Werkzeuge
 
