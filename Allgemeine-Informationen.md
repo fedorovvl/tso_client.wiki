@@ -17,13 +17,15 @@
 ### Spezialisten Zeiten
 
 ### Spezialisten verwalten
+##### Anleitung als PDF von Anja2103
+https://a-calc.de/download/Anleitung_spezialisten_verwalten.pdf
 
 ### Truppen
 
 ### Einfache Kriegsfuehrung
 ##### Vorlagen Erstellung und Nutzung als Video
 https://youtu.be/ANUle09_oOE
-##### Vorlagen Erstellung und Nutzung als PDF
+##### Vorlagen Erstellung und Nutzung als PDF von Audi
 https://a-calc.de/download/Anleitung.pdf
 
 ### Verknuepfungen
