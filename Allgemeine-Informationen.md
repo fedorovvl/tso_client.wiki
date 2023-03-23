@@ -15,15 +15,15 @@
 ### Werkzeuge
 
 ### Spezialisten
-#### Spezialisten Zeiten
+#### Spezialisten Geos und Entdecker
 ##### Anleitung als PDF von Anja2103
 https://a-calc.de/download/dso/Anleitung_spezialisten.pdf
 
-#### Spezialisten Zeiten
+#### Spezialisten Einsatzzeiten
 ##### Anleitung als PDF von Anja2103
 https://a-calc.de/download/dso/Anleitung_Spezialisten_Zeiten_Einsatzzeit.pdf
 
-#### Spezialisten verwalten
+#### Spezialisten verwalten (z.B. Geos/Entdecker/Genes im Stern ausblenden)
 ##### Anleitung als PDF von Anja2103
 https://a-calc.de/download/dso/Anleitung_spezialisten_verwalten.pdf
 
