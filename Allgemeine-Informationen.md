@@ -23,7 +23,7 @@ https://a-calc.de/download/Anleitung_spezialisten_verwalten.pdf
 ### Truppen
 
 ### Einfache Kriegsfuehrung
-##### Vorlagen Erstellung und Nutzung als Video
+##### Vorlagen Erstellung und Nutzung als Video von PiTi
 https://youtu.be/ANUle09_oOE
 ##### Vorlagen Erstellung und Nutzung als PDF von Audi
 https://a-calc.de/download/Anleitung.pdf
