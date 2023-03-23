@@ -18,7 +18,7 @@
 
 ### Spezialisten verwalten
 ##### Anleitung als PDF von Anja2103
-https://a-calc.de/download/Anleitung_spezialisten_verwalten.pdf
+https://a-calc.de/download/dso/Anleitung_spezialisten_verwalten.pdf
 
 ### Truppen
 
@@ -26,7 +26,7 @@ https://a-calc.de/download/Anleitung_spezialisten_verwalten.pdf
 ##### Vorlagen Erstellung und Nutzung als Video von PiTi
 https://youtu.be/ANUle09_oOE
 ##### Vorlagen Erstellung und Nutzung als PDF von Audi
-https://a-calc.de/download/Anleitung.pdf
+https://a-calc.de/download/dso/Anleitung.pdf
 
 ### Verknuepfungen
 ##### Verknüpfungen Erstellung und Nutzung als Video ca. ab Minute 30
