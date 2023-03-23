@@ -14,6 +14,49 @@
 10. Client beenden
 11. Drücken Sie '?', um alle Startparameter anzuzeigen.
 
+### Startparameter
+
+Sie können einige Parameter für Client-Verknüpfungen verwenden, klicken Sie auf '?', um alle zu sehen 
+
+![image](https://user-images.githubusercontent.com/76757249/200324112-b52ad5f0-3225-4cab-add0-2bee9c2df241.png)
+
+Komplette Liste
+
+![image](https://user-images.githubusercontent.com/12595739/222508111-1eb2ec5a-3cb5-4f59-a728-079ea5a851fa.png)
+
+Sie können einige der unten aufgeführten Parameter für Client-Verknüpfungen verwenden.
+
+`client.exe --debug` - erstellt im Falle eines Fehlers eine Datei debug.txt mit einem Fehlerbericht
+
+`client.exe --lang [de|us|en|fr|ru|pl|es2|es|nl|cz|pt|it|el|ro]` - ändert die Sprache der Spieloberfläche. Zum Beispiel, `client.exe --lang de` erlaubt es, mit Deutsch auf dem EU-Server zu spielen.
+
+`client.exe --login blabla@gmail.com --password password` - set login _blabla@gmail.com _and password _password_ zum starten des Clients
+
+`client.exe --skip` - erlaubt es, die Überprüfung der client.swf auf Aktualität zu überspringen (dieser Parameter wird bei Problemen mit sirris.tsomaps.com nützlich sein). Achtung! Um client.swf zu aktualisieren, müssen Sie es nach der Wartung entfernen.
+
+`client.exe --autologin` - ermöglicht den Start des Clients mit Login/Passwort aus setting.dat
+
+`client.exe --autologin --collect` - wie die vorhergehende, aber mit den Highlights der Sammlerstücke. Achtung! UbiCollect sollte ausgeführt werden!
+
+`client.exe --window [fullscreen|maximized]` - Spiel im Vollbildmodus oder in einem maximierten Fenster starten
+
+`client.exe --config file.dat` - ermöglicht den Start des Clients mit Login/Passwort aus der benutzerdefinierten Datei.dat. Sie können verschiedene Konfigurationsdateien für verschiedene Konten in einem Ordner verwenden. Wenn die Datei settings.dat nicht existiert, wird sie erstellt. Sie sollten sie in file.dat oder einen anderen Namen umbenennen, den Sie bevorzugen.
+
+`client.exe --clientconfig your_nickname.json`. Beim ersten Start erstellt der Client im Ordner tso_portable eine Datei mit Einstellungen mit dem Namen your_nickname.json anstelle von settings.json. Hier speichert der Client Einstellungen wie Vorlagenordner, Benutzerskripte und Standardfilter. Dies könnte für diejenigen nützlich sein, die mehrere Konten auf demselben Computer haben.
+
+`client.exe --fastlogin`. **Nicht empfohlen, wenn Sie mögliche Probleme nicht verstehen. Lesen Sie diesen Abschnitt sorgfältig durch. **.  Der Parameter erlaubt es Ihnen, alle Ubisoft-Autorisierungsschritte zu überspringen und den Client sofort zu starten. Der erste Durchlauf sollte ohne diesen Parameter erfolgen, er schreibt das Autorisierungs-Token in die Datei settings.dat und verwendet es dann für weitere Autorisierungen. **Jede Anmeldung von einem anderen Ort aus (von einem anderen Computer, von einem Browser auf der Siedler-Hauptseite usw.) macht dieses Token ungültig und Sie erhalten beim nächsten Client-Start eine Fehlermeldung (Mann mit einem Hammer).** 
+
+Zusätzlich speichert settings.dat Informationen über Sprache, Fenster, collect, clientconfig und so weiter, wenn diese beim Start angegeben wurden. Das bedeutet, wenn Sie zuerst "client.exe --lang de --window maximized --collect" ausführen, wird der zweite Lauf "client.exe --fastlogin" mit deutscher Sprache, maximiertem Fenster und aktiviertem UbiCollect gestartet.
+
+`client.exe --tsofolder some_folder_name` - ermöglicht es, einen alternativen Ordner für Arbeitsdateien anstelle von tso_portable festzulegen. Nützlich für mehrere Konten auf demselben Computer oder zum Spielen auf einem Testserver.
+
+`client.exe --http_timeout 60000` - setzt den Timeout für die Serververbindung in Millisekunden. Der Standardwert ist 20000 Millisekunden. Dies kann nützlich sein, wenn Ihre Internetverbindung langsam oder instabil ist. Typischer Grund für eine Erhöhung - Autorisierungsfehler durch Timeout. 
+
+Beispiel:
+
+`client.exe --autologin --config julius.dat --clientconfig julius.json --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
+
+
 ### Allgemeine Einstellungen
 ![grafik](https://user-images.githubusercontent.com/117899493/227232903-74c1a624-5bb6-4d6d-affa-47c774f77f2c.png)
 
