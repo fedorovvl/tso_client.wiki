@@ -1,5 +1,19 @@
 ## Allgemeine Informationen
 
+![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
+
+1. Diese Schaltfläche löscht den Inhalt des USERSCRIPTS Ordners im tso_portable Ordner Pfad: %localappdata%\tso_portable\Userscripts
+2. Diese Schaltfläche öffnet den Client Ordner (%localappdata%\tso_portable).
+3. Version Information
+4. Email zum einloggen (Ubisoft Account)
+5. Passwort
+6. Aktuell nur für französische Server von Bedeutung
+7. Auswahlliste - die Liste der verfügbaren Spielwelten. Ab Version 1.5.4.4 können Sie auch den Testserver auswählen. Er befindet sich am Ende der Liste. **Warnung! ** Wenn Sie den Client mit dem Testserver starten, wird die Datei client.cwf im Ordner tso_portable überschrieben. Wenn Sie dies vermeiden möchten, verwenden Sie den Parameter --tsofolder <ordner_name> (siehe detaillierte Beschreibung unten).
+8. Die Schaltfläche zum Starten der Verbindung.
+9. Die Infozeile mit dem aktuellen Status des Clients.
+10. Client beenden
+11. Drücken Sie '?', um alle Startparameter anzuzeigen.
+
 ### Allgemeine Einstellungen
 ![grafik](https://user-images.githubusercontent.com/117899493/227232903-74c1a624-5bb6-4d6d-affa-47c774f77f2c.png)
 
