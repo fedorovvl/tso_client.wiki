@@ -15,14 +15,11 @@
 ### Werkzeuge
 
 ### Spezialisten
-##### Anleitung als PDF von Anja2103
-https://a-calc.de/download/dso/Anleitung_spezialisten_verwalten.pdf
-
-### Spezialisten Zeiten
+#### Spezialisten Zeiten
 ##### Anleitung als PDF von Anja2103
 https://a-calc.de/download/dso/Spezialisten_Zeiten_Einsatzzeit.pdf
 
-### Spezialisten verwalten
+#### Spezialisten verwalten
 ##### Anleitung als PDF von Anja2103
 https://a-calc.de/download/dso/Anleitung_spezialisten_verwalten.pdf
 
