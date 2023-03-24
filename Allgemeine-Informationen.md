@@ -1,6 +1,9 @@
 ## Allgemeine Informationen
+In der Kopfleiste es Client sind verschiedene Fenster zum Aufrufen. Hier werden die verschiedene Punkte kurz erklärt.
+1. Allgemein
+   Optionen:
+[Hilfe_Optionen.pptx](https://github.com/fedorovvl/tso_client/files/11059522/Hilfe_Optionen.pptx)
 
-![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
 
 1. Diese Schaltfläche löscht den Inhalt des USERSCRIPTS Ordners im tso_portable Ordner Pfad: %localappdata%\tso_portable\Userscripts
 2. Diese Schaltfläche öffnet den Client Ordner (%localappdata%\tso_portable).
