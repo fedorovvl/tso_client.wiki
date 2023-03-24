@@ -170,15 +170,31 @@ Una vez presionado el botón "Cargar unidades", los generales comenzarán a carg
 
 ![](https://i.imgur.com/ioGPJQK.png)
 
-Las tropas no son un requerimiento para crear plantillas, ten en cuenta que puedes guardar plantillas sin necesidad de que tus generales tengan tropas asignadas, puedes guardar plantillas en las que simplemente seleccionas los generales a enviar a una aventura o a la estrella.
-
-Este script, y el siguiente que veremos "[Guerra Mundana](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#guerra-mundana-f10)" está muy relacionado con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)".
+> Las tropas no son un requerimiento para crear plantillas, ten en cuenta que puedes guardar plantillas sin necesidad de que tus generales tengan tropas asignadas, puedes guardar plantillas en las que simplemente seleccionas los generales a enviar a una aventura o a la estrella.
 
 ### Guerra Mundana (F10)
 
 Este script permite mover a tus generales y atacar desde la posición asignada a un campamento determinado por el usuario.
 
-> **IMPORTANTE:** Siempre tendrás que crear primero las plantillas para las aventuras a medida que vas haciéndola, y luego tendrás que rehacer la aventura, ahora usando las plantillas antes creadas, para probar si todo funciona correctamente.
+* Si lo que quieres es crear una lista de plantillas bien organizadas para una aventura, lo mejor será que mientras creas las plantillas de Movimiento y Ataque, también crees las plantillas de Ejército, es decir:
+
+**Creación de plantillas para aventuras semiautomáticas**
+1. Posiciona correctamente a tus generales
+1. Carga a tus generales manualmente
+1. Guarda la plantilla de Ejército con las unidades cargadas.
+1. Selecciona los campamentos que quieres atacar en Guerra Mundana
+1. Calcula correctamente el orden y los tiempos de retraso para evitar intercepciones
+1. Guarda la plantilla de Guerra Mundana con los ataques asignados.
+
+Y así sucesivamente para todas los grupos de plantillas que hayas de crear para dicha aventura.
+
+**Luego, a la hora de repetir la aventura**
+1. Abre y ejecuta la plantilla de Guerra Mundana para colocar a tus generales
+1. Abre y ejecuta la plantilla de Ejército para asignar unidades a tus generales.
+1. Abre y ejecuta la plantilla de Guerra Mundana para atacar a los campamentos.
+
+Lo más normal del mundo es que no te salga bien a la primera, así que practica y practica hasta dominar perfectamente los scripts.
+A continuación, explico como funciona todo.
 
 ### * ¿Cómo funciona "Mover"?
 
@@ -190,11 +206,11 @@ Hasta ahí bien, si tú quieres, ya puedes guardar una plantilla para tan solo m
 
 ![Screenshot_240](https://user-images.githubusercontent.com/116684854/227584728-62a5c728-dd05-48c5-a228-9ef91f9fc4f1.png)
 
-Si quieres, también puedes guardar el estado de los generales que se encuentran en tu menú estrella, para que en el próximo uso de la plantilla, además de mover generales, el resto de generales se muevan a la estrella.
+Si quieres, también puedes guardar el estado de los generales que se encuentran en tu menú estrella, para que en el próximo uso de la plantilla, además de mover generales a la posición determinada, el resto de generales se muevan a la estrella.
 
 ![Screenshot_243](https://user-images.githubusercontent.com/116684854/227590914-3a601f00-96c7-4f24-9d52-844e266409d7.png)
 
-Si quieres ahorrarte crear otra plantilla adicional, puedes directamente incluír un ataque por parte de cada general, a un campamento determinado.
+Si quieres ahorrarte crear otra plantilla adicional, puedes incluír un ataque por parte de cada general, a un campamento determinado.
 
 Para incluir un ataque, tus generales tendrán que tener tropas asignadas, para eso, colócale tropas a tus generales ya sea manualmente o mediante el uso de una plantilla de [Ejército](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#ej%C3%A9rcito-f9).
 
@@ -214,7 +230,7 @@ En el momento que lo selecciono, ya tengo el ataque asignado para el general.
 
 ![Screenshot_246](https://user-images.githubusercontent.com/116684854/227598110-c58921a1-6587-4872-8531-10ad74a3a8da.png)
 
-Para verificar la posición del campamento, puedes hacer click en el símbolo de la diana, esto hará que el la interfaz del menú se desvanezca momentáneamente y moverá tu perspectiva a la localización exacta del campamento. Si ha habido equivocacion a la hora de seleccionar el campameto, lo puedes reemplazar haciendo click de nuevo sobre el nombre del campamento.
+Para verificar la posición del campamento, puedes hacer click en el símbolo de la diana, esto hará que la interfaz del menú se desvanezca momentáneamente y moverá tu perspectiva a la localización exacta del campamento. Si ha habido equivocacion a la hora de seleccionar el campameto, lo puedes reemplazar haciendo click de nuevo sobre el nombre del campamento.
 
 ![Screenshot_247](https://user-images.githubusercontent.com/116684854/227598420-5a4f7919-5b55-42d1-9c1f-60ee19db74c9.png)
 
@@ -232,7 +248,7 @@ Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimi
 
 ### Recomendaciones, sugerencias y detalles
 
-* Estos scripts están muy relacionados con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)". Desde la interfaz de este script, puedes ordenar todas tus plantillas de Ejército y Guerra Mundana.
+* **EXTREMADAMENTE IMPORTANTE** Estos scripts están muy relacionados con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)". Desde la interfaz de este script, puedes ordenar todas tus plantillas de Ejército y Guerra Mundana.
 
 ![Screenshot_252](https://user-images.githubusercontent.com/116684854/227606589-e1e8fa3a-28eb-4889-8d02-41a54652bad3.png)
 
@@ -240,32 +256,15 @@ Si te fijas bien, en la parte inferior, tenemos la posibilidad de Exportar e Imp
 
 ![Screenshot_251](https://user-images.githubusercontent.com/116684854/227606185-a833896a-46b6-41c9-b0fd-d0ed0624963f.png)
 
-* Tanto en la interfaz para seleccionar ataques como en la interfaz paar reordenar los ataques, podemos hacer click sobre el icono del general para revelar su posición en el mapa, nos desvanecerá la interfaz del menú y nos trasladará a la posición exacta en el mapa del general. Esto nos puede ayudar en casos ambiguos en los que tenemos más de un general con el mismo nombre y que es del mismo tipo, por ejemplo, generales de taverna para hacer bloqueos.
+* Tanto en la interfaz para seleccionar ataques como en la interfaz para reordenar los ataques, podemos hacer click sobre el icono del general para revelar su posición en el mapa, nos desvanecerá la interfaz del menú y nos trasladará a la posición exacta en el mapa del general. Esto nos puede ayudar en casos ambiguos en los que tenemos más de un general con el mismo nombre y que es del mismo tipo, por ejemplo, generales de taverna para hacer bloqueos.
 
-* Crea una carpeta individual para cada aventura, en la que guardar las plantillas de Ejército y de Guerra Mundana.
+* Crea una carpeta individual para cada aventura, en la que guardas las plantillas de Ejército y de Guerra Mundana.
 
 ![Screenshot_235](https://user-images.githubusercontent.com/116684854/227566782-d02e040f-5796-4a89-ba1a-46d17164cb90.png)
 
-* Si lo que quieres es crear una lista de plantillas bien organizadas para una aventura, lo mejor será que mientras creas las plantillas de Movimiento y Ataque, también crees las plantillas de Ejército, es decir:
-
-**Creación de plantillas para aventuras semiautomáticas**
-1. Posiciona correctamente a tus generales
-1. Carga a tus generales manualmente
-1. Guarda la plantilla de Ejército con las unidades cargadas.
-1. Selecciona los campamentos que quieres atacar en Guerra Mundana
-1. Calcula correctamente el orden y los tiempos de retraso para evitar intercepciones
-1. Guarda la plantilla de Guerra Mundana con los ataques asignados.
-
-Y así sucesivamente para todas los grupos de plantillas que hayas de crear para dicha aventura.
-
-**Luego, a la hora de repetir la aventura**
-1. Abre y ejecuta la plantilla de Guerra Mundana para colocar a tus generales
-1. Abre y ejecuta la plantilla de Ejército para asignar unidades a tus generales.
-1. Abre y ejecuta la plantilla de Guerra Mundana para atacar a los campamentos.
-
-Lo más normal del mundo es que no te salga bien a la primera, así que practica y practica hasta dominar perfectamente los scripts, y veras que gustazo.
-
 * No es completamente necesario crear plantillas exclusivas de "Movimiento" para cada movimiento, ya que las plantillas para atacar ya lo hacen todo (mueven y atacan), pero si queremos mantener un orden más correcto y didáctco en la plantilla creada, por supuesto es una buena opción.
+
+![Screenshot_253](https://user-images.githubusercontent.com/116684854/227613941-9e76eae5-d463-4ad0-b920-fca4d1b8cb0e.png)
 
 * Puedes ver un vídeo de una versión antigua de prueba, para que veas cómo funciona todo :) 
 
