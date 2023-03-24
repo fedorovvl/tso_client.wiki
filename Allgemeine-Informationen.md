@@ -15,10 +15,6 @@
 
 #### Startparameter
 
-Sie können einige Parameter für Client-Verknüpfungen verwenden, klicken Sie auf '?', um alle zu sehen 
-
-Komplette Liste
-
 <img width="306" alt="parameter" src="https://user-images.githubusercontent.com/15856741/227494064-654a7a2b-e36a-499c-a522-91d7d97897e9.png">
 
 Sie können einige der unten aufgeführten Parameter für Client-Verknüpfungen verwenden.
