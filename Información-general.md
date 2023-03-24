@@ -196,7 +196,7 @@ Y así sucesivamente para todas los grupos de plantillas que hayas de crear para
 Lo más normal del mundo es que no te salga bien a la primera, así que practica y practica hasta dominar perfectamente los scripts.
 A continuación, explico como funciona todo.
 
-### * ¿Cómo funciona "Mover"?
+* **¿Cómo funciona "Mover"?**
 
 Para crear plantillas para mover a tus generales automáticamente, primero debes colocar manualmente tus generales en las posiciones deseadas para realizar el ataque o combinación de ataques (puedes incluir bloqueos, si quieres).
 
@@ -216,7 +216,7 @@ Para incluir un ataque, tus generales tendrán que tener tropas asignadas, para 
 
 Bien, una vez tengamos las tropas cargadas, podemos pasar a la siguiente parte
 
-### * ¿Cómo funciona "Ataque"?
+* **¿Cómo funciona "Ataque"?**
 
 Cuando abras la interfaz de Guerra Mundana con generales cargados de unidades, verás algo así. Como podemos observar, a cada general con tropas se le puede asignar un campamento al que atacar. Lo que debemos hacer es hacer click en "Seleccionar" y escoger un campamento al que atacar con cada general.
 
@@ -246,15 +246,15 @@ Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimi
 
 > El tiempo de retraso hace que el mismo general que lo tiene asigando tarde ese tiempo en ejecutar el ataque, en este ejemplo, hasta que el segundo Fantasma no haga su ataque, el general Encapuchado no comenzará su cuenta atrás. Cuando ya hayan pasado los 30s, el general Encapuchado tendrá que esperar 20s adicionales.
 
-### Recomendaciones, sugerencias y detalles
+* **Recomendaciones, sugerencias y detalles**
 
 * **EXTREMADAMENTE IMPORTANTE** Estos scripts están muy relacionados con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)". Desde la interfaz de este script, puedes ordenar todas tus plantillas de Ejército y Guerra Mundana.
 
+![Screenshot_251](https://user-images.githubusercontent.com/116684854/227614947-ebd3a73c-4216-46c8-acb3-413668952760.png)
+
+En la parte inferior, tenemos la posibilidad de Exportar e Importar nuestras plantillas, esto nos permite usar plantillas de otros jugadores así como compartir nuestras plantillas con ellos. Te explico más sobre su funcionamiento, aquí -> Importar/Exportar
+
 ![Screenshot_252](https://user-images.githubusercontent.com/116684854/227606589-e1e8fa3a-28eb-4889-8d02-41a54652bad3.png)
-
-Si te fijas bien, en la parte inferior, tenemos la posibilidad de Exportar e Importar nuestras plantillas, esto nos permite usar plantillas de otros jugadores así como compartir nuestras plantillas con ellos. Te explico más sobre su funcionamiento, aquí -> Importar/Exportar
-
-![Screenshot_251](https://user-images.githubusercontent.com/116684854/227606185-a833896a-46b6-41c9-b0fd-d0ed0624963f.png)
 
 * Tanto en la interfaz para seleccionar ataques como en la interfaz para reordenar los ataques, podemos hacer click sobre el icono del general para revelar su posición en el mapa, nos desvanecerá la interfaz del menú y nos trasladará a la posición exacta en el mapa del general. Esto nos puede ayudar en casos ambiguos en los que tenemos más de un general con el mismo nombre y que es del mismo tipo, por ejemplo, generales de taverna para hacer bloqueos.
 
