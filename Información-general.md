@@ -132,21 +132,49 @@ Puedes guardar tu lista de búsquedas en una plantilla, que podrás reusar la pr
 
 ### Ejército (F9)
 
-Este script permite crear plantillas con generales cargados de unidades, al usar estas plantillas, los generales se cargaran de la cantidad y tipo de unidades que indique la plantilla. También permite descargar todas las unidades de los generales con el botón "Descargar unidades" y enviar los generales a la estrella o a la aventura con el botón "Enviar".
+Este script permite crear plantillas con generales cargados de unidades, al usar estas plantillas, los generales se cargaran de la cantidad y tipo de unidades que indique la plantilla. 
 
 ![](https://i.imgur.com/mvhl7wI.png)
 
-Para que tus generales puedan ser cargados deben cumplir un par de condiciones, tus generales deben estar en tierra sin hacer nada (no pueden estar trasladandose, atacando, ni en el menú estrella), y tendrás que tener suficientes tropas para cargarlas.
-También puedes eliminar cargas de generales y guardar una nueva plantilla sin esas cargas que ya no deseas.
-Para cargar los generales has de apretar el botón "Cargar unidades" (Load army)
+También permite descargar todas las unidades de los generales con el botón "Descargar unidades" y enviar los generales a la estrella o a la aventura con el botón "Enviar", para este tipo de acciones, también tenemos varias opciones automáticas en "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)"
+
+![Screenshot_236](https://user-images.githubusercontent.com/116684854/227569152-84b64356-2c47-4dcf-a21b-97b5b2b2fcd5.png)
+
+Para crear una plantilla con unidades primero debes colocar manualmente las tropas en tus generales, 
+
+![Screenshot_233](https://user-images.githubusercontent.com/116684854/227566352-83cd8b0f-0608-44bf-a70a-5ab21f6c28d5.png)
+
+Luego debes abrir el script, seleccionar el/los general/es y darle a "Guardar plantilla"
+
+![Screenshot_234](https://user-images.githubusercontent.com/116684854/227566273-004e1613-e1f1-4e3a-9acc-c3c724a90914.png)
+
+Recomiendo crear una carpeta individual para cada aventura, en la que guardar las plantillas de Ejército y de [Guerra Mundana](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#guerra-mundana-f10), con estas últimas podrás hacer ataques a campamentos en las que también se incluye y requiere el posicionamiento correcto del general, para eso también tendrán un botón "Mover" para desplazar a sus generales automáticamente.
+
+![Screenshot_235](https://user-images.githubusercontent.com/116684854/227566782-d02e040f-5796-4a89-ba1a-46d17164cb90.png)
+
+Para que tus generales puedan ser cargados deben cumplir un par de condiciones:
+
+* Tus generales deben estar en tierra sin hacer nada (no pueden estar trasladándose, atacando, ni en el menú estrella) 
+* Tendrás que tener suficientes tropas para cargarlas.
+
+Para cargar los generales has de apretar el botón "Cargar unidades"
+
+![Screenshot_237](https://user-images.githubusercontent.com/116684854/227572899-a7870820-fa89-49c9-9e16-4833390112bc.png)
+
+También puedes eliminar cargas de generales y guardar una nueva plantilla sin esas cargas que ya no deseas. Para eso tendrás que:
+
+* Abrir la plantilla
+* Eliminar las cargas que no deseas
+* Darle al botón "Reiniciar"
+* Y darle de nuevo a "Guardar plantilla"
 
 ![](https://i.imgur.com/zhX42mZ.png)
 
-Una vez presionado el botón, los generales comenzarán a cargarse poco a poco, podemos ver una barra de progreso abajo y en la misma lista de los generales.
+Una vez presionado el botón "Cargar unidades", los generales comenzarán a cargarse poco a poco, podemos ver una barra de progreso abajo y en la misma lista de los generales. Algo similar sucederá cuando descargamos unidades.
 
 ![](https://i.imgur.com/ioGPJQK.png)
 
-Este script está muy relacionado con otro userscript que se llama "[Aventuras](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts#aventuras)" creado por Mk_Fera y SirriS.
+Este script está muy relacionado con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)".
 
 ### Guerra Mundana (F10)
 
