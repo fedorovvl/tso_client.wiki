@@ -430,6 +430,8 @@ Para unirte al discord, [haz click aquí](discord.gg/8eACepf4Mt).
 
 **¿Cómo funciona?**
 
+_-EXPORTACIÓN_
+
 Un jugador debe crear sus plantillas de Ejército y Guerra Mundana, colocarlas bien ordenadas en la pestaña de Atajos y darle click a "Exportar"
 
 ![Screenshot_260](https://user-images.githubusercontent.com/116684854/227621352-6b9e0651-a8ad-4159-b81d-7d47982feefc.png)
@@ -447,6 +449,8 @@ Al darle click a Exportar, se le abrirá esta pestaña en la que deberá:
 Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .dat que podrá compartirlo en el canal de discord antes señalado.
 
 Cuando un jugador vea su plantilla y decida importarla al juego hará lo siguiente:
+
+_-IMPORTACIÓN_
 
 Click en importar
 ![Screenshot_262](https://user-images.githubusercontent.com/116684854/227623385-c7959543-cba4-4ac3-a46b-c6abde80d400.png)
