@@ -252,7 +252,7 @@ Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimi
 
 ![Screenshot_251](https://user-images.githubusercontent.com/116684854/227614947-ebd3a73c-4216-46c8-acb3-413668952760.png)
 
-En la parte inferior, tenemos la posibilidad de Exportar e Importar nuestras plantillas, esto nos permite usar plantillas de otros jugadores así como compartir nuestras plantillas con ellos. Te explico más sobre su funcionamiento, aquí -> Importar/Exportar
+En la parte inferior, tenemos la posibilidad de [Exportar e Importar](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#importar-y-exportar-plantillas-de-aventuras-semi-autom%C3%A1ticas) nuestras plantillas, esto nos permite usar plantillas de otros jugadores así como compartir nuestras plantillas con ellos. Te explico más sobre su funcionamiento, aquí -> [Importar/Exportar](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#importar-y-exportar-plantillas-de-aventuras-semi-autom%C3%A1ticas)
 
 ![Screenshot_252](https://user-images.githubusercontent.com/116684854/227606589-e1e8fa3a-28eb-4889-8d02-41a54652bad3.png)
 
@@ -369,7 +369,7 @@ Este script permite ordenar de manera más eficiente nuestras plantillas sin nec
 
 ![Screenshot_255](https://user-images.githubusercontent.com/116684854/227618279-b47d0d86-6abf-4206-9ed7-5e8797492ecd.png)
 
-Y también permite Importar y Exportar particiones de plantillas de Ejército y Guerra Mundana, esto nos permite compartir entre distintos jugadores nuestras plantillas para hacer aventuras de manera semiautomática de manera sencilla y rápida. Para más información sobre esto, que es una de las funciones más importantes del cliente, haz click aquí Importar/Exportar.
+Y también permite [Importar y Exportar](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#importar-y-exportar-plantillas-de-aventuras-semi-autom%C3%A1ticas) particiones de plantillas de Ejército y Guerra Mundana, esto nos permite compartir entre distintos jugadores nuestras plantillas para hacer aventuras de manera semiautomática de manera sencilla y rápida. Para más información sobre esto, que es una de las funciones más importantes del cliente, haz click aquí -> [Importar/Exportar](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#importar-y-exportar-plantillas-de-aventuras-semi-autom%C3%A1ticas).
 
 ![Screenshot_252](https://user-images.githubusercontent.com/116684854/227618651-25fb9890-62cc-4d60-a355-97aebbaa7f18.png)
 
@@ -442,9 +442,12 @@ Al darle click a Exportar, se le abrirá esta pestaña en la que deberá:
 
 ![Screenshot_261](https://user-images.githubusercontent.com/116684854/227621438-204be2f5-c8fa-483f-8928-028077cf6d99.png)
 > Las habilidades de los generales se dividen en tres sectores.
--Normativas: Habilidades que afectan al combate y por lo tanto se recomienda que se sigan al pie de la letra, el autor de la guía no puede elegir si son necesarias o no, directamente se asume que son necesarias.
--Blandas: Habilidades que pueden llegar a afectar al combate de manera indirecta, las cuales el creador de la exportación debe elegir si se deben seguir al pie de la letra o no para seguir la guía correctamente.
--Irrelevantes: Habilidades que bajo ninguna circunstancia pueden afectar al combate, por lo tanto es irrelevante si el general las posee o no, por lo que no son tomadas en consideracion en ningúnn caso.
+
+> -Normativas: Habilidades que afectan al combate y por lo tanto se recomienda que se sigan al pie de la letra, el autor de la guía no puede elegir si son necesarias o no, directamente se asume que son necesarias.
+
+> -Blandas: Habilidades que pueden llegar a afectar al combate de manera indirecta, las cuales el creador de la exportación debe elegir si se deben seguir al pie de la letra o no para seguir la guía correctamente.
+
+> -Irrelevantes: Habilidades que bajo ninguna circunstancia pueden afectar al combate, por lo tanto es irrelevante si el general las posee o no, por lo que no son tomadas en consideracion en ningúnn caso.
 
 Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .dat que podrá compartirlo en el canal de discord antes señalado.
 
@@ -453,6 +456,7 @@ Cuando un jugador vea su plantilla y decida importarla al juego hará lo siguien
 _-IMPORTACIÓN_
 
 Click en importar
+
 ![Screenshot_262](https://user-images.githubusercontent.com/116684854/227623385-c7959543-cba4-4ac3-a46b-c6abde80d400.png)
 
 Seleccionar el archivo .data que acaba de descargar.
@@ -471,7 +475,7 @@ El jugador tiene la posibilidad de ignorar o considerar las habilidades y los ge
 ![Screenshot_266](https://user-images.githubusercontent.com/116684854/227624503-1146d060-1ae4-4358-9ddc-cd85b8e21a9c.png)
 > Si el jugador no ignora las habilidades puede dar por sentado que, si la lista de plantillas está correctamente creada por el autor y le deja importar la plantilla, ya puede hacer una aventura tan solo siguiendo las plantillas desde la pestaña de atajos.
 
-Cuando el jugador haya asignado cada uno de los generales de la plantilla a uno de su cuenta, el importe surtirá efecto y la plantilla será visible desde 
+Cuando el jugador haya asignado cada uno de los generales de la plantilla a uno de su cuenta, el importe surtirá efecto y la plantilla será visible desde la pestaña de Atajos.
 
 ## Herramientas
 
