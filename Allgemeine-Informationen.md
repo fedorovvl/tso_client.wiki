@@ -1,4 +1,6 @@
 ## Allgemeine Informationen
+![start](https://user-images.githubusercontent.com/15856741/227493842-50ccaddc-2e27-42e5-9a41-730dd854d62e.png)
+
 1. Diese Schaltfläche löscht den Inhalt des USERSCRIPTS Ordners im tso_portable Ordner Pfad: %localappdata%\tso_portable\Userscripts
 2. Diese Schaltfläche öffnet den Client Ordner (%localappdata%\tso_portable).
 3. Version Information
@@ -15,13 +17,9 @@
 
 Sie können einige Parameter für Client-Verknüpfungen verwenden, klicken Sie auf '?', um alle zu sehen 
 
-![start](https://user-images.githubusercontent.com/15856741/227493842-50ccaddc-2e27-42e5-9a41-730dd854d62e.png)
-
-
 Komplette Liste
 
 <img width="306" alt="parameter" src="https://user-images.githubusercontent.com/15856741/227494064-654a7a2b-e36a-499c-a522-91d7d97897e9.png">
-
 
 Sie können einige der unten aufgeführten Parameter für Client-Verknüpfungen verwenden.
 
