@@ -451,9 +451,9 @@ Al darle click a Exportar, se le abrirá esta pestaña en la que deberá:
 
 Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .dat que podrá compartirlo en el canal de discord antes señalado.
 
-Cuando un jugador vea su plantilla y decida importarla al juego hará lo siguiente:
-
 _-IMPORTACIÓN_
+
+Cuando un jugador vea su plantilla y decida importarla al juego hará lo siguiente:
 
 Click en importar
 
