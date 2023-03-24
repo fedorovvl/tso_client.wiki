@@ -248,7 +248,7 @@ Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimi
 
 * **Recomendaciones, sugerencias y detalles**
 
-* **EXTREMADAMENTE IMPORTANTE** Estos scripts están muy relacionados con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)". Desde la interfaz de este script, puedes ordenar todas tus plantillas de Ejército y Guerra Mundana.
+**¡¡¡EXTREMADAMENTE IMPORTANTE!!!** Estos scripts están muy relacionados con otro script que se llama "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)". Desde la interfaz de este script, puedes ordenar todas tus plantillas de Ejército y Guerra Mundana.
 
 ![Screenshot_251](https://user-images.githubusercontent.com/116684854/227614947-ebd3a73c-4216-46c8-acb3-413668952760.png)
 
@@ -256,17 +256,17 @@ En la parte inferior, tenemos la posibilidad de Exportar e Importar nuestras pla
 
 ![Screenshot_252](https://user-images.githubusercontent.com/116684854/227606589-e1e8fa3a-28eb-4889-8d02-41a54652bad3.png)
 
-* Tanto en la interfaz para seleccionar ataques como en la interfaz para reordenar los ataques, podemos hacer click sobre el icono del general para revelar su posición en el mapa, nos desvanecerá la interfaz del menú y nos trasladará a la posición exacta en el mapa del general. Esto nos puede ayudar en casos ambiguos en los que tenemos más de un general con el mismo nombre y que es del mismo tipo, por ejemplo, generales de taverna para hacer bloqueos.
+**REVELAR POSICIONES DE GENERALES.** Tanto en la interfaz para seleccionar ataques como en la interfaz para reordenar los ataques, podemos hacer click sobre el icono del general para revelar su posición en el mapa, nos desvanecerá la interfaz del menú y nos trasladará a la posición exacta en el mapa del general. Esto nos puede ayudar en casos ambiguos en los que tenemos más de un general con el mismo nombre y que es del mismo tipo, por ejemplo, generales de taverna para hacer bloqueos.
 
-* Crea una carpeta individual para cada aventura, en la que guardas las plantillas de Ejército y de Guerra Mundana.
+**ORDEN** Crea una carpeta individual para cada aventura, en la que guardas las plantillas de Ejército y de Guerra Mundana.
 
 ![Screenshot_235](https://user-images.githubusercontent.com/116684854/227566782-d02e040f-5796-4a89-ba1a-46d17164cb90.png)
 
-* No es completamente necesario crear plantillas exclusivas de "Movimiento" para cada movimiento, ya que las plantillas para atacar ya lo hacen todo (mueven y atacan), pero si queremos mantener un orden más correcto y didáctco en la plantilla creada, por supuesto es una buena opción.
+**AHORRAR PLANTILLAS** No es completamente necesario crear plantillas exclusivas de "Movimiento" para cada movimiento, ya que las plantillas para atacar ya lo hacen todo (mueven y atacan), pero si queremos mantener un orden más correcto y didáctco en la plantilla creada, por supuesto es una buena opción. En la imagen se pueden comparar 2 tipos de exportación de plantillas.
 
 ![Screenshot_253](https://user-images.githubusercontent.com/116684854/227613941-9e76eae5-d463-4ad0-b920-fca4d1b8cb0e.png)
 
-* Puedes ver un vídeo de una versión antigua de prueba, para que veas cómo funciona todo :) 
+**APRENDIZAJE VISUAL** Puedes ver un vídeo de una versión antigua de prueba, para que veas cómo funciona todo :) 
 
 [![Ábreme en otra pestaña!](https://i.imgur.com/npMszdr.png)](https://www.youtube.com/watch?v=LgGxhKnjh9M "Ábreme en otra pestaña!")
 
@@ -365,12 +365,21 @@ Si tienes suficientes recursos y estás listo para participar en la subasta, pre
 
 ## Atajos
 
+Este script permite ordenar de manera más eficiente nuestras plantillas sin necesidad de tener que acceder a los archivos desde el explorador de archivos.
+
+![Screenshot_255](https://user-images.githubusercontent.com/116684854/227618279-b47d0d86-6abf-4206-9ed7-5e8797492ecd.png)
+
+Y también permite Importar y Exportar particiones de plantillas de Ejército y Guerra Mundana, esto nos permite compartir entre distintos jugadores nuestras plantillas para hacer aventuras de manera semiautomática de manera sencilla y rápida. Para más información sobre esto, que es una de las funciones más importantes del cliente, haz click aquí Importar/Exportar.
+
+![Screenshot_252](https://user-images.githubusercontent.com/116684854/227618651-25fb9890-62cc-4d60-a355-97aebbaa7f18.png)
+
 ### Opciones
-En la ventana de Opciones podremos crear nuestras propias pestañas para la barra de navegación del cliente con el botón "Agregar Partición", esto con el fin de organizar de manera cómoda todas nuestras plantillas. Podemos agregar accesos directos a todas las plantillas que usamos con más frecuencia dando click en "Añadir elemento" y seleccionando el tipo de plantlla que utilizaremos. 
+En la ventana de Opciones podremos crear nuestras propias pestañas para la barra de navegación del cliente con el botón "Agregar Partición", esto con el fin de organizar de manera cómoda todas nuestras plantillas. 
 
-![Screenshot_132](https://user-images.githubusercontent.com/116684854/224507269-1d226ea7-6f3b-4655-8eda-2dd4df96a224.png)
+![Screenshot_256](https://user-images.githubusercontent.com/116684854/227617628-bd2e38b5-462c-45a6-93d2-fe6bb4a70403.png)
 
-Cada elemento que añadamos tendrá su propio prefijo en función del script que sabe leer.
+Podemos agregar accesos directos a todas las plantillas que usamos con más frecuencia dando click en "Añadir elemento" y seleccionando el tipo de plantlla que utilizaremos. 
+Cada elemento que añadamos tendrá su propio prefijo en función de la plantilla del script que sabe leer.
 
 * [Ataque] - (Guerra Mundana)`
 * [Ejército] - (Ejército)`
@@ -380,27 +389,85 @@ Cada elemento que añadamos tendrá su propio prefijo en función del script que
 * [Potenciadores] - (Potenciadores)`
 * [Producción] - (Producción)`
 
-Es importante que escojamos bien el tipo de cada elemento, pues esto hará que al hacer click sobre estos funcionen o no. Si escogemos un tipo de elemento incorrecto, no leerá correctamente el script y no podremos hacer nada.
+Es importante que escojamos bien el tipo de cada elemento, pues esto hará que al hacer click sobre estos funcionen o no. Si escogemos un tipo de elemento erróneo, no leerá correctamente el script y no podremos hacer nada.
 
-![Screenshot_133](https://user-images.githubusercontent.com/116684854/224507592-e75a5d00-28a0-49dd-bd4d-6b14da3e8803.png)
+![Screenshot_257](https://user-images.githubusercontent.com/116684854/227618763-41dfa17f-5df5-47c2-ae2e-d85a2013665b.png)
 
 A medida que vayamos agregando particiones, se verán reflejadas debajo de la misma pestaña de Atajos.
 
-![Screenshot_134](https://user-images.githubusercontent.com/116684854/224507760-d8502295-ff20-4535-9fde-3d8280c3165a.png)
+![Screenshot_258](https://user-images.githubusercontent.com/116684854/227618940-e82a4144-019f-4dfe-93cc-312a2818e4ac.png)
 
 ### Atajo: Descargar todas las unidades
 
-Simple, descarga todas las unidades de todos tus generales ya sea en tu isla o en una aventura/expedición.
+Descarga todas las unidades de todos tus generales ya sea en tu isla o en una aventura/expedición.
 
 ### Atajo: Devolver generales a la estrella
 
-¡Igual de simple! Devuelve a todos tus generales a la estrella, ya sea en tu isla o en una aventura/expedición.
+Devuelve a todos tus generales a la estrella, ya sea en tu isla o en una aventura/expedición.
+
+### Atajo: Retirarse
+
+Retira los ataques de todos tus generales y cancela la programación de ataques determinada del script Guerra Mundana.
 
 ### Coleccionables (Ctrl + F4)
 Script que te permite recoger todos los coleccionables, puedes hacer uso del mismo:
 * En tu isla.
 * En las islas de amigos. 
 * En todo tipo de mapas (aventuras, escenarios, mini-aventuras, lances) p. ej: Los gemelos (recoge material base del puente y herramientas) y Explosión Ártica (recoge cajas y carros).
+
+![Screenshot_259](https://user-images.githubusercontent.com/116684854/227619336-6a7411e9-9e18-4319-a7ce-867f0ea810e6.png)
+
+### Importar y Exportar plantillas de aventuras semi-automáticas
+
+La función de importar y exportar plantillas de aventuras semi-automáticas nos permitirá usar plantillas creadas por otros jugadores de todas las aventuras del juego.
+
+Si quieres compartir tus plantillas o quieres descargar plantillas de otros jugadores, te invito a que te unas al discord oficial del cliente en el que se comparten todas las plantillas.
+
+![Screenshot_250](https://user-images.githubusercontent.com/116684854/227620190-f12e4c75-b7ca-4d73-bf70-f4f65a8636f1.png)
+> Para acceder a las plantillas, ve al canal que dice "templates" y busca por ahí. El discord está en ruso, pero puedes unirte al chat "for-non-russian-speaking-players" para hablar con gente en Inglés. La mayoría de plantillas están escritas en ruso, haz un pequeño esfuerzo y traduce con google lo que necesites, valdrá la pena ;)
+
+Para unirte al discord, [haz click aquí](discord.gg/8eACepf4Mt). 
+
+**¿Cómo funciona?**
+
+Un jugador debe crear sus plantillas de Ejército y Guerra Mundana, colocarlas bien ordenadas en la pestaña de Atajos y darle click a "Exportar"
+
+![Screenshot_260](https://user-images.githubusercontent.com/116684854/227621352-6b9e0651-a8ad-4159-b81d-7d47982feefc.png)
+
+Al darle click a Exportar, se le abrirá esta pestaña en la que deberá: 
+* Añadir una descripción de su exportación de plantillas, puede insertar links a guías gráficas de referencia y añadir información relevante sobre cómo se deben seguir las plantillas.
+* Escoger qué habilidades "blandas" son necesarias para seguir la guía.
+
+![Screenshot_261](https://user-images.githubusercontent.com/116684854/227621438-204be2f5-c8fa-483f-8928-028077cf6d99.png)
+> Las habilidades de los generales se dividen en tres sectores.
+-Normativas: Habilidades que afectan al combate y por lo tanto se recomienda que se sigan al pie de la letra, el autor de la guía no puede elegir si son necesarias o no, directamente se asume que son necesarias.
+-Blandas: Habilidades que pueden llegar a afectar al combate de manera indirecta, las cuales el creador de la exportación debe elegir si se deben seguir al pie de la letra o no para seguir la guía correctamente.
+-Irrelevantes: Habilidades que bajo ninguna circunstancia pueden afectar al combate, por lo tanto es irrelevante si el general las posee o no, por lo que no son tomadas en consideracion en ningúnn caso.
+
+Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .dat que podrá compartirlo en el canal de discord antes señalado.
+
+Cuando un jugador vea su plantilla y decida importarla al juego hará lo siguiente:
+
+Click en importar
+![Screenshot_262](https://user-images.githubusercontent.com/116684854/227623385-c7959543-cba4-4ac3-a46b-c6abde80d400.png)
+
+Seleccionar el archivo .data que acaba de descargar.
+![Screenshot_263](https://user-images.githubusercontent.com/116684854/227623529-7d9ccec2-a7d0-4402-a937-de4d78bf7975.png)
+
+Se le abrirá esta interfaz, que contendrá la descripción provista por el creador y varios elementos graficos para seleccionar los generales. El jugador tendrá que escoger los generales más adecuados para seguir la guía (si los tiene), en caso de no tener un general, no podrá importar la plantilla.
+
+![Screenshot_264](https://user-images.githubusercontent.com/116684854/227624042-9cdf5ebb-b0c6-4b3e-ae57-f87db50f09bb.png)
+> Los generales no se pueden repetir, si tienes que asignar 2 Sylvanas y solo tienes 1, no puedes asignar una Sylavana a hacer la tarea de las 2 juntas.
+
+El jugador tiene la posibilidad de ignorar o considerar las habilidades y los generales de intendencia (generales utilizados para transportar unidades, que no pueden atacar, como el General de Intendencia, Intendente Grán Corazon o Intendente Claus)
+
+![Screenshot_265](https://user-images.githubusercontent.com/116684854/227624494-440a40fd-ae21-484c-8439-00704cf1a41c.png)
+> Si el jugador ignora las habilidades, tiene que tener en cuenta que varios de sus ataques podrían salir mal, y en consecuencia, perderá tropas (muchas o pocas, dependiendo de posibles intercepciones), por lo que deberá realizar los cambios convenientes para evitar cualquier tipo de catástrofe.
+
+![Screenshot_266](https://user-images.githubusercontent.com/116684854/227624503-1146d060-1ae4-4358-9ddc-cd85b8e21a9c.png)
+> Si el jugador no ignora las habilidades puede dar por sentado que, si la lista de plantillas está correctamente creada por el autor y le deja importar la plantilla, ya puede hacer una aventura tan solo siguiendo las plantillas desde la pestaña de atajos.
+
+Cuando el jugador haya asignado cada uno de los generales de la plantilla a uno de su cuenta, el importe surtirá efecto y la plantilla será visible desde 
 
 ## Herramientas
 
