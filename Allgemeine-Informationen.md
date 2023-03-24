@@ -53,8 +53,7 @@ Beispiel:
 ### Allgemeine Einstellungen
 
 In der Kopfleiste des Client sind verschiedene Fenster zum Aufrufen. Hier werden die verschiedene Punkte kurz erklärt.
-1. Allgemein
-   Optionen:
+1. Allgemeine Optionen von Audi:
 [Hilfe Optionen](https://github.com/fedorovvl/tso_client/files/11059558/Hilfe_Optionen.pdf)
 
 
