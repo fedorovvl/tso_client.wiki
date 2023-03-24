@@ -59,7 +59,8 @@ Beispiel:
 In der Kopfleiste es Client sind verschiedene Fenster zum Aufrufen. Hier werden die verschiedene Punkte kurz erklärt.
 1. Allgemein
    Optionen:
-[Hilfe_Optionen.pptx](https://github.com/fedorovvl/tso_client/files/11059522/Hilfe_Optionen.pptx)
+[Hilfe_Optionen.pdf](https://github.com/fedorovvl/tso_client/files/11059558/Hilfe_Optionen.pdf)
+
 
 
 ### Tasten Schnellzugriff
