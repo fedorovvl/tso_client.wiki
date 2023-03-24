@@ -59,7 +59,7 @@ Beispiel:
 In der Kopfleiste des Client sind verschiedene Fenster zum Aufrufen. Hier werden die verschiedene Punkte kurz erklärt.
 1. Allgemein
    Optionen:
-[Hilfe_Optionen.pdf](https://github.com/fedorovvl/tso_client/files/11059558/Hilfe_Optionen.pdf)
+[Hilfe Optionen](https://github.com/fedorovvl/tso_client/files/11059558/Hilfe_Optionen.pdf)
 
 
 
@@ -79,26 +79,26 @@ Bevor Sie Gebote abgeben können, müssen Sie eine einmalige Zahlung für die Mi
 ### Spezialisten
 #### Spezialisten Geos und Entdecker
 ##### Anleitung als PDF von Anja2103
-https://a-calc.de/download/dso/Anleitung_spezialisten.pdf
+[Anleitung Spezialisten](https://github.com/fedorovvl/tso_client/files/11060548/Anleitung_spezialisten.pdf)
 
 #### Spezialisten Einsatzzeiten
 ##### Anleitung als PDF von Anja2103
-https://a-calc.de/download/dso/Anleitung_Spezialisten_Zeiten_Einsatzzeit.pdf
+[Anleitung Spezialisten Zeiten Einsatzzeit](https://github.com/fedorovvl/tso_client/files/11060552/Anleitung_Spezialisten_Zeiten_Einsatzzeit.pdf)
 
 #### Spezialisten verwalten (z.B. Geos/Entdecker/Genes im Stern ausblenden)
 ##### Anleitung als PDF von Anja2103
-https://a-calc.de/download/dso/Anleitung_spezialisten_verwalten.pdf
+[Anleitung Spezialisten Verwalten](https://github.com/fedorovvl/tso_client/files/11060556/Anleitung_spezialisten_verwalten.pdf)
 
 ### Truppen
 #### Truppen befüllen und ins AT schicken
 ##### Anleitung als PDF von 7thDragon
-https://a-calc.de/download/dso/Beispiel_fur_ein_AT.pdf
+[Beispiel für ein AT](https://github.com/fedorovvl/tso_client/files/11060558/Beispiel_fur_ein_AT.pdf)
 
 ### Einfache Kriegsfuehrung
 ##### Vorlagen Erstellung und Nutzung als Video von PiTi
 https://youtu.be/ANUle09_oOE
 ##### Vorlagen Erstellung und Nutzung als PDF von Audi
-https://a-calc.de/download/dso/Anleitung.pdf
+[Vorlagen Erstellung und Nutzung](https://github.com/fedorovvl/tso_client/files/11060563/Anleitung.pdf)
 
 ### Verknuepfungen
 ##### Verknüpfungen Erstellung und Nutzung als Video ca. ab Minute 30
