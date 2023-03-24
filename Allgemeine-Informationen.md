@@ -90,6 +90,9 @@ Bevor Sie Gebote abgeben können, müssen Sie eine einmalige Zahlung für die Mi
 ##### Anleitung als PDF von 7thDragon
 [Beispiel für ein AT](https://github.com/fedorovvl/tso_client/files/11060558/Beispiel_fur_ein_AT.pdf)
 
+<object data="https://github.com/fedorovvl/tso_client/files/11060558/Beispiel_fur_ein_AT.pdf" type="application/pdf" width="902" height="3067">
+<a href="https://github.com/fedorovvl/tso_client/files/11060558/Beispiel_fur_ein_AT.pdf"></a></object>
+
 ### Einfache Kriegsfuehrung
 ##### Vorlagen Erstellung und Nutzung als Video von PiTi
 https://youtu.be/ANUle09_oOE
