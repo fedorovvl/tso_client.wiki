@@ -54,7 +54,7 @@ Beispiel:
 #### 1. Allgemeine Optionen:
 In der Kopfleiste des Client sind verschiedene Fenster zum Aufrufen. Hier werden die verschiedene Punkte kurz erklärt.
 ##### Anleitung als PDF von Audi
-https://docs.google.com/viewer?url=https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf
+[Hilfe im Reiter "Allgemein"](https://docs.google.com/viewer?url=https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf)
 [Hilfe im Reiter "Allgemein"](https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf)
 
 
