@@ -51,6 +51,7 @@ Beispiel:
 ### Kopfleiste des Client
 
 ![Kopfleiste](https://user-images.githubusercontent.com/117899493/227769498-c18b4e8a-3b38-46ec-9b5b-59b482363fe0.jpg)
+In der Kopfzeile des Clients können Sie den Namen des TSO-Servers und den Spitznamen eines Spielers sehen. Außerdem sind Menüelemente (Tabs) zu sehen, in Klammern sind Hotkeys dargestellt. Bezieht sich auf die Version 1.5.6.1 des TSO-Clients.
 
 
 
