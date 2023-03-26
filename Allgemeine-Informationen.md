@@ -56,9 +56,6 @@ In der Kopfleiste des Client sind verschiedene Fenster zum Aufrufen. Hier werden
 ##### Anleitung als PDF von Audi
 [Hilfe im Reiter "Allgemein"](https://docs.google.com/viewer?url=https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf)
 
-https://docs.google.com/a/[DOMINIO]/viewer?url=[url=https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf]
-### Tasten Schnellzugriff
-
 ### Feedback und Anregungen
 
 ### Häufige Fehler
