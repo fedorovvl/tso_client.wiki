@@ -93,7 +93,7 @@ Bevor Sie Gebote abgeben können, müssen Sie eine einmalige Zahlung für die Mi
 ##### Vorlagen Erstellung und Nutzung als Video von PiTi
 https://youtu.be/ANUle09_oOE
 ##### Vorlagen Erstellung und Nutzung als PDF von Audi
-[Vorlagen Erstellung und Nutzung](https://github.com/fedorovvl/tso_client/files/11060563/Anleitung.pdf)
+[Vorlagen Erstellung und Nutzung](https://docs.google.com/viewer?url=https://github.com/fedorovvl/tso_client/files/11060563/Anleitung.pdf)
 
 ### Verknuepfungen
 ##### Verknüpfungen Erstellung und Nutzung als Video ca. ab Minute 30
