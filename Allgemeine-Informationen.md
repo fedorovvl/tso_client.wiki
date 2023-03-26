@@ -54,6 +54,13 @@ Beispiel:
 #### 1. Allgemeine Optionen:
 In der Kopfleiste des Client sind verschiedene Fenster zum Aufrufen. Hier werden die verschiedene Punkte kurz erklärt.
 ##### Anleitung als PDF von Audi
+<iframe id="pdf-js-viewer" 
+        src="/pdfjs/web/viewer.html?file=[/fileadmin/user_upload/netthelp.pdf](https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf)" 
+        title="webviewer" 
+        frameborder="0" 
+        width="500" 
+        height="600">
+</iframe>
 [Hilfe im Reiter "Allgemein"](https://github.com/fedorovvl/tso_client/files/11062531/Hilfe_Optionen.pdf)
 
 
