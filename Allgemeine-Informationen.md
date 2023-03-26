@@ -48,6 +48,10 @@ Zusätzlich speichert settings.dat Informationen über Sprache, Fenster, collect
 Beispiel:
 
 `client.exe --autologin --config julius.dat --clientconfig julius.json --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
+### Kopfleiste des Client
+
+![Kopfleiste](https://user-images.githubusercontent.com/117899493/227769498-c18b4e8a-3b38-46ec-9b5b-59b482363fe0.jpg)
+
 
 
 ### Allgemeine Einstellungen
