@@ -105,8 +105,11 @@ https://youtu.be/ANUle09_oOE
 
 ### Foerderungen
 Auch abrufbar über F5
+
 ![Förderung](https://user-images.githubusercontent.com/117899493/227883673-adc0c0ae-a149-4336-953d-b151d13f2850.jpg)
+
 ![grafik](https://user-images.githubusercontent.com/117899493/227884289-11741779-8bbf-48db-8cc4-55d37de7f9af.png)
+
 Der Buffs-Manager hat die Möglichkeit, Vorlagen für die Gebäude zu speichern, die Sie später buffen müssen. Diese Gebäude werden gebufft, die mit BEREIT-Meldungen gebufft werden können:
 
 ### Produktionen
