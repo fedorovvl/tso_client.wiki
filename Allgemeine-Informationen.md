@@ -112,6 +112,18 @@ Auch abrufbar über F5
 
 Der Buffs-Manager hat die Möglichkeit, Vorlagen für die Gebäude zu speichern, die Sie später buffen müssen. Diese Gebäude werden gebufft, die mit BEREIT-Meldungen gebufft werden können:
 
+![grafik](https://user-images.githubusercontent.com/117899493/228198855-0ff9f483-b354-4fb2-a0e4-b94eeabe92c8.png)
+
+Wichtiger Hinweis! Ihre Vorlage funktioniert nur in der Zone, in der sie aufgezeichnet wurde, d. h. wenn Sie die Vorlage auf der Insel Ihres Freundes aufgezeichnet haben, müssen Sie sie darauf öffnen, andernfalls erhalten Sie den Fehler FALSCHE ZONE.
+
+![grafik](https://user-images.githubusercontent.com/117899493/228199389-5e2db4d2-0e99-4683-8ca3-33d3c84b7f50.png)
+
+Am unteren Rand dieses Informationsfensters für Buffs wird die Gesamtmenge an Buffs angezeigt, die für die Aufgabe (Vorlage) benötigt werden. Um Buffs anzuwenden, drücke einfach SENDEN. Diese Liste von Buffs kann bearbeitet werden, indem Sie entfernen (klicken Sie auf das Kreuz neben der Nachricht) oder weitere Buffs hinzufügen, indem Sie auf die Schaltfläche MEHR AUFNEHMEN drücken.
+
+![grafik](https://user-images.githubusercontent.com/117899493/228199843-797b523a-0dd2-4c33-b57b-ab8687934803.png)
+
+Standardmäßig werden alle diese Vorlagen im Ordner MEINE DOKUMENTE in Form von *.txt-Dateien gespeichert. Sie können den Speicherort für Ihre Vorlagen ändern, dazu müssen Sie nur eine beliebige neue Vorlage aufnehmen und in Ihrem gewünschten Ordner speichern. Beim nächsten Mal bietet Ihnen der Client an, Ihre Vorlage in diesem neuen Ordner zu speichern.
+
 ### Produktionen
 
 ### Produktionsstaetten Uebersicht
