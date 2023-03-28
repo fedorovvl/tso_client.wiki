@@ -100,6 +100,9 @@ https://youtu.be/ANUle09_oOE
 ##### Verknüpfungen Erstellung und Nutzung als Video ca. ab Minute 30
 https://youtu.be/ANUle09_oOE
 ##### Importieren & Exportieren von fertigen Vorlagen
+##### Importieren & Exportieren als PDF von Audi
+[Anleitung_Vorlagen.pdf](https://github.com/fedorovvl/tso_client/files/11092612/Anleitung_Vorlagen.pdf)
+
 
 ## Gebaeude
 
