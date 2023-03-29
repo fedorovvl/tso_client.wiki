@@ -101,7 +101,7 @@ https://youtu.be/ANUle09_oOE
 https://youtu.be/ANUle09_oOE
 ##### Importieren & Exportieren von fertigen Vorlagen
 ##### Importieren & Exportieren als PDF von Audi
-[Anleitung_Vorlagen.pdf](https://github.com/fedorovvl/tso_client/files/11092612/Anleitung_Vorlagen.pdf)
+[Vorlagen Erstellung und Nutzung](https://docs.google.com/viewer?url=https://github.com/fedorovvl/tso_client/files/11092612/Anleitung_Vorlagen.pdf)
 
 
 ## Gebaeude
