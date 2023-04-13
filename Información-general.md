@@ -421,19 +421,27 @@ Script que te permite recoger todos los coleccionables, puedes hacer uso del mis
 
 La función de importar y exportar plantillas de aventuras semi-automáticas nos permitirá usar plantillas creadas por otros jugadores de todas las aventuras del juego.
 
-Si quieres compartir tus plantillas o quieres importar plantillas de otros jugadores, te invito a que te unas a los servidores de discord relacionados con el cliente en los que se comparten las plantillas.
-
 ![Screenshot_376](https://user-images.githubusercontent.com/116684854/231744371-be5165bf-9ddb-4643-a39e-6f3fba640562.png)
 
-Para unirte al discord hispano, [haz click aquí](https://discord.gg/Gkt2DYtUyn)
-Para unirte al discord ruso-inglés, [haz click aquí](discord.gg/8eACepf4Mt)
-Para unirte al discord alemán, [haz click aquí](https://discord.gg/vDFsypvsee)
+Si quieres compartir tus plantillas o quieres importar plantillas de otros jugadores, te invito a que te unas a los servidores de discord relacionados con el cliente en los que se comparten las plantillas.
+
+Para unirte al **discord hispano**, [haz click aquí](https://discord.gg/Gkt2DYtUyn)
+
+> Para acceder a las plantillas en el discord hispano, ve al canal que dice [plantillas-import-export](https://discord.com/channels/1094579581727543339/1094600790917791794), si tienes dudas después de leer la wiki ve al canal [chat-cliente](https://discord.com/channels/1094579581727543339/1094582136113217576) y plantea tus dudas a los usuarios del discord.
+
+![Screenshot_377](https://user-images.githubusercontent.com/116684854/231747471-8094d9e2-53b8-42f1-846d-7342d23575d8.png)
+
+Para unirte al **discord ruso-inglés**, [haz click aquí](discord.gg/8eACepf4Mt)
 
 > Para acceder a las plantillas en el discord ruso, ve al canal que dice [templates](https://discord.com/channels/662700970857332786/1087797775070150796) y busca por ahí. El discord está en ruso, pero puedes unirte al chat [for-non-russian-speaking-players](https://discord.com/channels/662700970857332786/1004712542431612978) para hablar con gente en Inglés. La mayoría de plantillas están escritas en ruso, haz un esfuerzo y traduce con google lo que necesites, valdrá la pena ;)
 
 ![Screenshot_334](https://user-images.githubusercontent.com/116684854/231744065-123aef6c-2c6d-49a0-93d8-fd4bd4a199da.png)
 
+Para unirte al **discord alemán**, [haz click aquí](https://discord.gg/vDFsypvsee)
+
 > Para acceder a las plantillas en el discord alemán, ve al canal que dice [vorlagen-import-export](https://discord.com/channels/1073102462220775446/1089833995308630057) en este caso el discord alemán no cuenta con un chat internacional en inglés.
+
+![Screenshot_335](https://user-images.githubusercontent.com/116684854/231746600-1e631f84-c253-4dfd-a5d3-f1d132849107.png)
 
 **¿Cómo funciona?**
 
@@ -456,7 +464,7 @@ Al darle click a Exportar, se le abrirá esta pestaña en la que deberá:
 
 > -Irrelevantes: Habilidades que bajo ninguna circunstancia pueden afectar al combate, por lo tanto es irrelevante si el general las posee o no, por lo que no son tomadas en consideracion en ningúnn caso.
 
-Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .dat que podrá compartirlo en el canal de discord antes señalado.
+Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .data que podrá compartirlo en el canal de discord antes señalado.
 
 ### IMPORTACIÓN
 
@@ -467,6 +475,7 @@ Click en importar
 ![Screenshot_262](https://user-images.githubusercontent.com/116684854/227623385-c7959543-cba4-4ac3-a46b-c6abde80d400.png)
 
 Seleccionar el archivo .data que acaba de descargar.
+
 ![Screenshot_263](https://user-images.githubusercontent.com/116684854/227623529-7d9ccec2-a7d0-4402-a937-de4d78bf7975.png)
 
 Se le abrirá esta interfaz, que contendrá la descripción provista por el creador y varios elementos graficos para seleccionar los generales. El jugador tendrá que escoger los generales más adecuados para seguir la guía (si los tiene), en caso de no tener un general, no podrá importar la plantilla.
