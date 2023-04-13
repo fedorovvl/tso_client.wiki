@@ -417,20 +417,23 @@ Script que te permite recoger todos los coleccionables, puedes hacer uso del mis
 
 ![Screenshot_259](https://user-images.githubusercontent.com/116684854/227619336-6a7411e9-9e18-4319-a7ce-867f0ea810e6.png)
 
-### Importar y Exportar plantillas de aventuras semi-automáticas
+## Importar y Exportar plantillas de aventuras semi-automáticas
 
 La función de importar y exportar plantillas de aventuras semi-automáticas nos permitirá usar plantillas creadas por otros jugadores de todas las aventuras del juego.
 
-Si quieres compartir tus plantillas o quieres descargar plantillas de otros jugadores, te invito a que te unas al discord oficial del cliente en el que se comparten todas las plantillas.
+Si quieres compartir tus plantillas o quieres importar plantillas de otros jugadores, te invito a que te unas a los servidores de discord relacionados con el cliente en los que se comparten las plantillas.
 
-![Screenshot_250](https://user-images.githubusercontent.com/116684854/227620190-f12e4c75-b7ca-4d73-bf70-f4f65a8636f1.png)
-> Para acceder a las plantillas, ve al canal que dice "templates" y busca por ahí. El discord está en ruso, pero puedes unirte al chat "for-non-russian-speaking-players" para hablar con gente en Inglés. La mayoría de plantillas están escritas en ruso, haz un pequeño esfuerzo y traduce con google lo que necesites, valdrá la pena ;)
+![Screenshot_376](https://user-images.githubusercontent.com/116684854/231744371-be5165bf-9ddb-4643-a39e-6f3fba640562.png)
 
-Para unirte al discord, [haz click aquí](discord.gg/8eACepf4Mt). 
+> Para acceder a las plantillas en el discord ruso, ve al canal que dice "templates" y busca por ahí. El discord está en ruso, pero puedes unirte al chat [for-non-russian-speaking-players](https://discord.com/channels/662700970857332786/1004712542431612978) para hablar con gente en Inglés. La mayoría de plantillas están escritas en ruso, haz un esfuerzo y traduce con google lo que necesites, valdrá la pena ;)
+
+![Screenshot_334](https://user-images.githubusercontent.com/116684854/231744065-123aef6c-2c6d-49a0-93d8-fd4bd4a199da.png)
+
+
 
 **¿Cómo funciona?**
 
-_-EXPORTACIÓN_
+### EXPORTACIÓN
 
 Un jugador debe crear sus plantillas de Ejército y Guerra Mundana, colocarlas bien ordenadas en la pestaña de Atajos y darle click a "Exportar"
 
@@ -451,7 +454,7 @@ Al darle click a Exportar, se le abrirá esta pestaña en la que deberá:
 
 Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .dat que podrá compartirlo en el canal de discord antes señalado.
 
-_-IMPORTACIÓN_
+### IMPORTACIÓN
 
 Cuando un jugador vea su plantilla y decida importarla al juego hará lo siguiente:
 
