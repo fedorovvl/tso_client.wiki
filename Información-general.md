@@ -458,13 +458,13 @@ Al darle click a Exportar, se le abrirá esta pestaña en la que deberá:
 ![Screenshot_261](https://user-images.githubusercontent.com/116684854/227621438-204be2f5-c8fa-483f-8928-028077cf6d99.png)
 > Las habilidades de los generales se dividen en tres sectores.
 
-> -Normativas: Habilidades que afectan al combate y por lo tanto se recomienda que se sigan al pie de la letra, el autor de la guía no puede elegir si son necesarias o no, directamente se asume que son necesarias.
+> -Normativas: Habilidades que afectan al combate y por lo tanto se recomienda que se sigan al pie de la letra, el autor de la guía no puede elegir si son necesarias o no, el script lee las habilidades de tus generales y en caso de poseerlas, directamente se asume que son necesarias.
 
-> -Blandas: Habilidades que pueden llegar a afectar al combate de manera indirecta, las cuales el creador de la exportación debe elegir si se deben seguir al pie de la letra o no para seguir la guía correctamente.
+> -Blandas: Habilidades que tu general posee que pueden llegar a afectar al combate de manera indirecta, las cuales el creador de la exportación debe elegir si se deben seguir al pie de la letra o no para seguir la guía correctamente.
 
-> -Irrelevantes: Habilidades que bajo ninguna circunstancia pueden afectar al combate, por lo tanto es irrelevante si el general las posee o no, por lo que no son tomadas en consideracion en ningúnn caso.
+> -Irrelevantes: Habilidades que bajo ninguna circunstancia pueden afectar al combate, por lo tanto es irrelevante si el general las posee o no, por lo que no son tomadas en consideracion en ningún caso a pesar de que tu general las tenga.
 
-Una vez haya hecho todo lo conveniente para exportar la guía, tendrá un archivo .data que podrá compartirlo en el canal de discord antes señalado.
+Una vez hayas hecho todo lo conveniente para exportar la guía, tendrás un archivo .data que podrás compartirlo en los canal de discord antes señalados.
 
 ### IMPORTACIÓN
 
@@ -478,7 +478,7 @@ Seleccionar el archivo .data que acaba de descargar.
 
 ![Screenshot_263](https://user-images.githubusercontent.com/116684854/227623529-7d9ccec2-a7d0-4402-a937-de4d78bf7975.png)
 
-Se le abrirá esta interfaz, que contendrá la descripción provista por el creador y varios elementos graficos para seleccionar los generales. El jugador tendrá que escoger los generales más adecuados para seguir la guía (si los tiene), en caso de no tener un general, no podrá importar la plantilla.
+Se le abrirá esta interfaz, que contendrá la descripción provista por el creador y varios elementos gráficos para seleccionar los generales. El jugador tendrá que escoger los generales más adecuados para seguir la guía (si los tiene), en caso de no tener un general, no podrá importar la plantilla.
 
 ![Screenshot_264](https://user-images.githubusercontent.com/116684854/227624042-9cdf5ebb-b0c6-4b3e-ae57-f87db50f09bb.png)
 > Los generales no se pueden repetir, si tienes que asignar 2 Sylvanas y solo tienes 1, no puedes asignar una Sylavana a hacer la tarea de las 2 juntas.
