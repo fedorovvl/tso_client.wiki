@@ -425,11 +425,15 @@ Si quieres compartir tus plantillas o quieres importar plantillas de otros jugad
 
 ![Screenshot_376](https://user-images.githubusercontent.com/116684854/231744371-be5165bf-9ddb-4643-a39e-6f3fba640562.png)
 
-> Para acceder a las plantillas en el discord ruso, ve al canal que dice "templates" y busca por ahí. El discord está en ruso, pero puedes unirte al chat [for-non-russian-speaking-players](https://discord.com/channels/662700970857332786/1004712542431612978) para hablar con gente en Inglés. La mayoría de plantillas están escritas en ruso, haz un esfuerzo y traduce con google lo que necesites, valdrá la pena ;)
+Para unirte al discord hispano, [haz click aquí](https://discord.gg/Gkt2DYtUyn)
+Para unirte al discord ruso-inglés, [haz click aquí](discord.gg/8eACepf4Mt)
+Para unirte al discord alemán, [haz click aquí](https://discord.gg/vDFsypvsee)
+
+> Para acceder a las plantillas en el discord ruso, ve al canal que dice [templates](https://discord.com/channels/662700970857332786/1087797775070150796) y busca por ahí. El discord está en ruso, pero puedes unirte al chat [for-non-russian-speaking-players](https://discord.com/channels/662700970857332786/1004712542431612978) para hablar con gente en Inglés. La mayoría de plantillas están escritas en ruso, haz un esfuerzo y traduce con google lo que necesites, valdrá la pena ;)
 
 ![Screenshot_334](https://user-images.githubusercontent.com/116684854/231744065-123aef6c-2c6d-49a0-93d8-fd4bd4a199da.png)
 
-
+> Para acceder a las plantillas en el discord alemán, ve al canal que dice [vorlagen-import-export](https://discord.com/channels/1073102462220775446/1089833995308630057) en este caso el discord alemán no cuenta con un chat internacional en inglés.
 
 **¿Cómo funciona?**
 
