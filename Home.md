@@ -24,4 +24,5 @@ Wiki española
 
 Discord servers
 * Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
-* A separate channel of Dvoriane's RU server for non-Russian speaking players - https://discord.gg/jQZnNAXg99
+* A separate channel of Dvoriane's RU server for english speaking players - https://discord.gg/jQZnNAXg99
+* Settlers - Hispano (ES) https://discord.gg/Gkt2DYtUyn
