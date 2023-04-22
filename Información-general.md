@@ -174,75 +174,73 @@ Una vez presionado el botón "Cargar unidades", los generales comenzarán a carg
 
 ### Guerra Mundana (F10)
 
-Este script permite mover a tus generales y atacar desde la posición asignada a un campamento determinado por el usuario.
+Este script permite guardar el ejército, posición y campamento a atacar, para después reproducirlo con muchos menos clicks
 
-* Si lo que quieres es crear una lista de plantillas bien organizadas para una aventura, lo mejor será que mientras creas las plantillas de Movimiento y Ataque, también crees las plantillas de Ejército, es decir:
+**Para la creación de plantillas para aventuras semiautomáticas tendrás que hacer esto manualmente**
+1. Colocar a tus generales
+1. Cargar a tus generales
+1. Seleccionar los campamentos que quieres atacar con cada General
+1. Calcular el orden y los tiempos de retraso para evitar intercepciones
+1. Guarda la plantilla de Guerra Mundana
 
-**Creación de plantillas para aventuras semiautomáticas**
-1. Posiciona correctamente a tus generales
-1. Carga a tus generales manualmente
-1. Guarda la plantilla de Ejército con las unidades cargadas.
-1. Selecciona los campamentos que quieres atacar en Guerra Mundana
-1. Calcula correctamente el orden y los tiempos de retraso para evitar intercepciones
-1. Guarda la plantilla de Guerra Mundana con los ataques asignados.
-
-Y así sucesivamente para todas los grupos de plantillas que hayas de crear para dicha aventura.
+Y así sucesivamente para todas las plantillas que hayas de crear para una aventura.
 
 **Luego, a la hora de repetir la aventura**
-1. Abre y ejecuta la plantilla de Guerra Mundana para colocar a tus generales
-1. Abre y ejecuta la plantilla de Ejército para asignar unidades a tus generales.
-1. Abre y ejecuta la plantilla de Guerra Mundana para atacar a los campamentos.
+1. Abre la plantilla de Guerra Mundana
+1. Dale a "Mover"
+1. Una vez colocados, dale a "Cargar unidades"
+1. Dale a "Ataque"
 
-Lo más normal del mundo es que no te salga bien a la primera, así que practica y practica hasta dominar perfectamente los scripts.
-A continuación, explico como funciona todo.
+A continuación, explicaciones más detalladas de todo.
 
 * **¿Cómo funciona "Mover"?**
+![Screenshot_433](https://user-images.githubusercontent.com/116684854/233795562-63b85a99-7f99-42c3-a2b8-1cf14ea2fe22.png)
 
-Para crear plantillas para mover a tus generales automáticamente, primero debes colocar manualmente tus generales en las posiciones deseadas para realizar el ataque o combinación de ataques (puedes incluir bloqueos, si quieres).
+Para crear plantillas y mover a tus generales automáticamente, primero debes colocar manualmente tus generales en las posiciones deseadas para realizar el ataque o combinación de ataques (puedes incluir bloqueos, si quieres).
 
-![Screenshot_239](https://user-images.githubusercontent.com/116684854/227584030-183a5c7d-e37b-4f38-bf9d-793beb797f2e.png)
+![Screenshot_439](https://user-images.githubusercontent.com/116684854/233795502-a4466aaf-6fb1-4d2b-ae43-9bd0f31752f5.png)
 
-Hasta ahí bien, si tú quieres, ya puedes guardar una plantilla para tan solo mover a tus generales a la posición determinada.
+Si quieres, ya puedes guardar una plantilla para tan solo mover a tus generales a la posición determinada.
 
-![Screenshot_240](https://user-images.githubusercontent.com/116684854/227584728-62a5c728-dd05-48c5-a228-9ef91f9fc4f1.png)
+También puedes guardar el estado de los generales que se encuentran en tu menú estrella, para que en el próximo uso de la plantilla, además de mover generales a la posición determinada, el resto de generales se muevan a la estrella.
 
-Si quieres, también puedes guardar el estado de los generales que se encuentran en tu menú estrella, para que en el próximo uso de la plantilla, además de mover generales a la posición determinada, el resto de generales se muevan a la estrella.
+* **¿Cómo funciona "Cargar unidades"**
+![Screenshot_436](https://user-images.githubusercontent.com/116684854/233795593-82f851b0-a4cd-48ee-984b-bb73b912e352.png)
 
-![Screenshot_243](https://user-images.githubusercontent.com/116684854/227590914-3a601f00-96c7-4f24-9d52-844e266409d7.png)
+Para crear plantillas y cargar a tus generales automáticamente, primero debes colocar manualmente las tropas en tus generales para realizar el ataque o combinación de ataques.
 
-Si quieres ahorrarte crear otra plantilla adicional, puedes incluír un ataque por parte de cada general, a un campamento determinado.
-
-Para incluir un ataque, tus generales tendrán que tener tropas asignadas, para eso, colócale tropas a tus generales ya sea manualmente o mediante el uso de una plantilla de [Ejército](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#ej%C3%A9rcito-f9).
+![Screenshot_438](https://user-images.githubusercontent.com/116684854/233794596-f4da6fff-4373-49b2-95bb-bf966633ea87.png)
 
 Bien, una vez tengamos las tropas cargadas, podemos pasar a la siguiente parte
 
 * **¿Cómo funciona "Ataque"?**
+![Screenshot_437](https://user-images.githubusercontent.com/116684854/233795600-b2c5bc31-8b54-42e8-a6d0-3e6560b97309.png)
 
 Cuando abras la interfaz de Guerra Mundana con generales cargados de unidades, verás algo así. Como podemos observar, a cada general con tropas se le puede asignar un campamento al que atacar. Lo que debemos hacer es hacer click en "Seleccionar" y escoger un campamento al que atacar con cada general.
 
-![Screenshot_244](https://user-images.githubusercontent.com/116684854/227595626-0a856267-38c4-48e2-9319-f5d9b7a42d1f.png)
+![Screenshot_440](https://user-images.githubusercontent.com/116684854/233795717-29d62c5b-7031-4a08-af38-e1ddfdf7eca1.png)
 
 Para seleccionar un campamento tendremos que navegar entre los distintos sectores del mapa mediante esta interfaz interactiva, en la que cada vez que haces pasar tu cursor sobre un campamento de la lista, mueve tu perspectiva a la localización exacta del campamento, en este caso, estoy haciendo un Joven Leñador, que tiene 5 sectores. En el sector 1 inmediatamente puedo escoger el campamento para uno de mis ataques, así que lo selecciono.
 
-![Screenshot_245](https://user-images.githubusercontent.com/116684854/227596461-be8eecdd-9ec8-47e9-bb56-a5c60757b1d4.png)
+![Screenshot_444](https://user-images.githubusercontent.com/116684854/233796506-0d7a7cda-94dc-42ee-8b6c-b1cd24f0b189.png)
 
 En el momento que lo selecciono, ya tengo el ataque asignado para el general.
 
-![Screenshot_246](https://user-images.githubusercontent.com/116684854/227598110-c58921a1-6587-4872-8531-10ad74a3a8da.png)
+![Screenshot_441](https://user-images.githubusercontent.com/116684854/233796426-9693f9bb-4c83-4bb2-baf1-14c781055d03.png)
 
-Para verificar la posición del campamento, puedes hacer click en el símbolo de la diana, esto hará que la interfaz del menú se desvanezca momentáneamente y moverá tu perspectiva a la localización exacta del campamento. Si ha habido equivocacion a la hora de seleccionar el campameto, lo puedes reemplazar haciendo click de nuevo sobre el nombre del campamento.
+Para verificar la posición del campamento, puedes hacer click en el símbolo de la lupa, esto hará que la interfaz del menú se desvanezca momentáneamente y moverá tu perspectiva a la localización exacta del campamento. Si ha habido equivocacion a la hora de seleccionar el campameto, lo puedes reemplazar haciendo click de nuevo sobre el nombre del campamento. También puedes hacer click sobre el icono de los generales para que se desvanezca el menú y colocar la cámara automáticamente en su posición exacta en el mapa.
 
-![Screenshot_247](https://user-images.githubusercontent.com/116684854/227598420-5a4f7919-5b55-42d1-9c1f-60ee19db74c9.png)
+![Screenshot_442](https://user-images.githubusercontent.com/116684854/233796443-7512df42-5530-46c9-a689-962b66576168.png)
 
-Bueno, una vez tengamos todos los ataques seleccionados veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el ataque/movimiento.
+Bueno, una vez tengamos todos los ataques seleccionados, ordenados, y con sus tiempos veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el ataque/movimiento.
 
-![Screenshot_248](https://user-images.githubusercontent.com/116684854/227599679-24553391-bb8e-4fd9-af6f-7253bfaea555.png)
+![Screenshot_443](https://user-images.githubusercontent.com/116684854/233796476-73a7c2e3-22ea-472a-b66f-656040a4ae99.png)
 
 > Si marcamos la casilla de generales que no tienen ataque, en la próxima ejecución de la plantilla, se moverán a la posición en la que están el momento que creas la plantilla, ya sea al menú estrella o a una posición concreta el campo de batalla. Si marcamos la casilla de generales que tienen ataque, cuando ejecutemos la plantilla también tendremos la opción de atacar, para atacar deben estar posicionados correctamente, por lo que primero se moverán, y luego tendrás que ejecutar la plantilla de nuevo para que realicen el ataque.
 
 Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimientos arrastrando los generales de arriba a abajo, también podemos agregarle un tiempo de retraso a la acción, esta es una de las partes más difíciles y al mismo tiempo entretenidas de esto.
 
-![Screenshot_249](https://user-images.githubusercontent.com/116684854/227602066-cfe3f333-ed9a-482c-b923-f0ff5da788a9.png)
+![Screenshot_445](https://user-images.githubusercontent.com/116684854/233796627-0d60a250-be28-45e2-b4d1-ff619789cde2.png)
 
 > El tiempo de retraso hace que el mismo general que lo tiene asigando tarde ese tiempo en ejecutar el ataque, en este ejemplo, hasta que el segundo Fantasma no haga su ataque, el general Encapuchado no comenzará su cuenta atrás. Cuando ya hayan pasado los 30s, el general Encapuchado tendrá que esperar 20s adicionales.
 
