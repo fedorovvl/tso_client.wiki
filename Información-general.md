@@ -130,48 +130,6 @@ Para enviar tus especialistas a las búsquedas deseadas, simplemente presiona En
 
 Puedes guardar tu lista de búsquedas en una plantilla, que podrás reusar la próxima vez. Para eso existen 2 botones en la parte inferior de la ventana "Guardar plantilla" y "Cargar plantilla".
 
-### Ejército (F9)
-
-Este script permite crear plantillas con generales cargados de unidades, al usar estas plantillas, los generales se cargaran de la cantidad y tipo de unidades que indique la plantilla. 
-
-![](https://i.imgur.com/mvhl7wI.png)
-
-También permite descargar todas las unidades de los generales con el botón "Descargar unidades" y enviar los generales a la estrella o a la aventura con el botón "Enviar", para este tipo de acciones, también tenemos varias opciones automáticas en "[Atajos](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general#atajos)"
-
-![Screenshot_236](https://user-images.githubusercontent.com/116684854/227569152-84b64356-2c47-4dcf-a21b-97b5b2b2fcd5.png)
-
-Para crear una plantilla con unidades primero debes colocar manualmente las tropas en tus generales, 
-
-![Screenshot_233](https://user-images.githubusercontent.com/116684854/227566352-83cd8b0f-0608-44bf-a70a-5ab21f6c28d5.png)
-
-Luego debes abrir el script, seleccionar el/los general/es y darle a "Guardar plantilla"
-
-![Screenshot_234](https://user-images.githubusercontent.com/116684854/227566273-004e1613-e1f1-4e3a-9acc-c3c724a90914.png)
-
-Para que tus generales puedan ser cargados deben cumplir un par de condiciones:
-
-* Tus generales deben estar en tierra sin hacer nada (no pueden estar trasladándose, atacando, ni en el menú estrella) 
-* Tendrás que tener suficientes tropas para cargarlas.
-
-Para cargar los generales has de apretar el botón "Cargar unidades"
-
-![Screenshot_237](https://user-images.githubusercontent.com/116684854/227572899-a7870820-fa89-49c9-9e16-4833390112bc.png)
-
-También puedes eliminar cargas de generales y guardar una nueva plantilla sin esas cargas que ya no deseas. Para eso tendrás que:
-
-* Abrir la plantilla
-* Eliminar las cargas que no deseas
-* Darle al botón "Reiniciar"
-* Y darle de nuevo a "Guardar plantilla"
-
-![](https://i.imgur.com/zhX42mZ.png)
-
-Una vez presionado el botón "Cargar unidades", los generales comenzarán a cargarse poco a poco, podemos ver una barra de progreso abajo y en la misma lista de los generales. Algo similar sucederá cuando descargamos unidades.
-
-![](https://i.imgur.com/ioGPJQK.png)
-
-> Las tropas no son un requerimiento para crear plantillas, ten en cuenta que puedes guardar plantillas sin necesidad de que tus generales tengan tropas asignadas, puedes guardar plantillas en las que simplemente seleccionas los generales a enviar a una aventura o a la estrella.
-
 ### Guerra Mundana (F10)
 
 Este script permite guardar el ejército, posición y campamento a atacar, para después reproducirlo con muchos menos clicks
@@ -194,27 +152,24 @@ Y así sucesivamente para todas las plantillas que hayas de crear para una avent
 A continuación, explicaciones más detalladas de todo.
 
 * **¿Cómo funciona "Mover"?**
-![Screenshot_433](https://user-images.githubusercontent.com/116684854/233795562-63b85a99-7f99-42c3-a2b8-1cf14ea2fe22.png)
-
-Para crear plantillas y mover a tus generales automáticamente, primero debes colocar manualmente tus generales en las posiciones deseadas para realizar el ataque o combinación de ataques (puedes incluir bloqueos, si quieres).
 
 ![Screenshot_439](https://user-images.githubusercontent.com/116684854/233795502-a4466aaf-6fb1-4d2b-ae43-9bd0f31752f5.png)
 
-Si quieres, ya puedes guardar una plantilla para tan solo mover a tus generales a la posición determinada.
+Para crear plantillas y poder mover a tus generales automáticamente a una posición correcta, primero debes colocar manualmente tus generales en las posiciones deseadas.
 
 También puedes guardar el estado de los generales que se encuentran en tu menú estrella, para que en el próximo uso de la plantilla, además de mover generales a la posición determinada, el resto de generales se muevan a la estrella.
 
-* **¿Cómo funciona "Cargar unidades"**
-![Screenshot_436](https://user-images.githubusercontent.com/116684854/233795593-82f851b0-a4cd-48ee-984b-bb73b912e352.png)
+![Screenshot_433](https://user-images.githubusercontent.com/116684854/233795562-63b85a99-7f99-42c3-a2b8-1cf14ea2fe22.png)
 
-Para crear plantillas y cargar a tus generales automáticamente, primero debes colocar manualmente las tropas en tus generales para realizar el ataque o combinación de ataques.
+* **¿Cómo funciona "Cargar unidades"**
 
 ![Screenshot_438](https://user-images.githubusercontent.com/116684854/233794596-f4da6fff-4373-49b2-95bb-bf966633ea87.png)
 
-Bien, una vez tengamos las tropas cargadas, podemos pasar a la siguiente parte
+Para crear plantillas y cargar a tus generales automáticamente, primero debes colocar manualmente las tropas en tus generales para realizar el ataque o combinación de ataques.
+
+![Screenshot_436](https://user-images.githubusercontent.com/116684854/233795593-82f851b0-a4cd-48ee-984b-bb73b912e352.png)
 
 * **¿Cómo funciona "Ataque"?**
-![Screenshot_437](https://user-images.githubusercontent.com/116684854/233795600-b2c5bc31-8b54-42e8-a6d0-3e6560b97309.png)
 
 Cuando abras la interfaz de Guerra Mundana con generales cargados de unidades, verás algo así. Como podemos observar, a cada general con tropas se le puede asignar un campamento al que atacar. Lo que debemos hacer es hacer click en "Seleccionar" y escoger un campamento al que atacar con cada general.
 
@@ -243,6 +198,8 @@ Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimi
 ![Screenshot_445](https://user-images.githubusercontent.com/116684854/233796627-0d60a250-be28-45e2-b4d1-ff619789cde2.png)
 
 > El tiempo de retraso hace que el mismo general que lo tiene asigando tarde ese tiempo en ejecutar el ataque, en este ejemplo, hasta que el segundo Fantasma no haga su ataque, el general Encapuchado no comenzará su cuenta atrás. Cuando ya hayan pasado los 30s, el general Encapuchado tendrá que esperar 20s adicionales.
+
+![Screenshot_437](https://user-images.githubusercontent.com/116684854/233795600-b2c5bc31-8b54-42e8-a6d0-3e6560b97309.png)
 
 * **Recomendaciones, sugerencias y detalles**
 
