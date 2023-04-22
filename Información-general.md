@@ -159,15 +159,11 @@ Para crear plantillas y poder mover a tus generales automáticamente a una posic
 
 También puedes guardar el estado de los generales que se encuentran en tu menú estrella, para que en el próximo uso de la plantilla, además de mover generales a la posición determinada, el resto de generales se muevan a la estrella.
 
-![Screenshot_433](https://user-images.githubusercontent.com/116684854/233795562-63b85a99-7f99-42c3-a2b8-1cf14ea2fe22.png)
-
 * **¿Cómo funciona "Cargar unidades"**
 
 ![Screenshot_438](https://user-images.githubusercontent.com/116684854/233794596-f4da6fff-4373-49b2-95bb-bf966633ea87.png)
 
 Para crear plantillas y cargar a tus generales automáticamente, primero debes colocar manualmente las tropas en tus generales para realizar el ataque o combinación de ataques.
-
-![Screenshot_436](https://user-images.githubusercontent.com/116684854/233795593-82f851b0-a4cd-48ee-984b-bb73b912e352.png)
 
 * **¿Cómo funciona "Ataque"?**
 
@@ -183,11 +179,11 @@ En el momento que lo selecciono, ya tengo el ataque asignado para el general.
 
 ![Screenshot_441](https://user-images.githubusercontent.com/116684854/233796426-9693f9bb-4c83-4bb2-baf1-14c781055d03.png)
 
-Para verificar la posición del campamento, puedes hacer click en el símbolo de la lupa, esto hará que la interfaz del menú se desvanezca momentáneamente y moverá tu perspectiva a la localización exacta del campamento. Si ha habido equivocacion a la hora de seleccionar el campameto, lo puedes reemplazar haciendo click de nuevo sobre el nombre del campamento. También puedes hacer click sobre el icono de los generales para que se desvanezca el menú y colocar la cámara automáticamente en su posición exacta en el mapa.
+Para verificar la posición del campamento, puedes hacer click en el símbolo de la lupa, esto hará que la interfaz del menú se desvanezca momentáneamente y moverá tu perspectiva a la localización exacta del campamento. Si ha habido equivocacion a la hora de seleccionar el campameto, lo puedes reemplazar haciendo click de nuevo sobre el nombre del campamento. También puedes hacer click sobre el icono de los generales para revelar sus posciones.
 
 ![Screenshot_442](https://user-images.githubusercontent.com/116684854/233796443-7512df42-5530-46c9-a689-962b66576168.png)
 
-Bueno, una vez tengamos todos los ataques seleccionados, ordenados, y con sus tiempos veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el ataque/movimiento.
+Bueno, una vez tengamos todos los ataques seleccionados, ordenados, y con sus tiempos, veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el movimiento/carga/ataque.
 
 ![Screenshot_443](https://user-images.githubusercontent.com/116684854/233796476-73a7c2e3-22ea-472a-b66f-656040a4ae99.png)
 
