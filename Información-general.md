@@ -187,17 +187,19 @@ Para verificar la posición del campamento, puedes hacer click en el símbolo de
 
 ![Screenshot_442](https://user-images.githubusercontent.com/116684854/233796443-7512df42-5530-46c9-a689-962b66576168.png)
 
-Una vez tengamos todos los ataques correctamente posicionados, cargados, con ataques seleccionados, ordenados, y temporizados, veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el movimiento/carga/ataque y darle a Guardar plantilla.
-
-![Screenshot_443](https://user-images.githubusercontent.com/116684854/233796476-73a7c2e3-22ea-472a-b66f-656040a4ae99.png)
-
-> Si marcamos la casilla de generales que no tienen ataque, en la próxima ejecución de la plantilla, se moverán a la posición en la que están el momento que creas la plantilla, ya sea al menú estrella o a una posición concreta el campo de batalla. Si marcamos la casilla de generales que tienen ataque, cuando ejecutemos la plantilla también tendremos la opción de atacar, para atacar deben estar posicionados correctamente, por lo que primero se moverán, y luego tendrás que ejecutar la plantilla de nuevo para que realicen el ataque.
-
-Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimientos arrastrando los generales de arriba a abajo, también podemos agregarle un tiempo de retraso a la acción, esta es una de las partes más difíciles y al mismo tiempo entretenidas de esto.
+Antes de guardar la plantilla debemos escoger el orden de ejecución de los acontecimientos arrastrando los generales de arriba a abajo, también podemos agregarle un tiempo de retraso a la acción, esta es una de las partes más difíciles y al mismo tiempo entretenidas de esto.
 
 ![Screenshot_445](https://user-images.githubusercontent.com/116684854/233796627-0d60a250-be28-45e2-b4d1-ff619789cde2.png)
 
 > El tiempo de retraso hace que el mismo general que lo tiene asigando tarde ese tiempo en lanzar el ataque.
+
+Una vez tengamos todos los ataques correctamente posicionados, cargados, con ataques seleccionados, ordenados, y temporizados, veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el movimiento/carga/ataque y darle a Guardar plantilla.
+
+![Screenshot_443](https://user-images.githubusercontent.com/116684854/233796476-73a7c2e3-22ea-472a-b66f-656040a4ae99.png)
+
+> Si marcamos la casilla de generales que no tienen ataque, cuando usemos la plantilla se podrán mover a la posición en la que están el momento que creas la plantilla, ya sea al menú estrella o a una posición concreta del campo de batalla.
+
+Para poder atacar deben estar cargados y posicionados correctamente, por lo que primero tendrás que cumplir eso, y luego podrás ver el botón "Ataque" para realizar el ataque.
 
 ![Screenshot_437](https://user-images.githubusercontent.com/116684854/233795600-b2c5bc31-8b54-42e8-a6d0-3e6560b97309.png)
 
