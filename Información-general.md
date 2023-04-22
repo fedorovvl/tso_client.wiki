@@ -167,9 +167,13 @@ Para crear plantillas y cargar a tus generales automáticamente, primero debes c
 
 * **¿Cómo funciona "Ataque"?**
 
-Cuando abras la interfaz de Guerra Mundana con generales cargados de unidades, verás algo así. Como podemos observar, a cada general con tropas se le puede asignar un campamento al que atacar. Lo que debemos hacer es hacer click en "Seleccionar" y escoger un campamento al que atacar con cada general.
+Cuando abras la interfaz de Guerra Mundana con generales posicionados y cargados de unidades, verás algo así. 
 
 ![Screenshot_440](https://user-images.githubusercontent.com/116684854/233795717-29d62c5b-7031-4a08-af38-e1ddfdf7eca1.png)
+
+A cada general con tropas se le puede asignar un campamento al que atacar. Lo que debemos hacer es hacer click en "Seleccionar" y escoger un campamento al que atacar con cada general.
+
+![Screenshot_446](https://user-images.githubusercontent.com/116684854/233797247-d5892bd2-26df-45cf-a6b7-6d15f0432a3b.png)
 
 Para seleccionar un campamento tendremos que navegar entre los distintos sectores del mapa mediante esta interfaz interactiva, en la que cada vez que haces pasar tu cursor sobre un campamento de la lista, mueve tu perspectiva a la localización exacta del campamento, en este caso, estoy haciendo un Joven Leñador, que tiene 5 sectores. En el sector 1 inmediatamente puedo escoger el campamento para uno de mis ataques, así que lo selecciono.
 
@@ -183,7 +187,7 @@ Para verificar la posición del campamento, puedes hacer click en el símbolo de
 
 ![Screenshot_442](https://user-images.githubusercontent.com/116684854/233796443-7512df42-5530-46c9-a689-962b66576168.png)
 
-Bueno, una vez tengamos todos los ataques seleccionados, ordenados, y con sus tiempos, veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el movimiento/carga/ataque.
+Una vez tengamos todos los ataques correctamente posicionados, cargados, con ataques seleccionados, ordenados, y temporizados, veremos algo así, tendremos que marcar la casilla de todos los generales que queremos involucrar en el movimiento/carga/ataque y darle a Guardar plantilla.
 
 ![Screenshot_443](https://user-images.githubusercontent.com/116684854/233796476-73a7c2e3-22ea-472a-b66f-656040a4ae99.png)
 
@@ -193,9 +197,13 @@ Al guardar la plantilla debemos escoger el orden de ejecución de los acontecimi
 
 ![Screenshot_445](https://user-images.githubusercontent.com/116684854/233796627-0d60a250-be28-45e2-b4d1-ff619789cde2.png)
 
-> El tiempo de retraso hace que el mismo general que lo tiene asigando tarde ese tiempo en ejecutar el ataque, en este ejemplo, hasta que el segundo Fantasma no haga su ataque, el general Encapuchado no comenzará su cuenta atrás. Cuando ya hayan pasado los 30s, el general Encapuchado tendrá que esperar 20s adicionales.
+> El tiempo de retraso hace que el mismo general que lo tiene asigando tarde ese tiempo en lanzar el ataque.
 
 ![Screenshot_437](https://user-images.githubusercontent.com/116684854/233795600-b2c5bc31-8b54-42e8-a6d0-3e6560b97309.png)
+
+La próxima vez que queramos usarla, solo tenemos que abrirla con "Cargar plantilla" o (muchísimo más cómodo) podemos abrirla desde el menú de Atajos, ahora que ya has aprendido a crear plantillas, puedes leer cómo funcionan los atajos, lee abajo ;)
+
+![Screenshot_447](https://user-images.githubusercontent.com/116684854/233797596-3fc2ab8c-ed6e-4156-8979-753a5e6860f6.png)
 
 * **Recomendaciones, sugerencias y detalles**
 
