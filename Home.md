@@ -2,7 +2,7 @@
 * [Общая информация о клиенте](https://github.com/fedorovvl/tso_client/wiki/Общая-информация-о-клиенте) 
 * [Видеогайд по "Типичная война"](https://www.youtube.com/watch?v=wWzfMmrS3PU)
 * [Видеогайд по "Закладки"](https://www.youtube.com/watch?v=kTBaVG3hL_U&t=181s)
-* [Видеогайд по "Экспорту-импорту Закладок"](https://www.youtube.com/watch?v=kTBaVG3hL_U&t=181s)
+* [Видеогайд по "Экспорту-импорту Закладок"](https://www.youtube.com/watch?v=28OB7SpSF6U)
 * [Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
 * [Клиент для Android](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Android-а) 
 * [Клиент для Linux](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Linux) 
