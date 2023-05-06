@@ -1,6 +1,6 @@
 Русская справка
 * [Общая информация о клиенте](https://github.com/fedorovvl/tso_client/wiki/Общая-информация-о-клиенте) 
-* [Видеогайд по "Армия" и "Типичная война"](https://youtu.be/cZlpy4UoYSQ)
+* [Видеогайд по "Типичная война"](https://www.youtube.com/watch?v=wWzfMmrS3PU)
 * [Видеогайд по "Закладки"](https://www.youtube.com/watch?v=A4cZp_csmEI)
 * [Описание пользовательских скриптов](https://github.com/fedorovvl/tso_client/wiki/Описание-пользовательских-скриптов) 
 * [Клиент для Android](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Android-а) 
