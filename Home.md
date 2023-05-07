@@ -10,7 +10,8 @@
 * [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) - с версии 1.5.4.4 неактуально
 
 English wiki
-* [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info) 
+* [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info)
+* [Video guide about MUNDANE WARFARE made for ARCTIC EXPLOSION](https://www.youtube.com/watch?v=7JDEcaH1LmA)
 * [Troubleshooting](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting)
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF)
