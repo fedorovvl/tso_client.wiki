@@ -15,7 +15,7 @@ English wiki
 * [Advanced video guide about MUNDANE WARFARE made for TRAITORS - using SHORTCUTS, movement generals, etc](https://www.youtube.com/watch?v=CdZ-7R7bxZM)
 * [Troubleshooting](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting)
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
-* [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF)
+* [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) - not in use from version 1.5.4.4
 
 Deutsches Wiki
 * [Allgemeine Informationen und Anleitungen](https://github.com/fedorovvl/tso_client/wiki/Allgemeine-Informationen) 
