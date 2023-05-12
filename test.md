@@ -3,5 +3,8 @@ and add some text
 
 ![image](images/Maintance.jpg)
 
-[//]: #  (text with comment)
-
+<!---
+Многострочный комментарий
+здесь
+и здесь
+-->
