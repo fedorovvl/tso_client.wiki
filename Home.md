@@ -13,6 +13,7 @@ English wiki
 * [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info)
 * [Video guide about MUNDANE WARFARE made for ARCTIC EXPLOSION](https://www.youtube.com/watch?v=7JDEcaH1LmA)
 * [Advanced video guide about MUNDANE WARFARE made for TRAITORS - using SHORTCUTS, movement generals, etc](https://www.youtube.com/watch?v=CdZ-7R7bxZM)
+* [Video guide about IMPORT/EXPORT feature for client's MUNDANE WARFARE and SHORTCUTS] (https://www.youtube.com/watch?v=G7-z5uWCXds)
 * [Troubleshooting](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting)
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) - not in use from version 1.5.4.4
