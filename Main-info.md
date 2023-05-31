@@ -21,13 +21,11 @@
 
 ## Startup parameters. 
 
-You can use some parameters for client shortcut, click on '?' to see all 
+You can use some parameters for client shortcut, click on '?' to see all
 
-![client-launcher_parameters](https://github.com/fedorovvl/tso_client/assets/117689715/515bd53b-1639-46e4-af2b-b5cf2a79e635)
+Complete list:
 
-All list.
-
-![image](https://user-images.githubusercontent.com/12595739/222508111-1eb2ec5a-3cb5-4f59-a728-079ea5a851fa.png)
+![client_parameters](https://github.com/fedorovvl/tso_client/assets/117689715/079c48dc-dc02-441c-94c0-1f6d11fc38d5)
 
 You can use some parameters below for client shortcut.
 
