@@ -5,20 +5,19 @@
 
 ## Initial start - elements on the start screen
 
-![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
+![client-launcher_numbered](https://github.com/fedorovvl/tso_client/assets/117689715/717774c8-ca5e-4e83-bf37-0fdb28f68230)
 
-1. This button deletes a content of USERSCRIPTS folder inside tso_portable folder here: %localappdata%\tso_portable\Userscripts
-2. This button opens the client's work folder (%localappdata%\tso_portable).
-3. Version info
-4. Login e-mail (normally your email, which is registered with your Ubisoft account)
-5. Password
-6. You need to check this box if you have maintenance earlier than in all other worlds (now, this is France realms). 
-   Note! Starting form version 1.5.4.4 checkbox does nothing, choice of correct cwf happens automatically.
-7. 'Select' listbox - the list of available game worlds. Starting from version 1.5.4.4 you can choose test server as well. It is located at the bottom of the list. **Warning! ** Starting client on the test server overwrites client.cwf in folder tso_portable. If you like to avoid this - use parameter --tsofolder <folder_name> (see detailed description below).
-8. The button for start connection.
-9. The info line with current status of client.
-10. Exit from client
-11. Press '?' to see all Startup parameters.
+1. Version of a client.
+2. Email for login (normally your email, which is registered with your Ubisoft account).
+3. Password.
+4. Drop-down menu for servers' selection. To play on test server select "Testing" at the bottom of the list. :warning: Starting a client on Testing server will overwrite current SWF flash file (client.swf) in actual client's folder (9). If you want to avoid this, you have to use an additional parameter when starting the client `--tsofolder name of the folder` (rev. [Additional parameters to start a client](#additional-parameters-to-start-client)).
+5. Client's status. To start a game, wait until LET'S  PLAY message will appear.
+6. Start a game on a selected server.
+7. Check box for saving current settings - login, password and a play server.
+8. Close client.
+9. This button opens the client's actual folder (%localappdata%\tso_portable).
+10. Deleting a content of USERSCRIPTS folder inside TSO_PORTABLE folder, by default -  %localappdata%\tso_portable\userscripts. 
+11. Press '?' to see all Startup parameters. (rev. [Additional parameters to start a client](#additional-parameters-to-start-client)).
 
 ## Startup parameters. 
 
