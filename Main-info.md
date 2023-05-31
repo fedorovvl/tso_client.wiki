@@ -68,18 +68,29 @@ Example:
 `client.exe --autologin --config julius.dat --clientconfig julius.json --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
 </details>
 
-## Client's browser with a game
+# Client's browser with a game
+## Context references by sections
 
-### Client's header
+![client_info](https://github.com/fedorovvl/tso_client/assets/117689715/474fc2c0-900c-4285-859e-03c12fee806f)
 
-![client_description](https://user-images.githubusercontent.com/117689715/200959050-e516e386-028b-42d8-984c-b9ac0e6f0685.jpg)
+Above posted sign as a blue encircled letter "i" in the left upper corner in every client's window is a link to corresponding wiki section.
 
-In client's header you can see the name of TSO server and a player's nickname (example shows EU server Sandycove and EU_player name of the player as an example).
-Also you can see menu elements (tabs), in brackets hot keys are shown. Relates to TSO client's version 1.5.3.0
+## Client's header
 
-## Client's Menu
+![client_header_grouped_1563](https://github.com/fedorovvl/tso_client/assets/117689715/2d9f7b02-87a6-4ced-8ded-3a378ea64a9a)
 
-### General
+![client_header_1563](https://github.com/fedorovvl/tso_client/assets/117689715/40d06f6e-e786-4b0f-a0ac-b9c2a659854c)
+
+In client's header you can see the name of TSO server and a player's nickname (example shows "Game Server" as a server and EU_player name of the player as an example).
+
+It has GROUPED (first picture) or LINEAR (second picture) view. This can be set in general options for convenience of any particular player.
+Relates to TSO client's version 1.5.6.3
+
+## Menu - General
+
+![client_general_menu](https://github.com/fedorovvl/tso_client/assets/117689715/7309d607-8a0f-418f-b04d-b2c500f51845)
+
+### Options
 
 Zone filter allows you to apply any of suggested visual effects. This effect applies to home island, adventure island and when visiting your friend's island. Selected filter lasts until you restart a client. After next start the default filter will be applied - NONE or that, which you had temporary applied for fixed period of time.
 
