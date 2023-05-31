@@ -10,14 +10,14 @@
 1. Version of a client.
 2. Email for login (normally your email, which is registered with your Ubisoft account).
 3. Password.
-4. Drop-down menu for servers' selection. To play on test server select "Testing" at the bottom of the list. :warning: Starting a client on Testing server will overwrite current SWF flash file (client.swf) in actual client's folder (9). If you want to avoid this, you have to use an additional parameter when starting the client `--tsofolder name of the folder` (rev. [Additional parameters to start a client](#startup-parameters)).
+4. Drop-down menu for servers' selection. To play on test server select "Testing" at the bottom of the list. :warning: Starting a client on Testing server will overwrite current SWF flash file (client.swf) in actual client's folder (9). If you want to avoid this, you have to use an additional parameter when starting the client `--tsofolder name of the folder` (rev. [Startup parameters to start a client](#startup-parameters)).
 5. Client's status. To start a game, wait until LET'S  PLAY message will appear.
 6. Start a game on a selected server.
 7. Check box for saving current settings - login, password and a play server.
 8. Close client.
 9. This button opens the client's actual folder (%localappdata%\tso_portable).
 10. Deleting a content of USERSCRIPTS folder inside TSO_PORTABLE folder, by default -  %localappdata%\tso_portable\userscripts. 
-11. Press '?' to see all Startup parameters. (rev. [Additional parameters to start a client](#startup-parameters)).
+11. Press '?' to see all Startup parameters. (rev. [Startup parameters to start a client](#startup-parameters)).
 
 ## Startup parameters. 
 
@@ -62,7 +62,7 @@ Additionally settings.dat keeps information about your language, window, collect
 Example:
 
 `client.exe --autologin --config julius.dat --clientconfig julius.json --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
-
+</details>
 
 ## Client's browser with a game
 
