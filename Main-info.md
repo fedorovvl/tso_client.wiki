@@ -23,11 +23,15 @@
 
 You can use some parameters for client shortcut, click on '?' to see all
 
-Complete list:
+Complete list appears after left clicking on a question mark in clown cap:
 
 ![client_parameters](https://github.com/fedorovvl/tso_client/assets/117689715/079c48dc-dc02-441c-94c0-1f6d11fc38d5)
 
-You can use some parameters below for client shortcut.
+You can use some parameters below in client's shortcut:
+
+![client_shortcut_parameter](https://github.com/fedorovvl/tso_client/assets/117689715/d7109d7d-60f3-4a90-852c-d6ba9a1efe1c)
+
+<details><summary> Startup parameters (press on :arrow_forward: to spread the complete list with detailed description) </summary> 
 
 `client.exe --debug` - creates a debug.txt file with an error report in case of failure
 
@@ -49,7 +53,7 @@ You can use some parameters below for client shortcut.
 
 `client.exe --fastlogin`. **Not recommended unless you understand possible problems. Read carefully this paragraph. **.  Parameter allows you to skip all Ubisoft authorization steps and run client instantly. First run should be done without this parameter, it writes authorization token to file settings.dat and then uses it for subsequent auth. **Any log-in from another place (from another computer, from browser to Settlers main page and so on) will make this token invalid and you will get error (guy with a hammer) on the next client start.** 
 
-Additionally settings.date keeps information about your language, window, collect, clientconfig and so on if they were specified during start. This actually means if you first run "client.exe --lang ru --window maximized --collect", second run "client.exe --fastlogin" will start with Russian language, maximized window and UbiCollect enabled.
+Additionally settings.dat keeps information about your language, window, collect, clientconfig and so on if they were specified during start. This actually means if you first run "client.exe --lang ru --window maximized --collect", second run "client.exe --fastlogin" will start with Russian language, maximized window and UbiCollect enabled.
 
 `client.exe --tsofolder some_folder_name` - allows to set alternative folder for working files instead of tso_portable. Useful for multiple accounts on the same computer or for playing on test server.
 
