@@ -227,7 +227,7 @@ To search a certain specialist/type start typing his/her name in the field **Nam
 
 :warning: When selecting default task for one or several specialists, it is important to understand the priorities when you assign tasks to specialists:
 User's template - Options by type of specialists (a cog in upper left corner of the window) - Default options for all specialists (section [OPTIONS](#options)).
-In other words, a task from your template will be assigned first; if there is no such a task, then task by type of specialists will be assigned; if there is no such a task either, then a task from options by default will be assigned for all specialists.
+In other words, a task from your template will be assigned first; if there is no such a task, then task by type of specialists will be assigned; if there is no such a task either, then a task from options by default will be assigned to all specialists.
 
 ***
 
