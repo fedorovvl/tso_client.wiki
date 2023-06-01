@@ -198,7 +198,7 @@ Scripts for mass sending specialists for searching
 
 Version | Task (What to do) | How to set up (click on picture to expand, opens in separate window)
 :--- | :--- | :--- |
-V1. Every specialists gets its own task | Select a task from drop-down menu on the right from specialist |![spec_v1](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66)
+V1. Every specialists gets its own task | Select a task from drop-down menu on the right from specialist |[![spec_v1](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66)](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66) |
 
 
 Explorer (F3 and Geologist (F4)) - mass/group/individual sending of specialists for searches.
