@@ -141,12 +141,35 @@ Next three parameters allow you to set a built-in highlighter for collectibles i
 If you are multi-account player and play on the same PC, then this file will be actual for all accounts. To avoid this situation use the following startup parameter: `--clientconfig NICKNAME` (rev. [Startup parameters](#startup-parameters)).
 ***
 
-Zone filter allows you to apply any of suggested visual effects. This effect applies to home island, adventure island and when visiting your friend's island. Selected filter lasts until you restart a client. After next start the default filter will be applied - NONE or that, which you had temporary applied for fixed period of time.
+## Hotkeys
+
+![hotkeys](https://github.com/fedorovvl/tso_client/assets/117689715/b5a776b1-11be-4c70-8a16-b700216badbe)
+
+In this window you can assign hotkeys for quick start any of elements from the menu. To re-assign already registered hotkey, simply left click on left field MASTER KEY where it is already written and press your own key or combination of ones. In an example below you can see where CTRL+F2 reassigned instead of F2 to refresh your play zone.
+
+![new_hotkey](https://github.com/fedorovvl/tso_client/assets/117689715/5dbd7bec-c0c6-4753-93af-bbbca7174cd2)
+
+To add a new hotkey for the element, which is currently not in the list, simply press ADD button in the lower left corner of the window, select a desired element from the drop-down menu and assign a key or combination of ones in the left MASTER KEY filed as per picture below:
+
+![add_hotkey](https://github.com/fedorovvl/tso_client/assets/117689715/4db4fbc0-88b4-442c-b384-7420c20168bb)
+
+Do not forget to press SAVE button for your changes to take effect.
+
+## Filter
+
+This function allows you to apply any of provided visual effects. It will be applied to your Home Zone, Adventure Zone or Friend's Island Zone. Selected filter lasts until client restarts, but can be set as a permanent visual effect in filter by default [Options](#options)
+There are currently 15 filters in a game including NONE option (filter will be set as per server by default).
+
+![filter](https://github.com/fedorovvl/tso_client/assets/117689715/c4cd71d3-6c6a-4d37-87b4-9f751178dcb2)
+
+## Update
+
+Applies forced zone refresh.
 
 Update (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronizing visual data on your PC display with data on BB game server.
 This action lets you fix such bugs like switching places amongst generals upon landing on adventure island, not shown quests or elements of collectibles on adventure island, continuous fighting (already destroyed enemies' camps by you or your co-operative players are shown with eternal fighting).
 
-**Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC.
+**Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC. This problem partly can be resolved by turning a switch "Force use GC" ON in [Options](#options) - forced garbage collector.
 
 ### Specialists
 
