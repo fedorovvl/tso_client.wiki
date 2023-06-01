@@ -171,6 +171,21 @@ This action lets you fix such bugs like switching places amongst generals upon l
 
 **Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC. This problem partly can be resolved by turning a switch "Force use GC" ON in [Options](#options) - forced garbage collector.
 
+## Debug window
+
+This is a console to input a service information during running your own scripts.
+
+If you are not familiar with this - it is better not to touch it :)
+
+# Menu - LRU
+
+![LRU](https://github.com/fedorovvl/tso_client/assets/117689715/a68cc0ad-3947-47e1-aa91-20294ae43374)
+
+This is a history of last recently used (LRU) templates. It is shown as a list.
+Quantity (up to 10) of templates to display can be set in [Options](#options):
+
+![LRU_Options](https://github.com/fedorovvl/tso_client/assets/117689715/3561784a-75be-42ea-ad47-3fd97b04db5b)
+
 ### Specialists
 
 Explorer (F3 and Geologist (F4)) - mass/group/individual sending of specialists for searches.
