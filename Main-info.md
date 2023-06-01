@@ -186,7 +186,20 @@ Quantity (up to 10) of templates to display can be set in [Options](#options):
 
 ![LRU_Options](https://github.com/fedorovvl/tso_client/assets/117689715/3561784a-75be-42ea-ad47-3fd97b04db5b)
 
-### Specialists
+:bulb: You can assign a dedicated hotkey to open last template in [Hotkeys](#hotkeys) and thus open and run last template for Mundane Warfare to transfer/assign/attack
+
+# Menu - Specialists
+
+![menu_spec](https://github.com/fedorovvl/tso_client/assets/117689715/489b6075-5696-4a5b-8bf9-3a3be2148542)
+
+## Explorer/Geologist
+
+Scripts for mass sending specialists for searching
+
+Version | Task (What to do) | How to set up (click on picture to expand, opens in separate window)
+:--- | :--- | :--- |
+V1. Every specialists gets its own task | Select a task from drop-down menu on the right from specialist |![spec_v1](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66)
+
 
 Explorer (F3 and Geologist (F4)) - mass/group/individual sending of specialists for searches.
 
