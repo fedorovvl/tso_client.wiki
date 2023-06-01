@@ -1,9 +1,4 @@
-## Troubleshooting
-![image](https://user-images.githubusercontent.com/12595739/222898613-79329777-7e06-415c-b48d-49d04784b303.png)
-
-[Here](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting) is the page with explanation and solutions for most common and bewildering TSO client problems.
-
-## Initial start - elements on the start screen
+# Initial start - elements on the start screen
 
 ![client-launcher_numbered](https://github.com/fedorovvl/tso_client/assets/117689715/717774c8-ca5e-4e83-bf37-0fdb28f68230)
 
@@ -198,39 +193,51 @@ Scripts for mass sending specialists for searching
 
 Version | Task (What to do) | How to set up (click on picture to expand, opens in separate window)
 :--- | :--- | :--- |
-V1. Every specialist gets his/her own task | Select a task from drop-down menu on the right from specialist |[![spec_v1](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66)](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66) |
-V2. One task for all specialists | Select a task from top header as per picture on the right |[![spec_v2](https://github.com/fedorovvl/tso_client/assets/117689715/3d403494-9155-40f2-adfa-6603ff31fbad)](https://github.com/fedorovvl/tso_client/assets/117689715/3d403494-9155-40f2-adfa-6603ff31fbad) |
+V1. Assign separate task to separate specialist | Select a task from drop-down menu on the right from specialist |[![spec_v1](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66)](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66) |
+V2. Assign one task to all specialists | Select a task from top header as per picture on the right |[![spec_v2](https://github.com/fedorovvl/tso_client/assets/117689715/3d403494-9155-40f2-adfa-6603ff31fbad)](https://github.com/fedorovvl/tso_client/assets/117689715/3d403494-9155-40f2-adfa-6603ff31fbad) |
+V3. Assign one task to several specialists | Left click and drag with your mouse selecting desired group as per picture on the right. Select a task from drop down menu on your right |[![spec_v3](https://github.com/fedorovvl/tso_client/assets/117689715/21481e8f-49f6-4dc1-9f24-ade8d67360eb)](https://github.com/fedorovvl/tso_client/assets/117689715/21481e8f-49f6-4dc1-9f24-ade8d67360eb) |
+V4. Assign a specific task to specific TYPE of specialists | Click on a cog in the left upper corner of the window and select a desired task from drop-down menu on the right from TYPE of specialists as per picture on the right |[![spec_v4](https://github.com/fedorovvl/tso_client/assets/117689715/8f235b2e-8565-4707-90d7-1d30145a86fa)](https://github.com/fedorovvl/tso_client/assets/117689715/8f235b2e-8565-4707-90d7-1d30145a86fa)
+
+:warning: If you will select a task for which your specialist is not skilled (for example - to search artefacts or rarities), then this specialist will not be sent anywhere (CANCEL task will be selected by client).
+
+Switch needed/arrival time lets you to observe a time for certain task - total time to search (hrs/min) or estimated arrival time (date/time)
+
+Needed time | Arrival time
+:--- | :--- | 
+![spec_time](https://github.com/fedorovvl/tso_client/assets/117689715/54ffa4b9-2afd-490f-b7c0-43942fb567ec) | ![spec_return](https://github.com/fedorovvl/tso_client/assets/117689715/2decb132-281d-4ef4-84af-9a29cfe2aa05) |
+
+There is an information about depleted deposits at the meantime in upper part of window when you select the tasks for geologists:
+
+![spec_depleted_deposits](https://github.com/fedorovvl/tso_client/assets/117689715/a921d76a-531f-4d4a-9453-cae5ea178d39)
+
+:warning: If you demolished depleted deposit, it will not be shown in this window
+
+To send specialists to selected searches click on **SUBMIT**
+
+:warning: Sending of specialists can only be done when you are on your home island. To send a large numbers of specialists more time is needed, therefore, be patient, stay on your home island until last specialists will be sent for searching, otherwise some specialists will stay home unassigned.
+💡 Estimate time in a simple way: approximately 1 second per specialist is needed. If you have, say, 200 explorers, you need roughly 3 minutes 20 seconds to send them all for searching.
+
+Assigned tasks are possible to save as templates to use it in the game later. For this buttons "Save as template" and "Load template" are designed at the bottom of the window. Templates will be saved in the folder set in [Options](#options)
+
+![spec_save_load](https://github.com/fedorovvl/tso_client/assets/117689715/9f452845-e2c7-4fb3-8694-b361f6678e28)
+
+To search a certain specialist/type start typing his/her name in the field **Name**
+ 
+![spec_type](https://github.com/fedorovvl/tso_client/assets/117689715/4101d829-8b75-4183-8370-e7d34d43b6b1)
+
+:warning: When selecting default task for one or several specialists, it is important to understand the priorities when you assign tasks to specialists:
+User's template - Options by type of specialists (a cog in upper left corner of the window) - Default options for all specialists (section [OPTIONS](#options)).
+In other words, a task from your template will be assigned first; if there is no such a task, then task by type of specialists will be assigned; if there is no such a task either, then a task from options by default will be assigned for all specialists.
+
+***
+
+## Mundane Warfare
+
+Starting from a client version 1.5.6.2, a script allows you to create and use templates for all the actions regarding the completion of adventures: assigning troops to generals, positioning generals in certain places, moving between the islands and alongside the map and also sending attacks to enemy camps.
+
+### Template creation
 
 
-Explorer (F3 and Geologist (F4)) - mass/group/individual sending of specialists for searches.
-
-Both items have a similar interface
-
-It is possible to assign task for ALL specialists, for this you have to select a task from drop-down menu and left click with your mouse:
-
-![Client_explorers](https://user-images.githubusercontent.com/117689715/200981082-ff5d46fb-330b-4443-92f8-9e30d1c03acd.jpg)
-
-**Important notice!** If you will select a task for which your specialist is not skilled (for example - to search artefacts or rarities), then this specialist will not be sent anywhere (CANCEL task will be selected by client).
-
-Switch estimated/arrival time lets you observe a time for certain task - total time to search (hrs/min) or arrival time (date/time)
-
-![Client_explorers_est-arrival_time](https://user-images.githubusercontent.com/117689715/200982717-bef90eb1-da0e-4989-94d2-9d4dd96dced9.jpg)
-
-It is possible to assign a task for one specialist or group of specialists. Selection of several specialists can be done with standard Windows tools - press and hold SHIFT and/or CTRL. Also you can simply left mouse click (LMC) on any specialist, hold that LMC and drag mouse down to select required group - then assign a task for them by selecting it from drop-down menu for any of THOSE SELECTED specialists.
-
-![Client_explorers_group-task](https://user-images.githubusercontent.com/117689715/200983541-db97a294-12e0-4701-9aeb-6a382f1267c3.jpg)
-
-To send selected specialists for designated searches simple press SUBMIT
-
-**Important notice!** Mass sending of specialists can be executed only on home island. More time is required to send a large number of specialists (appx 1 specialist can be sent per second - if your PC or internet connection has no lags), therefore do not leave home island prematurely (wait until the last selected specialist will be sent).
-
-Designated tasks for specialists can be saved as templates, which can be used next time. For that there are 2 buttons at the bottom of windows for mass sending of specialists SAVE TEMPLATE and LOAD TEMPLATE
-
-![Client_template](https://user-images.githubusercontent.com/117689715/200986008-87272e52-ac00-431c-8b4c-9eb310e08024.jpg)
-
-By default all those templates are saved in MY DOCUMENTS folder in a form of *.txt files. You can change the saving location for your templates, for this you just need to record any new template and save it in your desired folder. Next time client will offer you to save your template in that new folder.
-
-**Important notice!** New folder for templates will be only changed when you will write a new template into it. Simply opening an old template will not change your default folder for saving. Path to this default folder is saved in settings.json file, do not forget to make a regular backup of this file and keep it separate from working client's folder.
 
 ## Buildings
 
