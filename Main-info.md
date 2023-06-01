@@ -90,7 +90,56 @@ Relates to TSO client's version 1.5.6.3
 
 ![client_general_menu](https://github.com/fedorovvl/tso_client/assets/117689715/7309d607-8a0f-418f-b04d-b2c500f51845)
 
-### Options
+## Options
+
+![client_general_options](https://github.com/fedorovvl/tso_client/assets/117689715/2532a498-866e-43d9-aacc-4a3c600eeb57)
+
+First four parameters allow you to select a style of menu (grouped or linear), set a visual effect for your zone - filter - and date/time format.
+
+Parameter **Template history depth (LRU)** set a quantity of last used templates (rev. [Menu - LRU](#menu-lru)).
+
+Parameters **Geologists/Explorers/Buffs/Buildings/Army/Battles template** allow you to select the folders for respective templates.
+By default all the templates are saved in MY DOCUMENTS folder/ To select a different folder, press on **SELECT**, find a desired folder then press **SELECT FOLDER** button
+
+![select_folder_template](https://github.com/fedorovvl/tso_client/assets/117689715/33de73c0-54d4-42df-94e0-f0716e1eba82)
+
+:warning: In this window only **FOLDERS** are shown. Do not worry if you don't see your previously saved templates if you have them placed there.
+They are simple not visible in this window.
+All the actions for folder selection have to be repeated for every type of template.
+
+![geo_exp_default_task](https://github.com/fedorovvl/tso_client/assets/117689715/cb53647f-0d81-48b0-98d6-2a9d10038c28)
+
+If you have the above switch ON, then Saving any template into folder different from the one by default will automatically renew the corresponding parameter in "OPTIONS" and will this new folder as a default one for this type of template.
+
+The otherwise is true - switch OFF - will not change the default folders
+
+Parameters **Geologists/explorers default tasks** let you set the default tasks for your specialists: when selecting task for Geologists or Explorers this default task will be offered automatically to every specialists regardless of their type or skills. To set a task with regards to type of specialist use fine option in [Menu - Specialists](*menu-specialists).
+
+**Specialists sorting time** - lets you set a sort type when apply a template (DESCENDING or ACSENDING order).
+
+Parameters of color indication for positions of generals and camps are described in section [Typical Warfare](*typical-warfare) in more details.
+
+![options_color_indication](https://github.com/fedorovvl/tso_client/assets/117689715/c107d827-4095-4e14-8a76-e79edd364933)
+
+A switch **Fast building access type**:
+
+![fast_bulding_switch_carousel](https://github.com/fedorovvl/tso_client/assets/117689715/fe82b712-9224-4748-a500-ae631bff6390)
+
+lets you to set a view for function "Building - Visit" in those cases when you have more than one building of the same type. "Carousel" - will be cyclically switching to the next building, when "Max level" will be switching to the building upgraded to higher level. May be convenient for those who has, for example, one Chocolatier upgraded to maximum and you always want to see it first as the rest of the same buildings simply will be repeating its production.
+
+A switch "Buff buildings"
+
+![buff_buildings_all](https://github.com/fedorovvl/tso_client/assets/117689715/bdedd324-7a00-45c6-b7c4-2ffe472bcb5e)
+
+sets an action for function "Buffs", if a switch is greyed out and set to "All buildings", then buffs will be applied to all buildings from template including those sleeping and upgrading ones. If it's turned ON blued and shows "Only active", obviously, sleeping (stopped) and upgrading buildings will not be buffed (skipped).
+
+Next three parameters allow you to set a built-in highlighter for collectibles items. Turning it ON/OFF requires restart of a client. Balls and their glow can be selected individually depending of player's will.
+
+![collectibles_highlighter_options](https://github.com/fedorovvl/tso_client/assets/117689715/d1a81a9e-5650-4a23-a985-777b9dba9184)
+
+:warning: All the settings are saved in file settings.json in actual client's folder (tso_portable). DO not forget to make reserve copy of it regularly and keep it in different folder from client.
+If you are multi-account player and play on the same PC, then this file will be actual for all accounts. To avoid this situation use the following startup parameter: `--clientconfig NICKNAME` (rev. [Startup parameters](#startup-parameters)).
+***
 
 Zone filter allows you to apply any of suggested visual effects. This effect applies to home island, adventure island and when visiting your friend's island. Selected filter lasts until you restart a client. After next start the default filter will be applied - NONE or that, which you had temporary applied for fixed period of time.
 
