@@ -19,6 +19,8 @@
 
 Sie können einige der unten aufgeführten Parameter für Client-Verknüpfungen verwenden.
 
+`client.exe --x64` - Startet die 64bit Runntime von AdobeAir
+
 `client.exe --debug` - erstellt im Falle eines Fehlers eine Datei debug.txt mit einem Fehlerbericht
 
 `client.exe --lang [de|us|en|fr|ru|pl|es2|es|nl|cz|pt|it|el|ro]` - ändert die Sprache der Spieloberfläche. Zum Beispiel, `client.exe --lang de` erlaubt es, mit Deutsch auf dem EU-Server zu spielen.
