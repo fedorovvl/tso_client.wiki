@@ -44,6 +44,12 @@ Sie können einige der unten aufgeführten Parameter für Client-Verknüpfungen 
 Zusätzlich speichert settings.dat Informationen über Sprache, Fenster, collect, clientconfig und so weiter, wenn diese beim Start angegeben wurden. Das bedeutet, wenn Sie zuerst "client.exe --lang de --window maximized --collect" ausführen, wird der zweite Lauf "client.exe --fastlogin" mit deutscher Sprache, maximiertem Fenster und aktiviertem UbiCollect gestartet.
 
 `client.exe --tsofolder some_folder_name` - ermöglicht es, einen alternativen Ordner für Arbeitsdateien anstelle von tso_portable festzulegen. Nützlich für mehrere Konten auf demselben Computer oder zum Spielen auf einem Testserver.
+Komplettes Beispiel:
+"G:\Games\Siedler Online Grinch\client.exe" --autologin --clientconfig settingsGrinch.json --x64 --tsofolder tso_portable2 
+--autologin für überspringen des login Buttons
+--clientconfig settingsGrinch.json für separate settings.json
+--x64 für 64 bit runtimes
+--tsofolder tso_portable2 für einen separaten tso_portable ordner
 
 `client.exe --http_timeout 60000` - setzt den Timeout für die Serververbindung in Millisekunden. Der Standardwert ist 20000 Millisekunden. Dies kann nützlich sein, wenn Ihre Internetverbindung langsam oder instabil ist. Typischer Grund für eine Erhöhung - Autorisierungsfehler durch Timeout. 
 
