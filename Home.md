@@ -1,4 +1,4 @@
-Русская справка
+**Русская справка**
 * [Общая информация о клиенте](https://github.com/fedorovvl/tso_client/wiki/Общая-информация-о-клиенте) 
 * [Видеогайд по "Типичная война"](https://www.youtube.com/watch?v=wWzfMmrS3PU)
 * [Видеогайд по "Закладки"](https://www.youtube.com/watch?v=kTBaVG3hL_U&t=181s)
@@ -9,7 +9,7 @@
 * [Клиент и подсветка для Mac](https://github.com/fedorovvl/tso_client/wiki/Клиент-и-подсветка-для-Mac)
 * [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) - с версии 1.5.4.4 неактуально
 
-English wiki
+**English wiki**
 * [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info)
 * [Video guide about MUNDANE WARFARE made for ARCTIC EXPLOSION](https://www.youtube.com/watch?v=7JDEcaH1LmA)
 * [Advanced video guide about MUNDANE WARFARE made for TRAITORS - using SHORTCUTS, movement generals, etc](https://www.youtube.com/watch?v=CdZ-7R7bxZM)
@@ -18,15 +18,18 @@ English wiki
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) - not in use from version 1.5.4.4
 
-Deutsches Wiki
+**Deutsches Wiki**
 * [Allgemeine Informationen und Anleitungen](https://github.com/fedorovvl/tso_client/wiki/Allgemeine-Informationen) 
 
-Wiki española
+**Wiki española**
 * [Información y parámetros de arranque](https://github.com/fedorovvl/tso_client/wiki/Informaci%C3%B3n-general)
 * [Descripción de Userscripts](https://github.com/fedorovvl/tso_client/wiki/Descripci%C3%B3n-de-Userscripts)
 * [Cómo jugar Settlers en dispositivos Android](https://github.com/fedorovvl/tso_client/wiki/C%C3%B3mo-jugar-Settlers-en-dispositivos-Android)
 
-Discord servers
-* Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
-* A separate channel of Dvoriane's RU server for english speaking players - https://discord.gg/jQZnNAXg99
+***
+
+**Discord servers**
+* (~700 пользователей) Сервер гильдии Дворяне (RU) https://discord.com/invite/GyVvbpW 
+* (~700 users) Dvoriane's guild server internationalized for players of all game languages (RU/EN/DE/PL/FR/ES/CZ/PT/NL/RO/IT/GR) - https://discord.gg/jQZnNAXg99
+* LostSettler (DE) https://discord.gg/vDFsypvsee
 * Settlers - Hispano (ES) https://discord.gg/Gkt2DYtUyn

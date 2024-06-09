@@ -1,36 +1,32 @@
-## Troubleshooting
-![image](https://user-images.githubusercontent.com/12595739/222898613-79329777-7e06-415c-b48d-49d04784b303.png)
+# Initial start - elements on the start screen
 
-[Here](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting) is the page with explanation and solutions for most common and bewildering TSO client problems.
+![client-launcher_numbered](https://github.com/fedorovvl/tso_client/assets/117689715/717774c8-ca5e-4e83-bf37-0fdb28f68230)
 
-## Initial start - elements on the start screen
-
-![image](https://user-images.githubusercontent.com/76757249/200333251-def3d505-73b7-4586-b280-3515c8974d3e.png)
-
-1. This button deletes a content of USERSCRIPTS folder inside tso_portable folder here: %localappdata%\tso_portable\Userscripts
-2. This button opens the client's work folder (%localappdata%\tso_portable).
-3. Version info
-4. Login e-mail (normally your email, which is registered with your Ubisoft account)
-5. Password
-6. You need to check this box if you have maintenance earlier than in all other worlds (now, this is France realms). 
-   Note! Starting form version 1.5.4.4 checkbox does nothing, choice of correct cwf happens automatically.
-7. 'Select' listbox - the list of available game worlds. Starting from version 1.5.4.4 you can choose test server as well. It is located at the bottom of the list. **Warning! ** Starting client on the test server overwrites client.cwf in folder tso_portable. If you like to avoid this - use parameter --tsofolder <folder_name> (see detailed description below).
-8. The button for start connection.
-9. The info line with current status of client.
-10. Exit from client
-11. Press '?' to see all Startup parameters.
+1. Version of a client.
+2. Email for login (normally your email, which is registered with your Ubisoft account).
+3. Password.
+4. Drop-down menu for servers' selection. To play on test server select "Testing" at the bottom of the list. :warning: Starting a client on Testing server will overwrite current SWF flash file (client.swf) in actual client's folder (9). If you want to avoid this, you have to use an additional parameter when starting the client `--tsofolder name of the folder` (rev. [Startup parameters to start a client](#startup-parameters)).
+5. Client's status. To start a game, wait until LET'S  PLAY message will appear.
+6. Start a game on a selected server.
+7. Check box for saving current settings - login, password and a play server.
+8. Close client.
+9. This button opens the client's actual folder (%localappdata%\tso_portable).
+10. Deleting a content of USERSCRIPTS folder inside TSO_PORTABLE folder, by default -  %localappdata%\tso_portable\userscripts. 
+11. Press '?' to see all Startup parameters. (rev. [Startup parameters to start a client](#startup-parameters)).
 
 ## Startup parameters. 
 
-You can use some parameters for client shortcut, click on '?' to see all 
+You can use some parameters for client shortcut, click on '?' to see all
 
-![image](https://user-images.githubusercontent.com/76757249/200324112-b52ad5f0-3225-4cab-add0-2bee9c2df241.png)
+Complete list appears after left clicking on a question mark in clown cap:
 
-All list.
+![client_parameters](https://github.com/fedorovvl/tso_client/assets/117689715/079c48dc-dc02-441c-94c0-1f6d11fc38d5)
 
-![image](https://user-images.githubusercontent.com/12595739/222508111-1eb2ec5a-3cb5-4f59-a728-079ea5a851fa.png)
+You can use some parameters below in client's shortcut:
 
-You can use some parameters below for client shortcut.
+![client_shortcut_parameter](https://github.com/fedorovvl/tso_client/assets/117689715/d7109d7d-60f3-4a90-852c-d6ba9a1efe1c)
+
+<details><summary> Startup parameters (press on :arrow_forward: to spread the complete list with detailed description) </summary> 
 
 `client.exe --debug` - creates a debug.txt file with an error report in case of failure
 
@@ -48,11 +44,15 @@ You can use some parameters below for client shortcut.
 
 `client.exe --config file.dat` - allow to start client with login/password from custom file.dat. You can use different config files for different accounts in one folder. If file does not exist settings.dat will be created, you should rename it to file.dat or whatever name you prefer.
 
-`client.exe --clientconfig your_nickname.json`. On first start client creates in folder tso_portable file with settings named like your_nickname.json instead of settings.json. Here client keeps settings such as template folders, user scripts, default filters. This could be useful for those who has multiple accounts on the same computer.
+`client.exe --clientconfig your_nickname.json`. Upon first start client creates file with settings named like your_nickname.json in folder tso_portable instead of settings.json. Here client keeps settings such as template folders, user scripts, default filters. This could be useful for those who has multiple accounts on the same computer. :bulb: Keep in mind: here NICKNAME is not your avatar name from the game but registered parameter (json file name). Upon next start client will be reading and running settings from this file.
 
-`client.exe --fastlogin`. **Not recommended unless you understand possible problems. Read carefully this paragraph. **.  Parameter allows you to skip all Ubisoft authorization steps and run client instantly. First run should be done without this parameter, it writes authorization token to file settings.dat and then uses it for subsequent auth. **Any log-in from another place (from another computer, from browser to Settlers main page and so on) will make this token invalid and you will get error (guy with a hammer) on the next client start.** 
+`client.exe --fastlogin`. **Not recommended unless you understand possible problems. Read carefully this paragraph. **.  Parameter allows you to skip all Ubisoft authorization steps and run client instantly. First run should be done without this parameter, it writes authorization token to file settings.dat and then uses it for subsequent auth. **Any log-in from another place (from another computer, from browser to Settlers main page and so on) will make this token invalid and you will get error (guy with a hammer) on the next client start.**
 
-Additionally settings.date keeps information about your language, window, collect, clientconfig and so on if they were specified during start. This actually means if you first run "client.exe --lang ru --window maximized --collect", second run "client.exe --fastlogin" will start with Russian language, maximized window and UbiCollect enabled.
+![client_connection_issue](https://github.com/fedorovvl/tso_client/assets/117689715/ddde73be-2de2-4c2e-a212-e24ab74ea785)
+
+A fact was established that this authorisation token lasts practically forever (was actual for about 10 days) and was not expired even after BB maintenance. To get a new token you have to start a client without this parameter --fastlogin. :bulb: When you start a client without this parameter --fastlogin, file *.dat (normally it's settings.dat unless you configured another file) will configure and save an information about such parameters as language interface, game's window size, UbiCollect utility, client config file and debug file. Next time when you start a client WITH --fastlogin parameter - all the previous parameters will be saved too.
+
+Additionally settings.dat keeps information about your language, window, collect, clientconfig and so on if they were specified during start. This actually means if you first run "client.exe --lang ru --window maximized --collect", second run "client.exe --fastlogin" will start with Russian language, maximized window and UbiCollect enabled.
 
 `client.exe --tsofolder some_folder_name` - allows to set alternative folder for working files instead of tso_portable. Useful for multiple accounts on the same computer or for playing on test server.
 
@@ -61,59 +61,183 @@ Additionally settings.date keeps information about your language, window, collec
 Example:
 
 `client.exe --autologin --config julius.dat --clientconfig julius.json --login "xxx@gmail.com" --password mypassword --lang ru --collect --http_timeout 60000`
+</details>
 
+# Client's browser with a game
+## Context references by sections
 
-## Client's browser with a game
+![client_info](https://github.com/fedorovvl/tso_client/assets/117689715/474fc2c0-900c-4285-859e-03c12fee806f)
 
-### Client's header
+Above posted sign as a blue encircled letter "i" in the left upper corner in every client's window is a link to corresponding wiki section.
 
-![client_description](https://user-images.githubusercontent.com/117689715/200959050-e516e386-028b-42d8-984c-b9ac0e6f0685.jpg)
+## Client's header
 
-In client's header you can see the name of TSO server and a player's nickname (example shows EU server Sandycove and EU_player name of the player as an example).
-Also you can see menu elements (tabs), in brackets hot keys are shown. Relates to TSO client's version 1.5.3.0
+![client_header_grouped_1563](https://github.com/fedorovvl/tso_client/assets/117689715/2d9f7b02-87a6-4ced-8ded-3a378ea64a9a)
 
-## Client's Menu
+![client_header_1563](https://github.com/fedorovvl/tso_client/assets/117689715/40d06f6e-e786-4b0f-a0ac-b9c2a659854c)
 
-### General
+In client's header you can see the name of TSO server and a player's nickname (example shows "Game Server" as a server and EU_player name of the player as an example).
 
-Zone filter allows you to apply any of suggested visual effects. This effect applies to home island, adventure island and when visiting your friend's island. Selected filter lasts until you restart a client. After next start the default filter will be applied - NONE or that, which you had temporary applied for fixed period of time.
+It has GROUPED (first picture) or LINEAR (second picture) view. This can be set in general options for convenience of any particular player.
+Relates to TSO client's version 1.5.6.3
+
+## Menu - General
+
+![client_general_menu](https://github.com/fedorovvl/tso_client/assets/117689715/7309d607-8a0f-418f-b04d-b2c500f51845)
+
+## Options
+
+![client_general_options](https://github.com/fedorovvl/tso_client/assets/117689715/2532a498-866e-43d9-aacc-4a3c600eeb57)
+
+First four parameters allow you to select a style of menu (grouped or linear), set a visual effect for your zone - filter - and date/time format.
+
+Parameter **Template history depth (LRU)** set a quantity of last used templates (rev. [Menu - LRU](#menu-lru)).
+
+Parameters **Geologists/Explorers/Buffs/Buildings/Army/Battles template** allow you to select the folders for respective templates.
+By default all the templates are saved in MY DOCUMENTS folder/ To select a different folder, press on **SELECT**, find a desired folder then press **SELECT FOLDER** button
+
+![select_folder_template](https://github.com/fedorovvl/tso_client/assets/117689715/33de73c0-54d4-42df-94e0-f0716e1eba82)
+
+:warning: In this window only **FOLDERS** are shown. Do not worry if you don't see your previously saved templates if you have them placed there.
+They are simple not visible in this window.
+All the actions for folder selection have to be repeated for every type of template.
+
+![geo_exp_default_task](https://github.com/fedorovvl/tso_client/assets/117689715/cb53647f-0d81-48b0-98d6-2a9d10038c28)
+
+If you have the above switch ON, then Saving any template into folder different from the one by default will automatically renew the corresponding parameter in "OPTIONS" and will this new folder as a default one for this type of template.
+
+The otherwise is true - switch OFF - will not change the default folders
+
+Parameters **Geologists/explorers default tasks** let you set the default tasks for your specialists: when selecting task for Geologists or Explorers this default task will be offered automatically to every specialists regardless of their type or skills. To set a task with regards to type of specialist use fine option in [Menu - Specialists](*menu-specialists).
+
+**Specialists sorting time** - lets you set a sort type when apply a template (DESCENDING or ACSENDING order).
+
+Parameters of color indication for positions of generals and camps are described in section [Typical Warfare](*typical-warfare) in more details.
+
+![options_color_indication](https://github.com/fedorovvl/tso_client/assets/117689715/c107d827-4095-4e14-8a76-e79edd364933)
+
+A switch **Fast building access type**:
+
+![fast_bulding_switch_carousel](https://github.com/fedorovvl/tso_client/assets/117689715/fe82b712-9224-4748-a500-ae631bff6390)
+
+lets you to set a view for function "Building - Visit" in those cases when you have more than one building of the same type. "Carousel" - will be cyclically switching to the next building, when "Max level" will be switching to the building upgraded to higher level. May be convenient for those who has, for example, one Chocolatier upgraded to maximum and you always want to see it first as the rest of the same buildings simply will be repeating its production.
+
+A switch "Buff buildings"
+
+![buff_buildings_all](https://github.com/fedorovvl/tso_client/assets/117689715/bdedd324-7a00-45c6-b7c4-2ffe472bcb5e)
+
+sets an action for function "Buffs", if a switch is greyed out and set to "All buildings", then buffs will be applied to all buildings from template including those sleeping and upgrading ones. If it's turned ON blued and shows "Only active", obviously, sleeping (stopped) and upgrading buildings will not be buffed (skipped).
+
+Next three parameters allow you to set a built-in highlighter for collectibles items. Turning it ON/OFF requires restart of a client. Balls and their glow can be selected individually depending of player's will.
+
+![collectibles_highlighter_options](https://github.com/fedorovvl/tso_client/assets/117689715/d1a81a9e-5650-4a23-a985-777b9dba9184)
+
+:warning: All the settings are saved in file settings.json in actual client's folder (tso_portable). DO not forget to make reserve copy of it regularly and keep it in different folder from client.
+If you are multi-account player and play on the same PC, then this file will be actual for all accounts. To avoid this situation use the following startup parameter: `--clientconfig NICKNAME` (rev. [Startup parameters](#startup-parameters)).
+***
+
+## Hotkeys
+
+![hotkeys](https://github.com/fedorovvl/tso_client/assets/117689715/b5a776b1-11be-4c70-8a16-b700216badbe)
+
+In this window you can assign hotkeys for quick start any of elements from the menu. To re-assign already registered hotkey, simply left click on left field MASTER KEY where it is already written and press your own key or combination of ones. In an example below you can see where CTRL+F2 reassigned instead of F2 to refresh your play zone.
+
+![new_hotkey](https://github.com/fedorovvl/tso_client/assets/117689715/5dbd7bec-c0c6-4753-93af-bbbca7174cd2)
+
+To add a new hotkey for the element, which is currently not in the list, simply press ADD button in the lower left corner of the window, select a desired element from the drop-down menu and assign a key or combination of ones in the left MASTER KEY filed as per picture below:
+
+![add_hotkey](https://github.com/fedorovvl/tso_client/assets/117689715/4db4fbc0-88b4-442c-b384-7420c20168bb)
+
+Do not forget to press SAVE button for your changes to take effect.
+
+## Filter
+
+This function allows you to apply any of provided visual effects. It will be applied to your Home Zone, Adventure Zone or Friend's Island Zone. Selected filter lasts until client restarts, but can be set as a permanent visual effect in filter by default [Options](#options)
+There are currently 15 filters in a game including NONE option (filter will be set as per server by default).
+
+![filter](https://github.com/fedorovvl/tso_client/assets/117689715/c4cd71d3-6c6a-4d37-87b4-9f751178dcb2)
+
+## Update
+
+Applies forced zone refresh.
 
 Update (F2) - sends request to BB server for your home zone to refresh. For example, same action is taken when you go to adventure island or back home for synchronizing visual data on your PC display with data on BB game server.
 This action lets you fix such bugs like switching places amongst generals upon landing on adventure island, not shown quests or elements of collectibles on adventure island, continuous fighting (already destroyed enemies' camps by you or your co-operative players are shown with eternal fighting).
 
-**Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC.
+**Important notice!** Very often update (F2) can cause a memory leak and as a result your client may freeze with white fog shown on your display - especially on old or very basic PC. This problem partly can be resolved by turning a switch "Force use GC" ON in [Options](#options) - forced garbage collector.
 
-### Specialists
+## Debug window
 
-Explorer (F3 and Geologist (F4)) - mass/group/individual sending of specialists for searches.
+This is a console to input a service information during running your own scripts.
 
-Both items have a similar interface
+If you are not familiar with this - it is better not to touch it :)
 
-It is possible to assign task for ALL specialists, for this you have to select a task from drop-down menu and left click with your mouse:
+# Menu - LRU
 
-![Client_explorers](https://user-images.githubusercontent.com/117689715/200981082-ff5d46fb-330b-4443-92f8-9e30d1c03acd.jpg)
+![LRU](https://github.com/fedorovvl/tso_client/assets/117689715/a68cc0ad-3947-47e1-aa91-20294ae43374)
 
-**Important notice!** If you will select a task for which your specialist is not skilled (for example - to search artefacts or rarities), then this specialist will not be sent anywhere (CANCEL task will be selected by client).
+This is a history of last recently used (LRU) templates. It is shown as a list.
+Quantity (up to 10) of templates to display can be set in [Options](#options):
 
-Switch estimated/arrival time lets you observe a time for certain task - total time to search (hrs/min) or arrival time (date/time)
+![LRU_Options](https://github.com/fedorovvl/tso_client/assets/117689715/3561784a-75be-42ea-ad47-3fd97b04db5b)
 
-![Client_explorers_est-arrival_time](https://user-images.githubusercontent.com/117689715/200982717-bef90eb1-da0e-4989-94d2-9d4dd96dced9.jpg)
+:bulb: You can assign a dedicated hotkey to open last template in [Hotkeys](#hotkeys) and thus open and run last template for Mundane Warfare to transfer/assign/attack
 
-It is possible to assign a task for one specialist or group of specialists. Selection of several specialists can be done with standard Windows tools - press and hold SHIFT and/or CTRL. Also you can simply left mouse click (LMC) on any specialist, hold that LMC and drag mouse down to select required group - then assign a task for them by selecting it from drop-down menu for any of THOSE SELECTED specialists.
+# Menu - Specialists
 
-![Client_explorers_group-task](https://user-images.githubusercontent.com/117689715/200983541-db97a294-12e0-4701-9aeb-6a382f1267c3.jpg)
+![menu_spec](https://github.com/fedorovvl/tso_client/assets/117689715/489b6075-5696-4a5b-8bf9-3a3be2148542)
 
-To send selected specialists for designated searches simple press SUBMIT
+## Explorer/Geologist
 
-**Important notice!** Mass sending of specialists can be executed only on home island. More time is required to send a large number of specialists (appx 1 specialist can be sent per second - if your PC or internet connection has no lags), therefore do not leave home island prematurely (wait until the last selected specialist will be sent).
+Scripts for mass sending specialists for searching
 
-Designated tasks for specialists can be saved as templates, which can be used next time. For that there are 2 buttons at the bottom of windows for mass sending of specialists SAVE TEMPLATE and LOAD TEMPLATE
+Version | Task (What to do) | How to set up (click on picture to expand, opens in separate window)
+:--- | :--- | :--- |
+V1. Assign separate task to separate specialist | Select a task from drop-down menu on the right from specialist |[![spec_v1](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66)](https://github.com/fedorovvl/tso_client/assets/117689715/76e27462-ebc1-4cfd-8681-4b57bf3adc66) |
+V2. Assign one task to all specialists | Select a task from top header as per picture on the right |[![spec_v2](https://github.com/fedorovvl/tso_client/assets/117689715/3d403494-9155-40f2-adfa-6603ff31fbad)](https://github.com/fedorovvl/tso_client/assets/117689715/3d403494-9155-40f2-adfa-6603ff31fbad) |
+V3. Assign one task to several specialists | Left click and drag with your mouse selecting desired group as per picture on the right. Select a task from drop down menu on your right |[![spec_v3](https://github.com/fedorovvl/tso_client/assets/117689715/21481e8f-49f6-4dc1-9f24-ade8d67360eb)](https://github.com/fedorovvl/tso_client/assets/117689715/21481e8f-49f6-4dc1-9f24-ade8d67360eb) |
+V4. Assign a specific task to specific TYPE of specialists | Click on a cog in the left upper corner of the window and select a desired task from drop-down menu on the right from TYPE of specialists as per picture on the right |[![spec_v4](https://github.com/fedorovvl/tso_client/assets/117689715/8f235b2e-8565-4707-90d7-1d30145a86fa)](https://github.com/fedorovvl/tso_client/assets/117689715/8f235b2e-8565-4707-90d7-1d30145a86fa)
 
-![Client_template](https://user-images.githubusercontent.com/117689715/200986008-87272e52-ac00-431c-8b4c-9eb310e08024.jpg)
+:warning: If you will select a task for which your specialist is not skilled (for example - to search artefacts or rarities), then this specialist will not be sent anywhere (CANCEL task will be selected by client).
 
-By default all those templates are saved in MY DOCUMENTS folder in a form of *.txt files. You can change the saving location for your templates, for this you just need to record any new template and save it in your desired folder. Next time client will offer you to save your template in that new folder.
+Switch needed/arrival time lets you to observe a time for certain task - total time to search (hrs/min) or estimated arrival time (date/time)
 
-**Important notice!** New folder for templates will be only changed when you will write a new template into it. Simply opening an old template will not change your default folder for saving. Path to this default folder is saved in settings.json file, do not forget to make a regular backup of this file and keep it separate from working client's folder.
+Needed time | Arrival time
+:--- | :--- | 
+![spec_time](https://github.com/fedorovvl/tso_client/assets/117689715/54ffa4b9-2afd-490f-b7c0-43942fb567ec) | ![spec_return](https://github.com/fedorovvl/tso_client/assets/117689715/2decb132-281d-4ef4-84af-9a29cfe2aa05) |
+
+There is an information about depleted deposits at the meantime in upper part of window when you select the tasks for geologists:
+
+![spec_depleted_deposits](https://github.com/fedorovvl/tso_client/assets/117689715/a921d76a-531f-4d4a-9453-cae5ea178d39)
+
+:warning: If you demolished depleted deposit, it will not be shown in this window
+
+To send specialists to selected searches click on **SUBMIT**
+
+:warning: Sending of specialists can only be done when you are on your home island. To send a large numbers of specialists more time is needed, therefore, be patient, stay on your home island until last specialists will be sent for searching, otherwise some specialists will stay home unassigned.
+💡 Estimate time in a simple way: approximately 1 second per specialist is needed. If you have, say, 200 explorers, you need roughly 3 minutes 20 seconds to send them all for searching.
+
+Assigned tasks are possible to save as templates to use it in the game later. For this buttons "Save as template" and "Load template" are designed at the bottom of the window. Templates will be saved in the folder set in [Options](#options)
+
+![spec_save_load](https://github.com/fedorovvl/tso_client/assets/117689715/9f452845-e2c7-4fb3-8694-b361f6678e28)
+
+To search a certain specialist/type start typing his/her name in the field **Name**
+ 
+![spec_type](https://github.com/fedorovvl/tso_client/assets/117689715/4101d829-8b75-4183-8370-e7d34d43b6b1)
+
+:warning: When selecting default task for one or several specialists, it is important to understand the priorities when you assign tasks to specialists:
+User's template - Options by type of specialists (a cog in upper left corner of the window) - Default options for all specialists (section [OPTIONS](#options)).
+In other words, a task from your template will be assigned first; if there is no such a task, then task by type of specialists will be assigned; if there is no such a task either, then a task from options by default will be assigned to all specialists.
+
+***
+
+## Mundane Warfare
+
+Starting from a client version 1.5.6.2, a script allows you to create and use templates for all the actions regarding the completion of adventures: assigning troops to generals, positioning generals in certain places, moving between the islands and alongside the map and also sending attacks to enemy camps.
+
+### Template creation
+
+
 
 ## Buildings
 
