@@ -9,4 +9,4 @@ and add some text
 и здесь
 -->
 
-\textcolor red 2. Поле для ввода пароля
+$${\color{red}Red}$$ 2. Поле для ввода пароля
