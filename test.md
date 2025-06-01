@@ -8,3 +8,5 @@ and add some text
 здесь
 и здесь
 -->
+
+\textcolor red 2. Поле для ввода пароля
