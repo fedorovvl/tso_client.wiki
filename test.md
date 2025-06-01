@@ -9,4 +9,6 @@ and add some text
 и здесь
 -->
 
-$${\color{red}Red}$$ 2. Поле для ввода пароля
+- This is a red colored line
++ This is a green colored line
+@@ This is a purple colored line @@
