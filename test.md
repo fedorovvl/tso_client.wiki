@@ -9,6 +9,4 @@ and add some text
 и здесь
 -->
 
-- This is a red colored line
-+ This is a green colored line
-@@ This is a purple colored line @@
+ <span style="color:red">1. Красный текст</span> 
