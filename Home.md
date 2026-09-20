@@ -8,6 +8,7 @@
 * [Клиент для Linux](https://github.com/fedorovvl/tso_client/wiki/Клиент-для-Linux) 
 * [Клиент и подсветка для Mac](https://github.com/fedorovvl/tso_client/wiki/Клиент-и-подсветка-для-Mac)
 * [Техработы и upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Техработы-и-upstream-SWF) - с версии 1.5.4.4 неактуально
+* [🛠️ Набор веб‐инструментов для The Settlers Online (TSO)](https://github.com/fedorovvl/tso_client/wiki/%F0%9F%9B%A0%EF%B8%8F-%D0%9D%D0%B0%D0%B1%D0%BE%D1%80-%D0%B2%D0%B5%D0%B1%E2%80%90%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-The-Settlers-Online-(TSO))
 
 **English wiki**
 * [Main info and client.exe parameters](https://github.com/fedorovvl/tso_client/wiki/Main-info)
@@ -17,6 +18,7 @@
 * [Troubleshooting](https://github.com/fedorovvl/tso_client/wiki/Troubleshooting)
 * [User scripts description](https://github.com/fedorovvl/tso_client/wiki/User-scripts-description) 
 * [Maintenance and upstream SWF](https://github.com/fedorovvl/tso_client/wiki/Maintenance-and-upstream-SWF) - not in use from version 1.5.4.4
+* [🛠️ Tools Collection for The Settlers Online (TSO)](https://github.com/fedorovvl/tso_client/wiki/%F0%9F%9B%A0%EF%B8%8F-Tools-Collection-for-The-Settlers-Online-(TSO))
 
 **Deutsches Wiki**
 * [Allgemeine Informationen und Anleitungen](https://github.com/fedorovvl/tso_client/wiki/Allgemeine-Informationen) 
